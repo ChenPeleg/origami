@@ -6,7 +6,7 @@ Status: **implemented** on branch `claude/remove-template`.
 
 This app was built on top of an "activity approval" forms app, which itself came from a React starter kit. Remove everything that belongs to either one and is not used by the origami app: code, assets, text, dependencies, configuration and docs.
 
-This is decision D-3 of [plan 03](03-mockup-to-react-port-plan.md) and it closes **TC-12** and **AC-22** in the [PRD](../docs/prd.md).
+This is decision D-3 of [plan 03](03-mockup-to-react-port-plan.md) and it closes **TC-12** and **AC-22** in the [PRD](../../docs/prd.md).
 
 Rules:
 
