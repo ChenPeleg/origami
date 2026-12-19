@@ -13,6 +13,8 @@ export type FoldShape =
     /** A fold from an earlier step that was opened again: a guide for this step */
     | { kind: 'crease'; from: Point; to: Point }
     | { kind: 'arrow' | 'arrowBehind'; from: Point; to: Point; bend: number }
+    /** A looping arrow: turn the whole paper over from side to side */
+    | { kind: 'turnOver'; at: Point }
     | { kind: 'dot' | 'eye' | 'nose'; at: Point };
 
 /**

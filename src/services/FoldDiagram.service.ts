@@ -91,6 +91,11 @@ export class FoldDiagramService extends AbstractBaseService {
                         shape.bend
                     ),
                 };
+            case 'turnOver':
+                return {
+                    kind: 'arrow',
+                    ...this.buildTurnOverArrow(this.project(diagram, shape.at)),
+                };
             case 'dot': {
                 const [cx, cy] = this.project(diagram, shape.at);
                 return {
@@ -147,6 +152,27 @@ export class FoldDiagramService extends AbstractBaseService {
         return {
             shaftPath: `M${this.formatPoint(start)} Q${this.formatPoint(control)} ${this.formatPoint(end)}`,
             headPath: `M${this.formatPoint(headSide(-ARROW_HEAD_SPREAD))} L${this.formatPoint(end)} L${this.formatPoint(headSide(ARROW_HEAD_SPREAD))}`,
+        };
+    }
+
+    /**
+     * The "turn over" sign: an arrow to the right with a loop in the middle.
+     * Its size is fixed, so it looks the same at every drawing scale.
+     */
+    private buildTurnOverArrow([x, y]: Point): {
+        shaftPath: string;
+        headPath: string;
+    } {
+        const at = (deltaX: number, deltaY: number) =>
+            this.formatPoint([x + deltaX, y + deltaY]);
+        return {
+            shaftPath: [
+                `M${at(-34, 8)}`,
+                `C${at(-20, -12)} ${at(10, -14)} ${at(10, 4)}`,
+                `C${at(10, 16)} ${at(-10, 16)} ${at(-10, 4)}`,
+                `C${at(-10, -14)} ${at(20, -12)} ${at(34, 8)}`,
+            ].join(' '),
+            headPath: `M${at(20.6, 3.3)} L${at(34, 8)} L${at(32.4, -6)}`,
         };
     }
 

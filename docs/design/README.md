@@ -42,7 +42,7 @@ The demo loads its three fonts from Google Fonts. Offline it falls back to syste
 - **Washi tape:** three patterns only: coral stripes, teal dots, mustard bands, with torn ends.
 - **Buttons:** square, 2px ink border, hard offset shadow, like cut card. The primary button is coral.
 - **Progress:** a ruler-style bar with tick marks.
-- **Fold notation:** valley = dashed teal line, mountain = dash-dot teal line, direction = coral arrow, "fold behind" = dotted coral arrow, guide line (an earlier fold) = thin gray line that stops just short of the paper's edges. Meaning never depends on color alone.
+- **Fold notation:** valley = dashed teal line, mountain = dash-dot teal line, direction = coral arrow, "fold behind" = dotted coral arrow, guide line (an earlier fold) = thin gray line that stops just short of the paper's edges, "turn the paper over" = coral arrow with a loop. Meaning never depends on color alone.
 - **Rotation** of scraps is decoration. It is on only from 760px and only when reduced motion is off. The reading layout and focus order stay straight.
 
 ## Files

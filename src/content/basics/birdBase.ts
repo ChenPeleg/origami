@@ -106,20 +106,20 @@ export const birdBase: Guide = {
                 he: 'רק קווי עזר',
             },
             diagram: {
-                scale: 248,
-                origin: [200, 26],
+                scale: 246,
+                origin: [200, 27],
                 shapes: [
                     {
                         kind: 'poly',
                         points: [
-                            [0, -1],
-                            [0.5, -0.5],
                             [0, 0],
                             [-0.5, -0.5],
+                            [0, -1],
+                            [0.5, -0.5],
                         ],
                         face: 'front',
                     },
-                    { kind: 'crease', from: [0, -0.04], to: [0, -0.96] },
+                    { kind: 'crease', from: [0, -0.96], to: [0, -0.04] },
                     { kind: 'valley', from: [0, -1], to: [0.293, -0.293] },
                     { kind: 'valley', from: [0, -1], to: [-0.293, -0.293] },
                     {
@@ -153,10 +153,10 @@ export const birdBase: Guide = {
                     {
                         kind: 'poly',
                         points: [
-                            [0, -1],
-                            [0.5, -0.5],
                             [0, 0],
                             [-0.5, -0.5],
+                            [0, -1],
+                            [0.5, -0.5],
                         ],
                         face: 'front',
                     },
