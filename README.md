@@ -70,6 +70,22 @@ Three models fold their base in a different way, so they keep their own steps, w
 
 Drawings hold no colors. A shape only says which side of the paper it is (`front`, `back`, `backShade`, `flap`), and the step page uses the `paperColor` and `flapColor` of the guide that is open. So the same bird base steps are red in the crane and orange in the flapping bird.
 
+### Guide lines
+
+A guide line shows where the paper was folded in an earlier step and opened again. It is a thin gray line that stops just short of the edges of the paper, so it stays in the background. In the guide files it is the `crease` shape, and the key on the step page explains it.
+
+**Show it when it helps to make the fold:** the step brings an edge or a corner to that line ("fold both lower edges to the middle line"), or folds through the point where two lines cross.
+
+**Don't show it** when:
+
+- the fold of this step is on the same line (the dashed line already shows it)
+- the line is not used in this step, even if it can be seen on real paper
+- the model is finished (last step and cover)
+
+A guide line must be a fold that the reader really made. If a step says "to the middle line" and nothing was folded there, add that fold to an earlier step.
+
+The lines are not drawn by hand. The generator remembers every fold and works out which parts can still be seen. Add `creases: true` to a step in the generator to show them (see [Changing a base](#changing-a-base) for how to build and copy).
+
 ### Changing a base
 
 The guide files are generated. The generator folds a virtual sheet and computes each drawing from the folds before it. It is in the `dump` repo, in `origami/scripts/guides`:
@@ -97,7 +113,9 @@ In the generator, start the steps of the model with `...fromBase('<base id>', <b
 - **The steps are shared:** they are the steps of the base itself, so a pasted copy fails.
 - **The drawings connect:** the finished base and the first own step of the model show the same paper. This fails for a model that was not redrawn after its base changed.
 
-The test has two lists of exceptions: `OWN_WAY` (the three models above) and `TURNED_OVER` (Fortune Teller, whose first own step turns the paper over, so only the outer size is compared).
+`test/content/guideLines.test.ts` checks that a step whose text sends the reader to an earlier fold shows a guide line, and that finished models have none.
+
+`sharedBases.test.ts` has two lists of exceptions: `OWN_WAY` (the three models above) and `TURNED_OVER` (Fortune Teller, whose first own step turns the paper over, so only the outer size is compared).
 
 ## Getting Started
 

@@ -114,6 +114,7 @@ export const kiteBase: Guide = {
                         ],
                         face: 'back',
                     },
+                    { kind: 'crease', from: [0, 0.96], to: [0, -0.96] },
                     {
                         kind: 'valley',
                         from: [0.019, -1.046],

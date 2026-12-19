@@ -105,6 +105,7 @@ export const paperDart: Guide = {
                         ],
                         face: 'back',
                     },
+                    { kind: 'crease', from: [0, -0.81], to: [0, 0.81] },
                     {
                         kind: 'valley',
                         from: [0.035, 0.885],
@@ -172,6 +173,7 @@ export const paperDart: Guide = {
                         ],
                         face: 'flap',
                     },
+                    { kind: 'crease', from: [0, -0.81], to: [0, 0.21] },
                     {
                         kind: 'valley',
                         from: [0.019, 0.896],

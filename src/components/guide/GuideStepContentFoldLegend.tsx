@@ -41,6 +41,16 @@ export function GuideStepContentFoldLegend() {
                 </svg>
                 {t('מקרא_כיוון')}
             </li>
+            <li className="flex items-center gap-2">
+                <svg
+                    viewBox="0 0 44 12"
+                    aria-hidden="true"
+                    className={SAMPLE_CLASS}
+                >
+                    <path d="M1 6H43" {...FOLD_STROKES.crease} />
+                </svg>
+                {t('מקרא_קו_עזר')}
+            </li>
         </ul>
     );
 }

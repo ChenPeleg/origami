@@ -65,6 +65,19 @@ describe('FoldDiagram service', () => {
         ]);
     });
 
+    it('should draw a guide line where the paper was folded before', () => {
+        const model = service.buildRenderModel({
+            scale: 100,
+            origin: [200, 150],
+            shapes: [{ kind: 'crease', from: [0, 0.96], to: [0, -0.96] }],
+        });
+
+        expect(model.paper).toEqual([]);
+        expect(model.marks).toEqual([
+            { kind: 'crease', path: 'M200.0 54.0 L200.0 246.0' },
+        ]);
+    });
+
     it('should size eyes and nose by the scale of the diagram (puppy cover)', () => {
         const model = service.buildRenderModel(puppy.cover);
 

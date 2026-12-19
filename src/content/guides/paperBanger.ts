@@ -94,6 +94,7 @@ export const paperBanger: Guide = {
                         ],
                         face: 'back',
                     },
+                    { kind: 'crease', from: [-0.89, 0], to: [0.89, 0] },
                     {
                         kind: 'valley',
                         from: [-0.965, -0.035],

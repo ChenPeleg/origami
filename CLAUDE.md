@@ -1,5 +1,11 @@
 # CLAUDE.md
 
+## Guides
+
+Before you add or change a guide (`src/content/`), read "Guides, folds and bases" in [README.md](README.md). The guide files are generated, so change the generator and not only the file here.
+
+- **Guide lines:** when a step folds to a line or a point made in an earlier step, show that earlier fold as a thin guide line (the `crease` shape). Show it only where it helps to make the fold.
+
 ## Git workflow
 
 Pull requests in this repo are opened by a bot, not by you (see [`.github/workflows/claude-open-pr.yml`](.github/workflows/claude-open-pr.yml)).

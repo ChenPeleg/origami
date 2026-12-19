@@ -98,6 +98,7 @@
     "מקרא_קיפול_עמק": "valley fold (towards you)",
     "מקרא_קיפול_הר": "mountain fold (away from you)",
     "מקרא_כיוון": "fold direction",
+    "מקרא_קו_עזר": "guide line (an earlier fold)",
     "תרשים_קיפול_תיאור": "Fold diagram: {text}",
     "עמוד_סיום_כותרת": "Well done!",
     "עמוד_סיום_תת_כותרת": "You folded the {name}.",

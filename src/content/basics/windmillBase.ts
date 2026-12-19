@@ -141,6 +141,8 @@ export const windmillBase: Guide = {
                         ],
                         face: 'back',
                     },
+                    { kind: 'crease', from: [0, -0.667], to: [0, 0.667] },
+                    { kind: 'crease', from: [0.667, 0], to: [-0.667, 0] },
                     {
                         kind: 'valley',
                         from: [-0.354, -0.757],
@@ -209,6 +211,7 @@ export const windmillBase: Guide = {
                         ],
                         face: 'front',
                     },
+                    { kind: 'crease', from: [-0.314, 0], to: [0.314, 0] },
                     {
                         kind: 'valley',
                         from: [-0.404, 0.354],

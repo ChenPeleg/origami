@@ -90,15 +90,15 @@ export const squareBase: Guide = {
         },
         {
             instruction: {
-                en: 'Turn the paper over. Fold the top corner down to the bottom corner, then open it again.',
-                he: 'הפכו את הנייר. קפלו את הפינה העליונה אל הפינה התחתונה ופתחו שוב.',
+                en: 'Turn the paper over. Fold it corner to corner both ways, and open it each time.',
+                he: 'הפכו את הנייר. קפלו אותו מפינה לפינה בשני הכיוונים, ופתחו בכל פעם.',
             },
             tip: {
                 en: 'colored side up now',
                 he: 'עכשיו הצד הצבעוני למעלה',
             },
             diagram: {
-                scale: 124,
+                scale: 118,
                 origin: [200, 150],
                 shapes: [
                     {
@@ -114,9 +114,16 @@ export const squareBase: Guide = {
                     { kind: 'valley', from: [-1.05, 0], to: [1.05, 0] },
                     {
                         kind: 'arrow',
-                        from: [0, 0.88],
-                        to: [0, -0.88],
-                        bend: 0.3,
+                        from: [0.25, 0.6],
+                        to: [0.25, -0.6],
+                        bend: -0.25,
+                    },
+                    { kind: 'valley', from: [0, -1.05], to: [0, 1.05] },
+                    {
+                        kind: 'arrow',
+                        from: [-0.6, -0.25],
+                        to: [0.6, -0.25],
+                        bend: 0.25,
                     },
                 ],
             },
@@ -131,7 +138,7 @@ export const squareBase: Guide = {
                 he: 'ללכת לפי הקווים',
             },
             diagram: {
-                scale: 124,
+                scale: 118,
                 origin: [200, 150],
                 shapes: [
                     {

@@ -10,6 +10,8 @@ export type PaperFace = 'back' | 'backShade' | 'front' | 'flap';
 export type FoldShape =
     | { kind: 'poly'; points: Point[]; face: PaperFace }
     | { kind: 'valley' | 'mountain'; from: Point; to: Point }
+    /** A fold from an earlier step that was opened again: a guide for this step */
+    | { kind: 'crease'; from: Point; to: Point }
     | { kind: 'arrow' | 'arrowBehind'; from: Point; to: Point; bend: number }
     | { kind: 'dot' | 'eye' | 'nose'; at: Point };
 

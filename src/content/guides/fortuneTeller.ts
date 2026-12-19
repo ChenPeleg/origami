@@ -106,6 +106,16 @@ export const fortuneTeller: Guide = {
                         face: 'front',
                     },
                     {
+                        kind: 'crease',
+                        from: [0.325, -0.325],
+                        to: [-0.325, 0.325],
+                    },
+                    {
+                        kind: 'crease',
+                        from: [0.325, 0.325],
+                        to: [-0.325, -0.325],
+                    },
+                    {
                         kind: 'valley',
                         from: [0.354, 0.404],
                         to: [0.354, -0.404],

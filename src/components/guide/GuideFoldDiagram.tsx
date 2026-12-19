@@ -28,6 +28,7 @@ function renderMark(mark: DiagramMark, index: number) {
     switch (mark.kind) {
         case 'valley':
         case 'mountain':
+        case 'crease':
             return (
                 <path key={index} d={mark.path} {...FOLD_STROKES[mark.kind]} />
             );

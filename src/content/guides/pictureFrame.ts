@@ -159,6 +159,10 @@ export const pictureFrame: Guide = {
                         ],
                         face: 'back',
                     },
+                    { kind: 'crease', from: [0.5, -0.46], to: [0.5, 0.46] },
+                    { kind: 'crease', from: [0.46, 0.5], to: [-0.46, 0.5] },
+                    { kind: 'crease', from: [-0.5, 0.46], to: [-0.5, -0.46] },
+                    { kind: 'crease', from: [-0.46, -0.5], to: [0.46, -0.5] },
                     { kind: 'valley', from: [0.75, 0.3], to: [0.75, -0.3] },
                     {
                         kind: 'arrow',

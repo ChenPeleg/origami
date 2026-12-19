@@ -221,6 +221,16 @@ export const jumpingFrog: Guide = {
                         ],
                         face: 'front',
                     },
+                    {
+                        kind: 'crease',
+                        from: [0.422, 0.028],
+                        to: [-0.422, 0.872],
+                    },
+                    {
+                        kind: 'crease',
+                        from: [0.422, 0.872],
+                        to: [-0.422, 0.028],
+                    },
                     { kind: 'valley', from: [-0.5, 0.45], to: [0.5, 0.45] },
                     {
                         kind: 'arrow',

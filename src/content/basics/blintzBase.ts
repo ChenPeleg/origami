@@ -148,6 +148,16 @@ export const blintzBase: Guide = {
                         face: 'back',
                     },
                     {
+                        kind: 'crease',
+                        from: [-0.679, -0.679],
+                        to: [0.679, 0.679],
+                    },
+                    {
+                        kind: 'crease',
+                        from: [-0.679, 0.679],
+                        to: [0.679, -0.679],
+                    },
+                    {
                         kind: 'valley',
                         from: [0.742, -0.035],
                         to: [-0.035, 0.742],

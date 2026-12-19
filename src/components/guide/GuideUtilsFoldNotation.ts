@@ -33,6 +33,12 @@ export const FOLD_STROKES = {
         strokeWidth: 3.2,
         strokeDasharray: '14 5 2 5 2 5',
     },
+    /** guide line, a fold made earlier: thin gray line, kept in the background */
+    crease: {
+        className: 'fill-none stroke-ink/45',
+        strokeWidth: 1.6,
+        strokeLinecap: 'round',
+    },
     /** fold direction: coral arrow */
     arrow: ARROW_STROKE,
     /** fold behind: dotted coral arrow */

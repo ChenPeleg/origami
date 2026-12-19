@@ -110,6 +110,16 @@ export const waterbombBase: Guide = {
                         ],
                         face: 'front',
                     },
+                    {
+                        kind: 'crease',
+                        from: [0.679, -0.679],
+                        to: [-0.679, 0.679],
+                    },
+                    {
+                        kind: 'crease',
+                        from: [0.679, 0.679],
+                        to: [-0.679, -0.679],
+                    },
                     { kind: 'valley', from: [-0.757, 0], to: [0.757, 0] },
                     {
                         kind: 'arrow',

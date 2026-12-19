@@ -119,6 +119,7 @@ export const petalFold: Guide = {
                         ],
                         face: 'front',
                     },
+                    { kind: 'crease', from: [0, -0.04], to: [0, -0.96] },
                     { kind: 'valley', from: [0, -1], to: [0.293, -0.293] },
                     { kind: 'valley', from: [0, -1], to: [-0.293, -0.293] },
                     {

@@ -15,7 +15,7 @@ export interface DiagramPaper {
 
 /** A mark drawn on top of the paper, in viewBox units */
 export type DiagramMark =
-    | { kind: 'valley' | 'mountain'; path: string }
+    | { kind: 'valley' | 'mountain' | 'crease'; path: string }
     | { kind: 'arrow' | 'arrowBehind'; shaftPath: string; headPath: string }
     | { kind: 'dot'; cx: number; cy: number; r: number }
     | { kind: 'eye'; cx: number; cy: number; r: number }
@@ -72,7 +72,8 @@ export class FoldDiagramService extends AbstractBaseService {
     ): DiagramMark {
         switch (shape.kind) {
             case 'valley':
-            case 'mountain': {
+            case 'mountain':
+            case 'crease': {
                 const start = this.project(diagram, shape.from);
                 const end = this.project(diagram, shape.to);
                 return {
