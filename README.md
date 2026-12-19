@@ -70,6 +70,19 @@ Three models fold their base in a different way, so they keep their own steps, w
 
 Drawings hold no colors. A shape only says which side of the paper it is (`front`, `back`, `backShade`, `flap`), and the step page uses the `paperColor` and `flapColor` of the guide that is open. So the same bird base steps are red in the crane and orange in the flapping bird.
 
+### In-between stages
+
+Show every stage that the reader sees in their hands.
+
+**Give each action its own step, with its own picture:**
+
+- **Half-open folds:** a squash, petal, reverse or waterbomb fold gets a picture in the middle of the fold.
+- **The second side:** show a turn-over step (the loop arrow), then fold the other side step by step. Don't write "do the same on the back".
+- **Pairs:** make a neck and a tail, or a front wing and a back wing, in two steps. Two mirror folds that are made together can stay in one step.
+- **Fold and open again:** when a crease is needed later, show the fold that makes it.
+
+If the step has the same picture as the one before it, join the two texts instead.
+
 ### Guide lines
 
 A guide line shows where the paper was folded in an earlier step and opened again. It is a thin gray line that stops just short of the edges of the paper, so it stays in the background. In the guide files it is the `crease` shape, and the key on the step page explains it.

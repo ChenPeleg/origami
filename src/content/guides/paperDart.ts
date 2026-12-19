@@ -253,12 +253,12 @@ export const paperDart: Guide = {
         },
         {
             instruction: {
-                en: 'Fold the front wing over to the left. Fold the back wing the same way behind.',
-                he: 'קפלו את הכנף הקדמית שמאלה. קפלו את הכנף האחורית באותו אופן, לאחור.',
+                en: 'Fold the front wing over to the left.',
+                he: 'קפלו את הכנף הקדמית שמאלה.',
             },
             tip: {
-                en: 'both wings the same',
-                he: 'שתי כנפיים זהות',
+                en: 'edge to edge',
+                he: 'קצה לקצה',
             },
             diagram: {
                 scale: 137,
@@ -292,6 +292,62 @@ export const paperDart: Guide = {
                         kind: 'arrow',
                         from: [0.561, -0.557],
                         to: [0.02, -0.665],
+                        bend: 0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Fold the back wing the same way, behind.',
+                he: 'קפלו את הכנף האחורית באותו אופן, לאחור.',
+            },
+            tip: {
+                en: 'both wings the same',
+                he: 'שתי כנפיים זהות',
+            },
+            diagram: {
+                scale: 134,
+                origin: [160, 147],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.6, -0.85],
+                            [0, -0.85],
+                            [0, 0.85],
+                            [0.6, -0.599],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, -0.85],
+                            [0.338, -0.85],
+                            [0, 0.85],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.338, -0.85],
+                            [0.096, -0.95],
+                            [0, -0.718],
+                            [0, 0.85],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'mountain',
+                        from: [-0.01, 0.899],
+                        to: [0.348, -0.899],
+                    },
+                    {
+                        kind: 'arrowBehind',
+                        from: [0.541, -0.489],
+                        to: [0.013, -0.594],
                         bend: 0.3,
                     },
                 ],

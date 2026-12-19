@@ -173,12 +173,80 @@ export const squashFold: Guide = {
         },
         {
             instruction: {
-                en: 'Open each door pocket: pull its top layer out to the side and press the top corner flat into a triangle.',
-                he: 'פתחו את הכיס של כל דלת: משכו את השכבה העליונה הצידה והשטיחו את הפינה העליונה למשולש.',
+                en: 'Fold the top inner corner of each door out to its side edge, press, and open it again.',
+                he: 'קפלו את הפינה הפנימית העליונה של כל דלת אל הקצה הצדדי שלה, הדקו ופתחו שוב.',
             },
             tip: {
-                en: 'a squash fold',
-                he: 'קיפול מעיכה',
+                en: 'only guide lines',
+                he: 'רק קווי עזר',
+            },
+            diagram: {
+                scale: 246,
+                origin: [200, 67],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, -0.707],
+                            [0.354, -0.707],
+                            [0.354, 0],
+                            [-0.354, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, -0.707],
+                            [0, -0.707],
+                            [0, 0],
+                            [-0.354, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0, -0.707],
+                            [0.354, -0.707],
+                            [0.354, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'valley',
+                        from: [0.389, 0.035],
+                        to: [-0.035, -0.389],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.03, -0.04],
+                        to: [0.31, -0.31],
+                        bend: -0.3,
+                    },
+                    {
+                        kind: 'valley',
+                        from: [-0.389, 0.035],
+                        to: [0.035, -0.389],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [-0.03, -0.04],
+                        to: [-0.31, -0.31],
+                        bend: 0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Open the pocket of each door: pull its top layer out to the side.',
+                he: 'פתחו את הכיס של כל דלת: משכו את השכבה העליונה שלה הצידה.',
+            },
+            tip: {
+                en: 'both doors together',
+                he: 'שתי הדלתות יחד',
             },
             diagram: {
                 scale: 246,
@@ -214,8 +282,16 @@ export const squashFold: Guide = {
                         ],
                         face: 'front',
                     },
-                    { kind: 'valley', from: [0.354, 0], to: [0, -0.354] },
-                    { kind: 'valley', from: [-0.354, 0], to: [0, -0.354] },
+                    {
+                        kind: 'crease',
+                        from: [-0.325, -0.028],
+                        to: [-0.028, -0.325],
+                    },
+                    {
+                        kind: 'crease',
+                        from: [0.028, -0.325],
+                        to: [0.325, -0.028],
+                    },
                     {
                         kind: 'arrow',
                         from: [0.05, -0.55],
@@ -227,6 +303,120 @@ export const squashFold: Guide = {
                         from: [-0.05, -0.55],
                         to: [-0.62, -0.55],
                         bend: 0.25,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Halfway, it looks like this. Press the top corners flat into two triangles.',
+                he: 'באמצע הקיפול זה נראה כך. השטיחו את הפינות העליונות לשני משולשים.',
+            },
+            tip: {
+                en: 'a squash fold',
+                he: 'קיפול מעיכה',
+            },
+            diagram: {
+                scale: 241,
+                origin: [200, 65],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, -0.707],
+                            [0.354, -0.707],
+                            [0.354, 0],
+                            [-0.354, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0],
+                            [-0.354, -0.707],
+                            [0, -0.707],
+                            [0, -0.354],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0],
+                            [-0.53, -0.354],
+                            [-0.53, -0.707],
+                            [-0.354, -0.707],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0],
+                            [-0.212, -0.212],
+                            [-0.53, -0.354],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0],
+                            [0, -0.354],
+                            [-0.212, -0.212],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0],
+                            [0.354, -0.707],
+                            [0, -0.707],
+                            [0, -0.354],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0],
+                            [0.53, -0.354],
+                            [0.53, -0.707],
+                            [0.354, -0.707],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0],
+                            [0.212, -0.212],
+                            [0.53, -0.354],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0],
+                            [0, -0.354],
+                            [0.212, -0.212],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.46, -0.12],
+                        to: [0.72, -0.28],
+                        bend: 0.3,
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [-0.46, -0.12],
+                        to: [-0.72, -0.28],
+                        bend: -0.3,
                     },
                 ],
             },

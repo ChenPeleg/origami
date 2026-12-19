@@ -29,41 +29,31 @@ export const pig: Guide = {
             {
                 kind: 'poly',
                 points: [
-                    [-0.5, 0],
                     [-0.604, 0.179],
                     [-0.631, 0.076],
+                    [-0.5, 0],
                 ],
                 face: 'flap',
             },
             {
                 kind: 'poly',
                 points: [
+                    [-0.631, 0.076],
                     [-0.354, 0.354],
                     [0.354, 0.354],
                     [0.625, 0.083],
                     [0.61, 0],
                     [-0.5, 0],
-                    [-0.631, 0.076],
                 ],
                 face: 'back',
             },
             {
                 kind: 'poly',
                 points: [
+                    [0.354, 0.354],
                     [-0.354, 0.354],
-                    [0.354, 0.354],
-                    [0.354, 0],
                     [-0.354, 0],
-                ],
-                face: 'front',
-            },
-            {
-                kind: 'poly',
-                points: [
-                    [0.354, 0.354],
-                    [0.625, 0.083],
-                    [0.61, 0],
-                    [0.207, 0],
+                    [0.354, 0],
                 ],
                 face: 'front',
             },
@@ -74,6 +64,16 @@ export const pig: Guide = {
                     [-0.631, 0.076],
                     [-0.5, 0],
                     [-0.207, 0],
+                ],
+                face: 'front',
+            },
+            {
+                kind: 'poly',
+                points: [
+                    [0.354, 0.354],
+                    [0.625, 0.083],
+                    [0.61, 0],
+                    [0.207, 0],
                 ],
                 face: 'front',
             },
@@ -217,16 +217,16 @@ export const pig: Guide = {
         },
         {
             instruction: {
-                en: 'On each side, take the top layer at the middle and pull it out. The loose corners under it stay at the center. Press flat into a point.',
-                he: 'בכל צד, תפסו את אמצע השכבה העליונה ומשכו אותה החוצה. הפינות החופשיות שמתחתיה נשארות במרכז. השטיחו לקצה מחודד.',
+                en: 'On the right side, take the top layer at the middle and pull it out. The loose corners under it stay at the center. Press flat into a point.',
+                he: 'בצד ימין, תפסו את אמצע השכבה העליונה ומשכו אותה החוצה. הפינות החופשיות שמתחתיה נשארות במרכז. השטיחו לקצה מחודד.',
             },
             tip: {
-                en: 'two points, left and right',
-                he: 'שני קצוות, שמאל וימין',
+                en: 'one point',
+                he: 'קצה אחד',
             },
             diagram: {
                 scale: 246,
-                origin: [200, 150],
+                origin: [162, 150],
                 shapes: [
                     {
                         kind: 'poly',
@@ -283,6 +283,81 @@ export const pig: Guide = {
                         from: [0.05, 0],
                         to: [0.66, 0],
                         bend: -0.2,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Pull out the left side in the same way.',
+                he: 'משכו החוצה באותו אופן את הצד השמאלי.',
+            },
+            tip: {
+                en: 'two points, left and right',
+                he: 'שני קצוות, שמאל וימין',
+            },
+            diagram: {
+                scale: 246,
+                origin: [194, 150],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0.354],
+                            [0.354, 0.354],
+                            [0.707, 0],
+                            [0.354, -0.354],
+                            [-0.354, -0.354],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0.354],
+                            [0.354, 0.354],
+                            [0.354, 0],
+                            [-0.354, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, -0.354],
+                            [0.354, -0.354],
+                            [0.354, 0],
+                            [-0.354, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0.354],
+                            [0.707, 0],
+                            [0, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, -0.354],
+                            [0.707, 0],
+                            [0, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, -0.354],
+                            [-0.354, -0.354],
+                            [-0.354, 0.354],
+                            [0, 0.354],
+                        ],
+                        face: 'front',
                     },
                     {
                         kind: 'arrow',
@@ -386,8 +461,8 @@ export const pig: Guide = {
         },
         {
             instruction: {
-                en: 'Fold the two front corners down to make legs. Do the same behind.',
-                he: 'קפלו את שתי הפינות הקדמיות כלפי מטה כדי ליצור רגליים. חזרו על כך מאחור.',
+                en: 'Fold the two front corners down to make legs.',
+                he: 'קפלו את שתי הפינות הקדמיות כלפי מטה כדי ליצור רגליים.',
             },
             tip: {
                 en: 'legs point straight down',
@@ -458,16 +533,16 @@ export const pig: Guide = {
         },
         {
             instruction: {
-                en: 'Push the right tip straight in to make a flat snout. Push the left tip up between the layers to make a tail.',
-                he: 'דחפו את הקצה הימני ישר פנימה כדי ליצור חרטום שטוח. דחפו את הקצה השמאלי כלפי מעלה, בין השכבות, כדי ליצור זנב.',
+                en: 'Turn the paper over, from side to side.',
+                he: 'הפכו את הנייר, מצד לצד.',
             },
             tip: {
-                en: 'two inside reverse folds',
-                he: 'שני קיפולים הפוכים',
+                en: 'now the other side',
+                he: 'עכשיו הצד השני',
             },
             diagram: {
                 scale: 229,
-                origin: [192, 174],
+                origin: [200, 190],
                 shapes: [
                     {
                         kind: 'poly',
@@ -525,6 +600,169 @@ export const pig: Guide = {
                         ],
                         face: 'flap',
                     },
+                    { kind: 'turnOver', at: [0, 0.5] },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Fold the two corners on this side down in the same way.',
+                he: 'קפלו באותו אופן את שתי הפינות בצד הזה.',
+            },
+            tip: {
+                en: 'four legs',
+                he: 'ארבע רגליים',
+            },
+            diagram: {
+                scale: 229,
+                origin: [200, 179],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0.354],
+                            [0.207, 0],
+                            [0.354, -0.146],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0.354],
+                            [-0.207, 0],
+                            [-0.354, -0.146],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.707, 0],
+                            [-0.354, 0.354],
+                            [0.354, 0.354],
+                            [0.707, 0],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0.354],
+                            [-0.354, 0.354],
+                            [-0.354, 0],
+                            [0.354, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0.354],
+                            [-0.707, 0],
+                            [0, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0.354],
+                            [0.707, 0],
+                            [0, 0],
+                        ],
+                        face: 'front',
+                    },
+                    { kind: 'valley', from: [0.373, 0.4], to: [0.188, -0.046] },
+                    {
+                        kind: 'arrow',
+                        from: [0.034, 0.021],
+                        to: [0.345, -0.108],
+                        bend: 0.4,
+                    },
+                    {
+                        kind: 'valley',
+                        from: [-0.373, 0.4],
+                        to: [-0.188, -0.046],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [-0.034, 0.021],
+                        to: [-0.345, -0.108],
+                        bend: -0.4,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Push the right tip straight in between the layers to make a flat snout.',
+                he: 'דחפו את הקצה הימני ישר פנימה, בין השכבות, כדי ליצור חרטום שטוח.',
+            },
+            tip: {
+                en: 'an inside reverse fold',
+                he: 'קיפול הפוך פנימי',
+            },
+            diagram: {
+                scale: 229,
+                origin: [192, 174],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.707, 0],
+                            [-0.354, 0.354],
+                            [0.354, 0.354],
+                            [0.707, 0],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0.354],
+                            [-0.354, 0.354],
+                            [-0.354, 0],
+                            [0.354, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0.354],
+                            [-0.707, 0],
+                            [-0.207, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0.354],
+                            [0.707, 0],
+                            [0.207, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0.354],
+                            [0.354, -0.146],
+                            [0.207, 0],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0.354],
+                            [-0.354, -0.146],
+                            [-0.207, 0],
+                        ],
+                        face: 'flap',
+                    },
                     {
                         kind: 'valley',
                         from: [0.601, -0.049],
@@ -535,6 +773,80 @@ export const pig: Guide = {
                         from: [0.78, 0.03],
                         to: [0.64, 0.03],
                         bend: 0,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Push the left tip up between the layers to make a tail.',
+                he: 'דחפו את הקצה השמאלי כלפי מעלה, בין השכבות, כדי ליצור זנב.',
+            },
+            tip: {
+                en: 'the same kind of fold',
+                he: 'אותו סוג של קיפול',
+            },
+            diagram: {
+                scale: 229,
+                origin: [209, 174],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.707, 0],
+                            [-0.354, 0.354],
+                            [0.354, 0.354],
+                            [0.625, 0.083],
+                            [0.61, 0],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0.354],
+                            [-0.354, 0.354],
+                            [-0.354, 0],
+                            [0.354, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0.354],
+                            [-0.707, 0],
+                            [-0.207, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0.354],
+                            [0.625, 0.083],
+                            [0.61, 0],
+                            [0.207, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0.354],
+                            [0.354, -0.146],
+                            [0.207, 0],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0.354],
+                            [-0.354, -0.146],
+                            [-0.207, 0],
+                        ],
+                        face: 'flap',
                     },
                     {
                         kind: 'valley',
@@ -566,41 +878,31 @@ export const pig: Guide = {
                     {
                         kind: 'poly',
                         points: [
-                            [-0.5, 0],
                             [-0.604, 0.179],
                             [-0.631, 0.076],
+                            [-0.5, 0],
                         ],
                         face: 'flap',
                     },
                     {
                         kind: 'poly',
                         points: [
+                            [-0.631, 0.076],
                             [-0.354, 0.354],
                             [0.354, 0.354],
                             [0.625, 0.083],
                             [0.61, 0],
                             [-0.5, 0],
-                            [-0.631, 0.076],
                         ],
                         face: 'back',
                     },
                     {
                         kind: 'poly',
                         points: [
+                            [0.354, 0.354],
                             [-0.354, 0.354],
-                            [0.354, 0.354],
-                            [0.354, 0],
                             [-0.354, 0],
-                        ],
-                        face: 'front',
-                    },
-                    {
-                        kind: 'poly',
-                        points: [
-                            [0.354, 0.354],
-                            [0.625, 0.083],
-                            [0.61, 0],
-                            [0.207, 0],
+                            [0.354, 0],
                         ],
                         face: 'front',
                     },
@@ -611,6 +913,16 @@ export const pig: Guide = {
                             [-0.631, 0.076],
                             [-0.5, 0],
                             [-0.207, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0.354],
+                            [0.625, 0.083],
+                            [0.61, 0],
+                            [0.207, 0],
                         ],
                         face: 'front',
                     },

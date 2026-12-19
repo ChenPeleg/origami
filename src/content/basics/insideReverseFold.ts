@@ -160,8 +160,8 @@ export const insideReverseFold: Guide = {
         },
         {
             instruction: {
-                en: 'Open the two layers a little. Push the point up between them, along the same crease, and press flat.',
-                he: 'פתחו מעט את שתי השכבות. דחפו את הקצה כלפי מעלה ביניהן, לאורך אותו קו, והשטיחו.',
+                en: 'Open the two layers a little, and push the point up between them along the same crease. Halfway, it looks like this. Push it all the way up, and press flat.',
+                he: 'פתחו מעט את שתי השכבות, ודחפו את הקצה כלפי מעלה ביניהן, לאורך אותו קו. באמצע הקיפול זה נראה כך. דחפו עד למעלה והשטיחו.',
             },
             tip: {
                 en: 'the spine turns inside out',
@@ -169,36 +169,83 @@ export const insideReverseFold: Guide = {
             },
             diagram: {
                 scale: 174,
-                origin: [200, 217],
+                origin: [231, 201],
                 shapes: [
                     {
                         kind: 'poly',
                         points: [
-                            [-1, 0],
-                            [-0.414, 0.586],
-                            [1, 0],
+                            [0.077, -0.012],
+                            [-0.4, 0.061],
+                            [-0.516, 0.121],
+                            [0.336, -0.034],
                         ],
                         face: 'back',
                     },
                     {
                         kind: 'poly',
                         points: [
-                            [-0.414, 0.586],
-                            [-0.414, 0],
-                            [1, 0],
+                            [-0.966, 0.148],
+                            [0.077, -0.012],
+                            [0.336, -0.034],
+                            [-0.516, 0.121],
                         ],
                         face: 'front',
                     },
                     {
-                        kind: 'valley',
-                        from: [0.041, -0.031],
-                        to: [0.438, 0.28],
+                        kind: 'poly',
+                        points: [
+                            [0.077, -0.012],
+                            [0.608, 0.511],
+                            [0.336, -0.034],
+                        ],
+                        face: 'backShade',
                     },
                     {
-                        kind: 'arrow',
-                        from: [0.909, 0.015],
-                        to: [0.295, 0.8],
-                        bend: 0.3,
+                        kind: 'poly',
+                        points: [
+                            [0.608, 0.511],
+                            [0.077, -0.012],
+                            [0.336, -0.034],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.077, -0.012],
+                            [0.608, 0.511],
+                            [0.435, 0.178],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.435, 0.178],
+                            [0.608, 0.511],
+                            [0.077, -0.012],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.966, 0.148],
+                            [-0.284, 0.619],
+                            [0.435, 0.178],
+                            [0.077, -0.012],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.284, 0.619],
+                            [-0.4, 0.061],
+                            [0.077, -0.012],
+                            [0.435, 0.178],
+                        ],
+                        face: 'front',
                     },
                 ],
             },

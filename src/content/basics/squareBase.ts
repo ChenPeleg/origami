@@ -115,12 +115,12 @@ export const squareBase: Guide = {
         },
         {
             instruction: {
-                en: 'Lift the top flap on the right and open it between its two layers. Bring its tip over to the left corner, and press it flat into a square.',
-                he: 'הרימו את הדש העליון בצד ימין ופתחו אותו בין שתי השכבות שלו. הביאו את הקצה שלו אל הפינה השמאלית, והשטיחו אותו לריבוע.',
+                en: 'Lift the top flap on the right so it stands up, and open it between its two layers.',
+                he: 'הרימו את הדש העליון בצד ימין עד שיעמוד, ופתחו אותו בין שתי השכבות שלו.',
             },
             tip: {
-                en: 'a squash fold',
-                he: 'קיפול מעיכה',
+                en: 'put a finger inside',
+                he: 'הכניסו אצבע פנימה',
             },
             diagram: {
                 scale: 246,
@@ -141,6 +141,73 @@ export const squareBase: Guide = {
                         from: [0.56, -0.62],
                         to: [-0.54, -0.62],
                         bend: 0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Halfway, it looks like this. Bring the tip over to the left corner, and press the flap flat into a square.',
+                he: 'באמצע הקיפול זה נראה כך. הביאו את הקצה אל הפינה השמאלית, והשטיחו את הדש לריבוע.',
+            },
+            tip: {
+                en: 'a squash fold',
+                he: 'קיפול מעיכה',
+            },
+            diagram: {
+                scale: 246,
+                origin: [200, 63],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.707, -0.707],
+                            [-0.707, -0.707],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0, -0.707],
+                            [-0.707, -0.707],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [-0.59, -0.117],
+                            [-0.707, -0.707],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [-0.59, -0.117],
+                            [-0.306, -0.707],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [-0.306, -0.707],
+                            [0, -0.707],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [-0.2, -0.45],
+                        to: [-0.6, -0.62],
+                        bend: -0.25,
                     },
                 ],
             },
@@ -193,8 +260,8 @@ export const squareBase: Guide = {
         },
         {
             instruction: {
-                en: 'Squash the flap on the left in the same way: open it, bring its tip over to the right corner, and press it flat into a square. Then turn the paper so the open corners point at you.',
-                he: 'השטיחו באותו אופן את הדש בצד שמאל: פתחו אותו, הביאו את הקצה שלו אל הפינה הימנית והשטיחו לריבוע. אחר כך סובבו את הנייר כך שהפינות הפתוחות יפנו אליכם.',
+                en: 'Do the same with the flap on the left: lift it and open it between its two layers.',
+                he: 'עשו אותו דבר עם הדש בצד שמאל: הרימו אותו ופתחו אותו בין שתי השכבות שלו.',
             },
             tip: {
                 en: 'same move as before',
@@ -221,6 +288,73 @@ export const squareBase: Guide = {
                         from: [-0.56, -0.62],
                         to: [0.54, -0.62],
                         bend: -0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Bring the tip over to the right corner and press flat into a square. Then turn the paper so the open corners point at you.',
+                he: 'הביאו את הקצה אל הפינה הימנית והשטיחו לריבוע. אחר כך סובבו את הנייר כך שהפינות הפתוחות יפנו אליכם.',
+            },
+            tip: {
+                en: 'halfway there',
+                he: 'באמצע הדרך',
+            },
+            diagram: {
+                scale: 246,
+                origin: [113, 63],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.707, 0],
+                            [0.707, -0.707],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0, -0.707],
+                            [0.707, -0.707],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.59, -0.117],
+                            [0.707, -0.707],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.59, -0.117],
+                            [0.306, -0.707],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.306, -0.707],
+                            [0, -0.707],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.2, -0.45],
+                        to: [0.6, -0.62],
+                        bend: 0.25,
                     },
                 ],
             },

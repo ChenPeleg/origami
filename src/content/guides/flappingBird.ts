@@ -129,16 +129,16 @@ export const flappingBird: Guide = {
         ...stepsOfBase(birdBase),
         {
             instruction: {
-                en: 'There are two points at the bottom. Push each one up and out between its layers: one is the neck, one is the tail.',
-                he: 'למטה יש שני קצוות. דחפו כל אחד מהם החוצה ולמעלה, בין השכבות שלו: אחד הוא הצוואר ואחד הוא הזנב.',
+                en: 'There are two points at the bottom. Push the right one up and out between its layers. This is the neck.',
+                he: 'למטה יש שני קצוות. דחפו את הימני החוצה ולמעלה, בין השכבות שלו. זה הצוואר.',
             },
             tip: {
-                en: 'two inside reverse folds',
-                he: 'שני קיפולים הפוכים',
+                en: 'an inside reverse fold',
+                he: 'קיפול הפוך פנימי',
             },
             diagram: {
                 scale: 158,
-                origin: [200, 104],
+                origin: [195, 104],
                 shapes: [
                     {
                         kind: 'poly',
@@ -213,6 +213,96 @@ export const flappingBird: Guide = {
                         from: [0.047, -0.926],
                         to: [0.361, 0.101],
                         bend: 0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Push the left point up in the same way. This is the tail.',
+                he: 'דחפו באותו אופן את הקצה השמאלי. זה הזנב.',
+            },
+            tip: {
+                en: 'this one you will pull',
+                he: 'בו תמשכו אחר כך',
+            },
+            diagram: {
+                scale: 158,
+                origin: [200, 104],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, -0.35],
+                            [0.363, 0.189],
+                            [0.239, -0.423],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0, -0.35],
+                            [0.239, -0.423],
+                            [0.293, -0.293],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0, -1],
+                            [-0.293, -0.293],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, -0.35],
+                            [0, -0.293],
+                            [0.293, -0.293],
+                            [0.239, -0.423],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, -1],
+                            [0, -0.293],
+                            [-0.293, -0.293],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.293, -0.293],
+                            [0, 0.414],
+                            [-0.293, -0.293],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.414],
+                            [0, -0.293],
+                            [-0.293, -0.293],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.414],
+                            [0, -0.293],
+                            [0.293, -0.293],
+                        ],
+                        face: 'flap',
                     },
                     {
                         kind: 'valley',

@@ -239,12 +239,12 @@ export const windmillBase: Guide = {
         },
         {
             instruction: {
-                en: 'Take the loose corners hidden inside the middle. Pull them out to the sides and press flat, above and below.',
-                he: 'תפסו את הפינות החופשיות שמוסתרות באמצע. משכו אותן החוצה לצדדים והשטיחו, למעלה ולמטה.',
+                en: 'Two loose corners are hidden inside the upper half, at the middle. Pull them out to the sides and press flat.',
+                he: 'בתוך החצי העליון, ליד האמצע, מוסתרות שתי פינות חופשיות. משכו אותן החוצה לצדדים והשטיחו.',
             },
             tip: {
-                en: 'two little boats',
-                he: 'שתי סירות קטנות',
+                en: 'a little boat',
+                he: 'סירה קטנה',
             },
             diagram: {
                 scale: 260,
@@ -311,6 +311,72 @@ export const windmillBase: Guide = {
                         from: [-0.04, 0.07],
                         to: [-0.62, 0.07],
                         bend: 0.15,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Do the same with the lower half: pull out the two hidden corners and press flat.',
+                he: 'עשו אותו דבר בחצי התחתון: משכו החוצה את שתי הפינות המוסתרות והשטיחו.',
+            },
+            tip: {
+                en: 'two little boats',
+                he: 'שתי סירות קטנות',
+            },
+            diagram: {
+                scale: 246,
+                origin: [200, 150],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, -0.354],
+                            [0.354, -0.354],
+                            [0.354, 0.354],
+                            [-0.354, 0.354],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, -0.354],
+                            [0, -0.354],
+                            [0, 0],
+                            [0.354, 0.354],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, -0.354],
+                            [0, -0.354],
+                            [0, 0],
+                            [-0.354, 0.354],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0.354],
+                            [0.354, 0.354],
+                            [0.707, 0],
+                            [-0.707, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0],
+                            [0.354, 0],
+                            [0.354, -0.354],
+                            [-0.354, -0.354],
+                        ],
+                        face: 'front',
                     },
                     {
                         kind: 'arrow',

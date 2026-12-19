@@ -93,12 +93,12 @@ export const pictureFrame: Guide = {
     steps: [
         {
             instruction: {
-                en: 'Place the paper with one corner pointing at you, colored side down. Fold all four corners to the center, then open them again.',
-                he: 'הניחו את הנייר כשפינה אחת פונה אליכם והצד הצבעוני למטה. קפלו את ארבע הפינות אל המרכז ופתחו שוב.',
+                en: 'Place the paper with one corner pointing at you, colored side down. Fold it edge to edge both ways, and open it each time.',
+                he: 'הניחו את הנייר כשפינה אחת פונה אליכם והצד הצבעוני למטה. קפלו אותו צלע אל צלע בשני הכיוונים, ופתחו בכל פעם.',
             },
             tip: {
-                en: 'just guide lines',
-                he: 'רק קווי עזר',
+                en: 'this marks the center',
+                he: 'כך מסמנים את המרכז',
             },
             baseId: 'blintz-base',
             diagram: {
@@ -115,23 +115,168 @@ export const pictureFrame: Guide = {
                         ],
                         face: 'back',
                     },
-                    { kind: 'valley', from: [0.5, 0.55], to: [0.5, -0.55] },
-                    { kind: 'arrow', from: [0.94, 0], to: [0.1, 0], bend: 0.3 },
-                    { kind: 'valley', from: [-0.55, 0.5], to: [0.55, 0.5] },
-                    { kind: 'arrow', from: [0, 0.94], to: [0, 0.1], bend: 0.3 },
-                    { kind: 'valley', from: [-0.5, -0.55], to: [-0.5, 0.55] },
+                    {
+                        kind: 'valley',
+                        from: [-0.535, -0.535],
+                        to: [0.535, 0.535],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [-0.42, 0.42],
+                        to: [0.42, -0.42],
+                        bend: 0.25,
+                    },
+                    {
+                        kind: 'valley',
+                        from: [-0.535, 0.535],
+                        to: [0.535, -0.535],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.42, 0.42],
+                        to: [-0.42, -0.42],
+                        bend: -0.25,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Fold all four corners to the center.',
+                he: 'קפלו את ארבע הפינות אל המרכז.',
+            },
+            tip: {
+                en: 'corners just touch',
+                he: 'הפינות רק נוגעות',
+            },
+            baseId: 'blintz-base',
+            diagram: {
+                scale: 124,
+                origin: [200, 150],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 1],
+                            [1, 0],
+                            [0, -1],
+                            [-1, 0],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'crease',
+                        from: [0.472, 0.472],
+                        to: [-0.472, -0.472],
+                    },
+                    {
+                        kind: 'crease',
+                        from: [0.472, -0.472],
+                        to: [-0.472, 0.472],
+                    },
+                    { kind: 'valley', from: [0.52, 0.52], to: [0.52, -0.52] },
+                    {
+                        kind: 'arrow',
+                        from: [0.94, 0],
+                        to: [0.07, 0],
+                        bend: 0.3,
+                    },
+                    { kind: 'valley', from: [-0.52, 0.52], to: [0.52, 0.52] },
+                    {
+                        kind: 'arrow',
+                        from: [0, 0.94],
+                        to: [0, 0.07],
+                        bend: 0.3,
+                    },
+                    { kind: 'valley', from: [-0.52, -0.52], to: [-0.52, 0.52] },
                     {
                         kind: 'arrow',
                         from: [-0.94, 0],
-                        to: [-0.1, 0],
+                        to: [-0.07, 0],
                         bend: 0.3,
                     },
-                    { kind: 'valley', from: [0.55, -0.5], to: [-0.55, -0.5] },
+                    { kind: 'valley', from: [0.52, -0.52], to: [-0.52, -0.52] },
                     {
                         kind: 'arrow',
                         from: [0, -0.94],
-                        to: [0, -0.1],
+                        to: [0, -0.07],
                         bend: 0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Open all four corners again.',
+                he: 'פתחו שוב את ארבע הפינות.',
+            },
+            tip: {
+                en: 'you only need the lines',
+                he: 'צריך רק את הקווים',
+            },
+            diagram: {
+                scale: 124,
+                origin: [200, 150],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.5, 0.5],
+                            [0.5, -0.5],
+                            [-0.5, -0.5],
+                            [-0.5, 0.5],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.5, 0.5],
+                            [0, 0],
+                            [0.5, -0.5],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.5, 0.5],
+                            [-0.5, 0.5],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.5, -0.5],
+                            [0, 0],
+                            [-0.5, 0.5],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.5, -0.5],
+                            [0, 0],
+                            [-0.5, -0.5],
+                        ],
+                        face: 'flap',
+                    },
+                    { kind: 'arrow', from: [0.12, 0], to: [0.8, 0], bend: 0.2 },
+                    { kind: 'arrow', from: [0, 0.12], to: [0, 0.8], bend: 0.2 },
+                    {
+                        kind: 'arrow',
+                        from: [-0.12, 0],
+                        to: [-0.8, 0],
+                        bend: 0.2,
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0, -0.12],
+                        to: [0, -0.8],
+                        bend: 0.2,
                     },
                 ],
             },
@@ -158,6 +303,16 @@ export const pictureFrame: Guide = {
                             [-1, 0],
                         ],
                         face: 'back',
+                    },
+                    {
+                        kind: 'crease',
+                        from: [0.472, 0.472],
+                        to: [-0.472, -0.472],
+                    },
+                    {
+                        kind: 'crease',
+                        from: [0.472, -0.472],
+                        to: [-0.472, 0.472],
                     },
                     { kind: 'crease', from: [0.5, -0.46], to: [0.5, 0.46] },
                     { kind: 'crease', from: [0.46, 0.5], to: [-0.46, 0.5] },

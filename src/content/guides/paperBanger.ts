@@ -215,8 +215,41 @@ export const paperBanger: Guide = {
         },
         {
             instruction: {
-                en: 'Fold both long points down so their top edges meet in the middle.',
-                he: 'קפלו את שני הקצוות הארוכים כלפי מטה, כך שהצלעות העליונות שלהם ייפגשו באמצע.',
+                en: 'Fold it in half from side to side, then open it again.',
+                he: 'קפלו לחצי מצד לצד ופתחו שוב.',
+            },
+            tip: {
+                en: 'this marks the middle',
+                he: 'כך מסמנים את האמצע',
+            },
+            diagram: {
+                scale: 177,
+                origin: [200, 95],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.93, 0],
+                            [0.31, -0.62],
+                            [-0.31, -0.62],
+                            [-0.93, 0],
+                        ],
+                        face: 'front',
+                    },
+                    { kind: 'valley', from: [0, 0.05], to: [0, -0.67] },
+                    {
+                        kind: 'arrow',
+                        from: [-0.6, -0.2],
+                        to: [0.6, -0.2],
+                        bend: -0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Fold both long points down so their top edges lie along the middle line.',
+                he: 'קפלו את שני הקצוות הארוכים כלפי מטה, כך שהצלעות העליונות שלהם יונחו לאורך קו האמצע.',
             },
             tip: {
                 en: 'two points together',
@@ -236,6 +269,7 @@ export const paperBanger: Guide = {
                         ],
                         face: 'front',
                     },
+                    { kind: 'crease', from: [0, -0.04], to: [0, -0.58] },
                     { kind: 'valley', from: [0.035, 0.035], to: [-0.5, -0.5] },
                     {
                         kind: 'arrow',

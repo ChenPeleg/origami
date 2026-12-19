@@ -101,16 +101,16 @@ export const paperHat: Guide = {
         },
         {
             instruction: {
-                en: 'Fold both top corners down so they meet in the middle.',
-                he: 'קפלו את שתי הפינות העליונות כלפי מטה, כך שייפגשו באמצע.',
+                en: 'Fold it in half from side to side, then open it again.',
+                he: 'קפלו לחצי מצד לצד ופתחו שוב.',
             },
             tip: {
-                en: 'like a roof',
-                he: 'כמו גג',
+                en: 'this marks the middle',
+                he: 'כך מסמנים את האמצע',
             },
             diagram: {
-                scale: 253,
-                origin: [200, 41],
+                scale: 248,
+                origin: [200, 38],
                 shapes: [
                     {
                         kind: 'poly',
@@ -122,6 +122,40 @@ export const paperHat: Guide = {
                         ],
                         face: 'front',
                     },
+                    { kind: 'valley', from: [0, 0.05], to: [0, -0.95] },
+                    {
+                        kind: 'arrow',
+                        from: [-0.52, -0.5],
+                        to: [0.52, -0.5],
+                        bend: -0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Fold both top corners down to the middle line.',
+                he: 'קפלו את שתי הפינות העליונות כלפי מטה, אל קו האמצע.',
+            },
+            tip: {
+                en: 'like a roof',
+                he: 'כמו גג',
+            },
+            diagram: {
+                scale: 248,
+                origin: [200, 43],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.65, 0],
+                            [0.65, -0.9],
+                            [-0.65, -0.9],
+                            [-0.65, 0],
+                        ],
+                        face: 'front',
+                    },
+                    { kind: 'crease', from: [0, -0.04], to: [0, -0.86] },
                     {
                         kind: 'valley',
                         from: [0.035, 0.035],
