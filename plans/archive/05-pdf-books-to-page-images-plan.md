@@ -1,6 +1,6 @@
 # Plan: split the origami PDF books into named page images
 
-Status: **planned, not started.**
+Status: **superseded.** The books were split by following [plan 04](04-book-pages-to-images-plan.md), a duplicate of this one. The checkboxes below were never updated.
 
 ## 1. Goal and scope
 

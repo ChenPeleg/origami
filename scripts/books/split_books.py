@@ -1,6 +1,6 @@
 """Split the origami PDF books into named page images.
 
-See plans/04-book-pages-to-images-plan.md.
+See plans/archive/04-book-pages-to-images-plan.md.
 
     python -I scripts/books/split_books.py render   [--book <slug>]
     python -I scripts/books/split_books.py identify [--book <slug>]
