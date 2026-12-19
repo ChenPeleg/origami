@@ -1,6 +1,6 @@
 # Plan: remove the activity-approval template
 
-Status: **planned, not started.**
+Status: **implemented** on branch `claude/remove-template`.
 
 ## 1. Goal and scope
 
@@ -44,9 +44,9 @@ Baseline on 2026-12-19: lint has 0 errors and 1 warning (in `useAppInit.tsx`, wh
 
 ### Shared components (decision D-1)
 
-Delete the folders, stories and tests of `AppAccordion`, `AppDateInput`, `AppDropdown`, `AppFormField`, `AppMultiList`, `AppPopover`, `AppSelect`, `AppTextArea`, `AppToast`, `AppTooltip`. Some tests are beside the component and some are in `test/components/common/`.
+Delete the folders, stories and tests of `AppAccordion`, `AppDateInput`, `AppDropdown`, `AppFormField`, `AppMultiList`, `AppPopover`, `AppSelect`, `AppTextArea`. Some tests are beside the component and some are in `test/components/common/`.
 
-Keep `AppModal` and `@headlessui/react`: nothing uses them today, but the planned clear-progress dialog (plan 03, D-2) needs a modal.
+Keep `AppToast` and `AppTooltip` (owner decision). Keep `AppModal` and `@headlessui/react`: nothing uses them today, but the planned clear-progress dialog (plan 03, D-2) needs a modal.
 
 ### Tests
 
@@ -110,22 +110,22 @@ A missing key does not cause an error: the app shows the key name on screen. So 
 
 ## 6. Order of work
 
-One branch, `claude/remove-template`, one commit per step. After each step, `typecheck`, `lint`, `test` and `build` pass.
+One branch, `claude/remove-template`, done as one commit, because the parts depend on each other.
 
-- [ ] **0. Baseline:** `npm ci`, then confirm that all four checks pass before any change.
-- [ ] **1. Old app code:** pages, forms, user, API, query, dev helper, unused services, error page. Includes the service list, the resolver, the test bed and their tests, because they depend on each other.
-- [ ] **2. Shared components:** delete the unused ones with their stories, tests and docs.
-- [ ] **3. Text and config:** locale keys, feature flag, `userLsKey`, `confirm` and `location`, `.env*` files.
-- [ ] **4. Dependencies and tooling:** `package.json`, lockfile, Vite, Vitest and TypeScript config.
-- [ ] **5. Assets:** delete `icons.svg`; replace the favicon with an SVG of the app's own mark (the three folded triangles in `LayoutNavbarBrandLogo.tsx`).
-- [ ] **6. Docs:** README, Copilot instructions, Storybook docs, tick D-3 in plan 03.
-- [ ] **7. Final check:** section 7.
+- [x] **0. Baseline:** `npm ci`, then confirm that all four checks pass before any change.
+- [x] **1. Old app code:** pages, forms, user, API, query, dev helper, unused services, error page. Includes the service list, the resolver, the test bed and their tests, because they depend on each other.
+- [x] **2. Shared components:** delete the unused ones with their stories, tests and docs.
+- [x] **3. Text and config:** locale keys, feature flag, `userLsKey`, `confirm` and `location`, `.env*` files.
+- [x] **4. Dependencies and tooling:** `package.json`, lockfile, Vite, Vitest and TypeScript config.
+- [x] **5. Assets:** delete `icons.svg`; replace the favicon with an SVG of the app's own mark (the three folded triangles in `LayoutNavbarBrandLogo.tsx`).
+- [x] **6. Docs:** README, Copilot instructions, Storybook docs, tick D-3 in plan 03.
+- [x] **7. Final check:** section 7.
 
 ## 7. Done when
 
-- [ ] `npm ci`, `typecheck`, `lint`, `test` and `build` pass, and lint has no warnings.
-- [ ] `npm run test-storybook` and `npm run build-storybook` pass.
-- [ ] This search finds nothing:
+- [x] `npm ci`, `typecheck`, `lint`, `test` and `build` pass, and lint has no warnings.
+- [x] `npm run test-storybook` and `npm run build-storybook` pass.
+- [x] This search finds nothing:
 
   ```bash
   git grep -niE "activity.?approval|ActivityType|FormsData|axios|tanstack|react-query|swagger|openapi|localhost:8000|peula|starter.kit|טפסי|פעילות" \
@@ -133,9 +133,10 @@ One branch, `claude/remove-template`, one commit per step. After each step, `typ
   ```
 
   If `package-lock.json` still has a match, check with `npm ls <package>` that it comes from a tool that stays, not from our own dependency.
-- [ ] The built JS contains no `axios`, `authentication/` or `activity_approval`, and is smaller than 460 kB. Write down the new size.
-- [ ] Catalog, search, overview, step and done screens look the same as before, in Hebrew and English, at 375px and 1280px, and no raw key name appears.
-- [ ] The browser's network tab shows no API calls, and the new icon shows on the deployed site (it is served from a sub-path).
+- [x] The built JS contains no `axios`, `authentication/` or `activity_approval`, and is smaller than 460 kB. Result: 429 kB (112 kB gzip), from 510 kB on the `main` of that day.
+- [x] Catalog, search, overview, step and done screens look the same as before, in Hebrew and English, at 375px and 1280px, and no raw key name appears.
+- [x] The browser makes no API calls (only its own files and Google Fonts).
+- [ ] The new icon shows on the deployed site (it is served from a sub-path). Check after the deploy.
 
 ## 8. Risks
 
@@ -150,7 +151,7 @@ One branch, `claude/remove-template`, one commit per step. After each step, `typ
 
 | # | Question | Recommendation |
 |---|---|---|
-| D-1 | Delete the 10 shared components that no origami screen uses? | Yes. They still have the old look, and git history keeps them. Keep `AppModal` for the clear-progress dialog. |
+| D-1 | Delete the shared components that no origami screen uses? | **Decided:** delete 8, keep `AppToast` and `AppTooltip`. `AppModal` also stays, for the clear-progress dialog. |
 | D-2 | Is the app mark fine as the new browser tab icon? | Yes. It is already the logo in the navigation bar. |
 | D-3 | Remove the `staging` environment too? The deploy workflow only builds production. | Not in this change. It is general setup, not a trace of the old app. |
 
