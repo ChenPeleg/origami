@@ -293,7 +293,7 @@ Not done (by decision, see section 10):
 
 - [ ] D-1: PRD statuses (Completed, done steps).
 - [ ] D-2: sortable catalog table, 4 guides, clear-progress dialog.
-- [ ] D-3: delete the old activity-approval code (AC-22).
+- [x] D-3: delete the old activity-approval code (AC-22). Done later, in its own change.
 
 ## 10. Decisions for the owner
 

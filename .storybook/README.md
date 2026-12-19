@@ -1,6 +1,6 @@
 # Storybook Configuration
 
-This directory contains Storybook configuration files for the Activity Approval project.
+This directory contains Storybook configuration files for the Origami project.
 
 ## Files
 
@@ -39,7 +39,7 @@ The direction switcher is implemented via:
 
 ### Benefits
 
-- **Test RTL layouts**: Easily test how Hebrew and Arabic content looks in your components
+- **Test RTL layouts**: Easily test how Hebrew content looks in your components
 - **Consistency**: All stories automatically support direction switching without manual configuration
 - **Tailwind CSS Integration**: Works seamlessly with Tailwind's RTL utilities (requires `dir` attribute)
 

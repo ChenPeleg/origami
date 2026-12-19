@@ -1,10 +1,4 @@
 import { AbstractBaseService } from './AbstractBaseService';
-import { LocalStorageService } from '../LocalStorage.service.ts';
-import { FormsDataService } from '../FormsData.service.ts';
-import { LoggingService } from '../Logging.service.ts';
-import { VersionService } from '../Version.service.ts';
-import { TranslationService } from '../Translation.service.ts';
-import { WindowService } from '../Window.service.ts';
 
 /**
  * Type representing a constructor for a service class. The service class must extend `AbstractBaseService`.
@@ -66,31 +60,6 @@ export class ServicesResolver {
             );
         }
         return this._servicesMap.get(service) as InstanceType<T>;
-    }
-
-    // Convenience getters for commonly used services
-    get localStorageService(): LocalStorageService {
-        return this.getService(LocalStorageService);
-    }
-
-    get formsDataService(): FormsDataService {
-        return this.getService(FormsDataService);
-    }
-
-    get loggingService(): LoggingService {
-        return this.getService(LoggingService);
-    }
-
-    get versionService(): VersionService {
-        return this.getService(VersionService);
-    }
-
-    get translationService(): TranslationService {
-        return this.getService(TranslationService);
-    }
-
-    get windowService(): WindowService {
-        return this.getService(WindowService);
     }
 
     protected addServices(services: Array<ServiceInjectionMethod>) {

@@ -14,19 +14,17 @@ describe('WindowService', () => {
             WindowService
         );
 
-        expect(windowService.window.confirm('confirm?')).toBe(true);
-        expect(windowService.window.location.origin).toBe('http://localhost');
-        expect(windowService.window.location.port).toBe('3000');
+        expect(windowService.window).not.toBe(window);
+        expect(windowService.window.navigator.language).toBe('en-US');
     });
 
-    it('updates location href and port through the service', () => {
+    it('updates the document title through the service', () => {
         const windowService = new ServicesResolver([WindowService]).getService(
             WindowService
         );
 
-        windowService.window.location.port = '8000';
-        windowService.window.location.href = 'http://localhost:8000/admin/';
+        windowService.window.document.title = 'Paper Crane';
 
-        expect(windowService.window.location.port).toBe('8000');
+        expect(windowService.window.document.title).toBe('Paper Crane');
     });
 });

@@ -22,6 +22,5 @@
         "noImplicitAny": false,
         "noFallthroughCasesInSwitch": true
     },
-    "include": ["src", "test"],
-    "exclude": ["src/scripts"]
+    "include": ["src", "test"]
 }

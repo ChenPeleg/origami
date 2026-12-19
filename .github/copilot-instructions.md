@@ -2,16 +2,14 @@
 
 ## Project Overview
 
-This is a **React Starter Kit** — a minimal, opinionated boilerplate with working examples. New features are added gradually and kept purposeful. The goal is a clean base that future projects can build on, not a monolith.
+This is **Origami** — step-by-step origami guides in Hebrew and English. It is a mobile-first, front-end only app: no backend, no login and no network API calls; progress is saved in the browser. Requirements are in [`docs/prd.md`](../docs/prd.md).
 
 ## Tech Stack
 
 - **React 19** with TypeScript
 - **Vite 8** — build tool and dev server
 - **Tailwind CSS v4** — utility-first styling
-- **React Router v7** — file-based routing pattern
-- **TanStack Query v5** — server state and data fetching
-- **Axios** — HTTP client (wrapped in `src/services/Api.service.ts`)
+- **React Router v7** — hash routing, routes in `src/AppRoutes.tsx`
 - **Headless UI v2** — accessible unstyled components (used by `src/common/`)
 - **Storybook 10** — component documentation and interaction tests
 - **Vitest + Testing Library** — unit and integration tests
@@ -21,27 +19,22 @@ This is a **React Starter Kit** — a minimal, opinionated boilerplate with work
 
 ```
 src/
+├── assets/        # Hebrew and English texts
 ├── common/        # Shared, reusable UI components — prefer these over raw HTML
 ├── components/    # Active screens and feature-local component trees
 ├── config/        # Per-environment configuration (dev / staging / prod / tests)
-├── errors/        # Error boundary and custom error types
-├── generated/     # Auto-generated API types — DO NOT edit manually
+├── content/       # Origami guides and basics
 ├── hooks/         # Custom React hooks
-├── layouts/       # Starter-kit modal notice; active shell is components/layout
 ├── models/        # Domain model types and interfaces
-├── pages/         # Unrouted starter-kit example pages
-├── query/         # TanStack Query client setup and query hooks
-├── scripts/       # Code-generation helper scripts
-├── services/      # API, local storage, logging, translation, versioning
-├── stores/        # Global state via React context
-└── stories/       # Storybook stories
+├── services/      # Guides, progress, diagrams, translation, storage
+└── stores/        # Global state via React context
 ```
 
 ## Conventions
 
 ### Feature components (`src/components/`)
 - Follow the [concatenated-component-tree skill (v1.0.0)](https://github.com/ChenPeleg/skills/blob/v1.0.0/skills/concatenated-component-tree/SKILL.md).
-- Keep each feature in one flat folder; active route components live with their children, not in `src/pages/`.
+- Keep each feature in one flat folder; active route components live with their children.
 - A child's filename adds a segment to its parent's name (e.g. `GuideGrid` renders `GuideGridCard`); exported component names match filenames.
 - Preserve PascalCase in existing feature folders. Use kebab-case for greenfield features.
 - Shared pieces use the feature prefix (`GuideCover`); non-components use a `Utils` segment or live in `models/`.
@@ -49,7 +42,7 @@ src/
 - Only introduce a subfolder when a section grows past about six files, retaining full filename prefixes.
 
 ### Component library (`src/common/`)
-- Always prefer components from `src/common/` (e.g. `AppButton`, `AppInput`, `AppModal`, `AppSelect`, `AppToast`) over raw HTML equivalents.
+- Always prefer components from `src/common/` (e.g. `AppButton`, `AppInput`, `AppModal`, `AppToast`, `AppTooltip`) over raw HTML equivalents.
 - Import via the barrel: `import { AppButton } from '@/common'`.
 - Full props API is documented in [`src/common/README.md`](../src/common/README.md).
 
@@ -58,13 +51,8 @@ src/
 - Follow the existing class-ordering convention enforced by `prettier-plugin-tailwindcss`.
 
 ### State management
-- **Server state** → TanStack Query (`src/query/`).
 - **Global client state** → React context in `src/stores/`.
 - Avoid prop-drilling beyond two levels; lift state or use context.
-
-### API calls
-- All HTTP calls go through `src/services/Api.service.ts`. Do not call `axios` directly in components.
-- API types live in `src/generated/` and are regenerated with `npm run swagger-codegen`.
 
 ### TypeScript
 - All new files must be `.ts` or `.tsx`. No plain JavaScript.

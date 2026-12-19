@@ -4,7 +4,7 @@ import { appConfig } from '../config/appConfig.ts';
 import { EnvironmentType } from '../models/environmentType.ts';
 import { WindowMock } from '../../test/mocks/window.mock.ts';
 
-type WindowLike = Pick<Window, 'location' | 'confirm' | 'scrollTo'> & {
+type WindowLike = Pick<Window, 'scrollTo'> & {
     document: Pick<Document, 'documentElement' | 'title'>;
     navigator: Pick<Navigator, 'language'>;
 };
