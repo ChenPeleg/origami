@@ -137,8 +137,8 @@ export const flappingBird: Guide = {
                 he: 'שני קיפולים הפוכים',
             },
             diagram: {
-                scale: 175,
-                origin: [200, 99],
+                scale: 158,
+                origin: [200, 104],
                 shapes: [
                     {
                         kind: 'poly',

@@ -143,8 +143,8 @@ export const crane: Guide = {
                 he: 'להשאיר רווח קטנטן',
             },
             diagram: {
-                scale: 169,
-                origin: [200, 96],
+                scale: 158,
+                origin: [200, 100],
                 shapes: [
                     {
                         kind: 'poly',
@@ -236,8 +236,8 @@ export const crane: Guide = {
                 he: 'שני קיפולים הפוכים',
             },
             diagram: {
-                scale: 169,
-                origin: [200, 101],
+                scale: 158,
+                origin: [200, 104],
                 shapes: [
                     {
                         kind: 'poly',
