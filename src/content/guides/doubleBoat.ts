@@ -21,8 +21,8 @@ export const doubleBoat: Guide = {
     sheets: 1,
     minutes: 5,
     tape: 'stripes',
-    paperColor: '#3D8F8A',
-    flapColor: '#2F7A75',
+    paperColor: '#78BAB6',
+    flapColor: '#5DB2AC',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן'],
     cover: {
         scale: 246,

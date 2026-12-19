@@ -19,8 +19,8 @@ export const house: Guide = {
     sheets: 1,
     minutes: 4,
     tape: 'bands',
-    paperColor: '#D4574E',
-    flapColor: '#B9453D',
+    paperColor: '#D68D87',
+    flapColor: '#C2756F',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן', 'ציוד_עט'],
     cover: {
         scale: 246,

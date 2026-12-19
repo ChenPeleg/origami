@@ -19,8 +19,8 @@ export const paperBanger: Guide = {
     sheets: 1,
     minutes: 4,
     tape: 'stripes',
-    paperColor: '#F0B429',
-    flapColor: '#D99E1B',
+    paperColor: '#E6C373',
+    flapColor: '#D9B25B',
     requirementKeys: ['ציוד_דף_מלבני', 'ציוד_שולחן'],
     cover: {
         scale: 260,

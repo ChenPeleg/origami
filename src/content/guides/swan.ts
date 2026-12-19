@@ -21,8 +21,8 @@ export const swan: Guide = {
     sheets: 1,
     minutes: 5,
     tape: 'dots',
-    paperColor: '#9DB7D5',
-    flapColor: '#86A3C5',
+    paperColor: '#AFC1D6',
+    flapColor: '#98ADC6',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן'],
     cover: {
         scale: 235,

@@ -21,8 +21,8 @@ export const crane: Guide = {
     sheets: 1,
     minutes: 15,
     tape: 'stripes',
-    paperColor: '#D9534F',
-    flapColor: '#C24440',
+    paperColor: '#D98A87',
+    flapColor: '#C57775',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן'],
     cover: {
         scale: 260,

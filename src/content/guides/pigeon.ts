@@ -19,8 +19,8 @@ export const pigeon: Guide = {
     sheets: 1,
     minutes: 6,
     tape: 'dots',
-    paperColor: '#7A8FB8',
-    flapColor: '#6379A5',
+    paperColor: '#A0ACC5',
+    flapColor: '#8997B2',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן', 'ציוד_עט'],
     cover: {
         scale: 260,

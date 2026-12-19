@@ -21,8 +21,8 @@ export const pinwheel: Guide = {
     sheets: 1,
     minutes: 6,
     tape: 'dots',
-    paperColor: '#E0607E',
-    flapColor: '#C94C6A',
+    paperColor: '#DD8FA1',
+    flapColor: '#C9788B',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן'],
     cover: {
         scale: 175,

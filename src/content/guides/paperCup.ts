@@ -39,8 +39,8 @@ export const paperCup: Guide = {
     sheets: 1,
     minutes: 5,
     tape: 'dots',
-    paperColor: '#4FA9A5',
-    flapColor: '#3A9390',
+    paperColor: '#8ABEBC',
+    flapColor: '#67B6B3',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן', 'ציוד_נייר_שעווה'],
     cover: {
         scale: 300,

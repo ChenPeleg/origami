@@ -20,8 +20,8 @@ export const squashFold: Guide = {
     sheets: 1,
     minutes: 3,
     tape: 'dots',
-    paperColor: '#C98A3D',
-    flapColor: '#B2752B',
+    paperColor: '#CFAB80',
+    flapColor: '#C8985E',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן'],
     cover: {
         scale: 246,

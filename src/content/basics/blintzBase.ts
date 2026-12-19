@@ -20,8 +20,8 @@ export const blintzBase: Guide = {
     sheets: 1,
     minutes: 1,
     tape: 'bands',
-    paperColor: '#4C8DA8',
-    flapColor: '#3B7690',
+    paperColor: '#87AEBF',
+    flapColor: '#699DB4',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן'],
     cover: {
         scale: 175,

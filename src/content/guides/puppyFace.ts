@@ -50,8 +50,8 @@ export const puppyFace: Guide = {
     sheets: 1,
     minutes: 3,
     tape: 'stripes',
-    paperColor: '#EE8D6C',
-    flapColor: '#DC7350',
+    paperColor: '#E7A892',
+    flapColor: '#D58E76',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן', 'ציוד_עט'],
     cover: { ...FINISHED, shapes: finishedFace },
     steps: [

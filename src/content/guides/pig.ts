@@ -19,8 +19,8 @@ export const pig: Guide = {
     sheets: 1,
     minutes: 8,
     tape: 'dots',
-    paperColor: '#F2A0B0',
-    flapColor: '#E58A9C',
+    paperColor: '#EAABB7',
+    flapColor: '#DD95A3',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן', 'ציוד_עט'],
     cover: {
         scale: 260,

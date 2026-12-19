@@ -19,8 +19,8 @@ export const pictureFrame: Guide = {
     sheets: 1,
     minutes: 5,
     tape: 'bands',
-    paperColor: '#8C6BB1',
-    flapColor: '#785A9C',
+    paperColor: '#AC99C1',
+    flapColor: '#9884B0',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן'],
     cover: {
         scale: 248,

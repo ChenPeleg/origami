@@ -21,8 +21,8 @@ export const flappingBird: Guide = {
     sheets: 1,
     minutes: 12,
     tape: 'bands',
-    paperColor: '#E58A3C',
-    flapColor: '#CF742A',
+    paperColor: '#E0AA7D',
+    flapColor: '#D09565',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן'],
     cover: {
         scale: 260,

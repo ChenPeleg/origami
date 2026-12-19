@@ -19,8 +19,8 @@ export const catFace: Guide = {
     sheets: 1,
     minutes: 3,
     tape: 'dots',
-    paperColor: '#E9A03B',
-    flapColor: '#D0852A',
+    paperColor: '#E2B77C',
+    flapColor: '#D09F64',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן', 'ציוד_עט'],
     cover: {
         scale: 260,

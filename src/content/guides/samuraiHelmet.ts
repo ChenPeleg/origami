@@ -19,8 +19,8 @@ export const samuraiHelmet: Guide = {
     sheets: 1,
     minutes: 6,
     tape: 'bands',
-    paperColor: '#5B7DB1',
-    flapColor: '#47669A',
+    paperColor: '#91A4C1',
+    flapColor: '#748BB3',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן'],
     cover: {
         scale: 260,

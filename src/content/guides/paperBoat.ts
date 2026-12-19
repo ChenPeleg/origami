@@ -19,8 +19,8 @@ export const paperBoat: Guide = {
     sheets: 1,
     minutes: 8,
     tape: 'bands',
-    paperColor: '#3B82B8',
-    flapColor: '#2E6C9C',
+    paperColor: '#7DA8C9',
+    flapColor: '#5D95BF',
     requirementKeys: ['ציוד_דף_מלבני', 'ציוד_שולחן'],
     cover: {
         scale: 217,

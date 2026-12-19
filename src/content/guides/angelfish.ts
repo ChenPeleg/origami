@@ -19,8 +19,8 @@ export const angelfish: Guide = {
     sheets: 1,
     minutes: 6,
     tape: 'stripes',
-    paperColor: '#3E9BBF',
-    flapColor: '#2F83A6',
+    paperColor: '#81B5CA',
+    flapColor: '#60A5C2',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן', 'ציוד_עט'],
     cover: {
         scale: 175,

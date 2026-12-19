@@ -19,8 +19,8 @@ export const paperHat: Guide = {
     sheets: 1,
     minutes: 3,
     tape: 'stripes',
-    paperColor: '#D9705A',
-    flapColor: '#C25A45',
+    paperColor: '#D99A8D',
+    flapColor: '#C58275',
     requirementKeys: ['ציוד_דף_מלבני', 'ציוד_שולחן'],
     cover: {
         scale: 260,

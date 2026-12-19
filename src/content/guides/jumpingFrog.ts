@@ -19,8 +19,8 @@ export const jumpingFrog: Guide = {
     sheets: 1,
     minutes: 10,
     tape: 'stripes',
-    paperColor: '#5FA55A',
-    flapColor: '#4C8C48',
+    paperColor: '#94BB91',
+    flapColor: '#77AD74',
     requirementKeys: ['ציוד_דף_מלבני', 'ציוד_שולחן', 'ציוד_עט'],
     cover: {
         scale: 240,

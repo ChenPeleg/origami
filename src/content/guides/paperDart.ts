@@ -19,8 +19,8 @@ export const paperDart: Guide = {
     sheets: 1,
     minutes: 3,
     tape: 'dots',
-    paperColor: '#7FB069',
-    flapColor: '#679A52',
+    paperColor: '#A4C198',
+    flapColor: '#8BAF7C',
     requirementKeys: ['ציוד_דף_מלבני', 'ציוד_שולחן'],
     cover: {
         scale: 204,

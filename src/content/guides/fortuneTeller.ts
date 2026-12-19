@@ -21,8 +21,8 @@ export const fortuneTeller: Guide = {
     sheets: 1,
     minutes: 6,
     tape: 'bands',
-    paperColor: '#4FA3A5',
-    flapColor: '#3F8D8F',
+    paperColor: '#89BCBD',
+    flapColor: '#6EB1B2',
     requirementKeys: ['ציוד_דף_מרובע', 'ציוד_שולחן', 'ציוד_עט'],
     cover: {
         scale: 260,
