@@ -25,21 +25,29 @@ describe('Guides service', () => {
                 'cup',
                 'puppy',
                 'cat-face',
+                'ring-glider',
                 'house',
+                'piano',
                 'paper-hat',
                 'picture-frame',
                 'fortune-teller',
                 'paper-dart',
+                'jet-plane',
                 'paper-banger',
                 'swan',
                 'angelfish',
                 'pinwheel',
                 'double-boat',
+                'sailboat',
                 'pigeon',
                 'pig',
                 'samurai-helmet',
+                'kimono-doll',
+                'square-box',
+                'lotus-flower',
                 'paper-boat',
                 'flapping-bird',
+                'snail',
                 'jumping-frog',
                 'crane',
             ]);
@@ -155,6 +163,7 @@ describe('Guides service', () => {
 
             expect(result.guides.map((guide) => guide.id)).toEqual([
                 'double-boat',
+                'sailboat',
                 'paper-boat',
             ]);
         });

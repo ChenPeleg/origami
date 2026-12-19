@@ -186,8 +186,64 @@ export const catFace: Guide = {
         },
         {
             instruction: {
-                en: 'Turn the paper over. Draw two eyes and a nose.',
-                he: 'הפכו את הנייר. ציירו שתי עיניים ואף.',
+                en: 'Turn the paper over, from side to side.',
+                he: 'הפכו את הנייר, מצד לצד.',
+            },
+            tip: {
+                en: 'here is the face',
+                he: 'הנה הפנים',
+            },
+            diagram: {
+                scale: 260,
+                origin: [200, 261],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.645, 0.355],
+                            [0.5, 0.5],
+                            [-0.5, 0.5],
+                            [-0.645, 0.355],
+                            [-0.25, 0],
+                            [0.25, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.5, 0.5],
+                            [-0.5, 0.5],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.25, 0],
+                            [-0.328, 0.746],
+                            [-0.645, 0.355],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.645, 0.355],
+                            [0.328, 0.746],
+                            [0.25, 0],
+                        ],
+                        face: 'flap',
+                    },
+                    { kind: 'turnOver', at: [0, 0.85] },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Draw two eyes and a nose.',
+                he: 'ציירו שתי עיניים ואף.',
             },
             tip: {
                 en: 'add whiskers!',

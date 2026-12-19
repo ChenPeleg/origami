@@ -385,8 +385,70 @@ export const angelfish: Guide = {
         },
         {
             instruction: {
-                en: 'Turn the fish over and draw an eye.',
-                he: 'הפכו את הדג וציירו עין.',
+                en: 'Turn the paper over, from side to side.',
+                he: 'הפכו את הנייר, מצד לצד.',
+            },
+            tip: {
+                en: 'this is the front',
+                he: 'זה הצד הקדמי',
+            },
+            diagram: {
+                scale: 145,
+                origin: [131, 160],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.707, -0.707],
+                            [0.707, 0.707],
+                            [0, 0],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.707, 0.707],
+                            [0.707, 0],
+                            [0, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.707, 0],
+                            [0.707, -0.707],
+                            [0, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.707, 0.163],
+                            [0.946, -0.326],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.946, 0.326],
+                            [0.707, -0.163],
+                            [0, 0],
+                        ],
+                        face: 'flap',
+                    },
+                    { kind: 'turnOver', at: [0.1, 0.85] },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Draw an eye.',
+                he: 'ציירו עין.',
             },
             tip: {
                 en: 'swim!',

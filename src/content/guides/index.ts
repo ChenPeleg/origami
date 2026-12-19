@@ -6,18 +6,26 @@ import { doubleBoat } from './doubleBoat';
 import { flappingBird } from './flappingBird';
 import { fortuneTeller } from './fortuneTeller';
 import { house } from './house';
+import { jetPlane } from './jetPlane';
 import { jumpingFrog } from './jumpingFrog';
+import { kimonoDoll } from './kimonoDoll';
+import { lotusFlower } from './lotusFlower';
 import { paperBanger } from './paperBanger';
 import { paperBoat } from './paperBoat';
 import { paperCup } from './paperCup';
 import { paperDart } from './paperDart';
 import { paperHat } from './paperHat';
+import { piano } from './piano';
 import { pictureFrame } from './pictureFrame';
 import { pig } from './pig';
 import { pigeon } from './pigeon';
 import { pinwheel } from './pinwheel';
 import { puppyFace } from './puppyFace';
+import { ringGlider } from './ringGlider';
+import { sailboat } from './sailboat';
 import { samuraiHelmet } from './samuraiHelmet';
+import { snail } from './snail';
+import { squareBox } from './squareBox';
 import { swan } from './swan';
 
 /** The bundled guides, in catalog order: easiest first. */
@@ -25,21 +33,29 @@ export const GUIDES: Guide[] = [
     paperCup,
     puppyFace,
     catFace,
+    ringGlider,
     house,
+    piano,
     paperHat,
     pictureFrame,
     fortuneTeller,
     paperDart,
+    jetPlane,
     paperBanger,
     swan,
     angelfish,
     pinwheel,
     doubleBoat,
+    sailboat,
     pigeon,
     pig,
     samuraiHelmet,
+    kimonoDoll,
+    squareBox,
+    lotusFlower,
     paperBoat,
     flappingBird,
+    snail,
     jumpingFrog,
     crane,
 ];

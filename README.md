@@ -38,6 +38,34 @@ Every guide is a typed `Guide` object (`src/models/Guide.ts`) in `src/content/`:
 
 Search covers all of them.
 
+### Rules for every guide
+
+**The whole model, from the first fold**
+
+1. A guide starts with a flat sheet and shows every fold, including all the folds of its base. The reader never has to open another guide to continue.
+2. The folds of a base are written once, in the base. Models read them with `stepsOfBase`, and those steps show the name of the base with a link to its guide.
+3. Give each action its own step, with its own picture. Every stage on the page in the book should be in our guide too. See "In-between stages".
+4. A fold that opens or turns inside out (squash, petal, reverse, waterbomb, a box corner) also gets a picture of the half-open paper.
+5. Turning over a model is its own step, with the loop arrow. Then show the folds of the second side step by step. Only a sheet that has no flaps yet may be turned in the text of the next step.
+
+**The pictures**
+
+6. A step shows the paper **before** its fold, with the fold line and an arrow for each move. The last step shows the finished model, without lines or arrows.
+7. If the step folds to a line or a point from an earlier step, show that earlier fold as a thin guide line. See "Guide lines".
+8. Drawings are computed from the folds, never traced or drawn by eye. The paper must not stretch, tear or pass through itself.
+9. A drawing says only which side of the paper it shows. The colors come from the guide that is open, so every model has its own soft `paperColor` and a slightly darker `flapColor`.
+
+**The words**
+
+10. All drawings and all wording are our own. No pictures or text from a book.
+11. Write every text in English and Hebrew: short sentences, plain words, and one short, friendly tip for each step.
+12. Say which side of the paper is up in the first step.
+
+**Before it is finished**
+
+13. Look at the picture of every step, in order. Each one must follow from the step before it.
+14. Run `npm run test` and `npm run lint`, and open the new guide in the app in both languages.
+
 ### A base is written once
 
 Many models start from the same base. The folds of a base live only in the guide of the base, and a model reads them with `stepsOfBase` (`src/content/basics/stepsOfBase.ts`):
@@ -55,10 +83,10 @@ steps: [
 | Base | Used by |
 |---|---|
 | Kite | Swan, Inside Reverse Fold, Outside Reverse Fold |
-| Blintz | Fortune Teller |
+| Blintz | Fortune Teller, Lotus Flower, Kimono Doll, Square Box |
 | Square | Bird Base, Petal Fold |
-| Windmill | Pinwheel, Double Boat |
-| Bird | Crane, Flapping Bird |
+| Windmill | Pinwheel, Double Boat, Sailboat |
+| Bird | Crane, Flapping Bird, Snail |
 
 Three models fold their base in a different way, so they keep their own steps, with `baseId` set by hand. A change to the base does not reach them:
 
@@ -128,7 +156,7 @@ In the generator, start the steps of the model with `...fromBase('<base id>', <b
 
 `test/content/guideLines.test.ts` checks that a step whose text sends the reader to an earlier fold shows a guide line, and that finished models have none.
 
-`sharedBases.test.ts` has two lists of exceptions: `OWN_WAY` (the three models above) and `TURNED_OVER` (Fortune Teller, whose first own step turns the paper over, so only the outer size is compared).
+`sharedBases.test.ts` has one list of exceptions: `OWN_WAY` (the three models above).
 
 ## Getting Started
 
