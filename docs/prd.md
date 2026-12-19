@@ -45,7 +45,7 @@ Source: `spec/prd-notes.txt` (read-only). Every requirement cites a note (N1-N7,
 
 **In scope for v1**
 - Static, client-only app with no server. (N1, N7)
-- Exactly 4 guides with pictures: 2 Beginner, 1 Intermediate, 1 Advanced, ordered simple to complex. (N2, N3, Q-1, A-9)
+- 20 guides: 16 Beginner, 4 Intermediate, with pictures, ordered simple to complex. More can be added. (N2, N3, Q-1, A-9)
 - Hebrew and English (Hebrew is right-to-left, A-4). (N4)
 - Clean, simple, modern visuals. (N5)
 - SVG illustrations with no dependency on Figma. (N6)
@@ -74,7 +74,7 @@ Source: `spec/prd-notes.txt` (read-only). Every requirement cites a note (N1-N7,
 
 ## 5. User stories
 
-- **US-1.** As a learner, I want to browse a list of basic origami guides, so that I can choose one of the 4 guides. (N2, A-9, A-17)
+- **US-1.** As a learner, I want to browse a list of basic origami guides, so that I can choose one of them. (N2, A-9, A-17)
 - **US-2.** As a learner, I want each step shown with a picture and short text, so that I can see what to fold. (N2, N6)
 - **US-3.** As a learner, I want guides and steps to run from very simple to more complex, so that I build skill gradually. (N3)
 - **US-4.** As a learner, I want to choose Hebrew or English, so that I can use my language. (N4)
@@ -109,7 +109,7 @@ New in this round (NEW, source: owner request 2026-11-08):
 - Each guide has a difficulty level on a fixed scale, Beginner to Advanced (A-15).
 - The catalog is sorted simplest to most complex and shows each level.
 - Steps within a guide go from basic to harder folds in fixed order.
-- v1 ships exactly 4 guides: 2 Beginner, 1 Intermediate, 1 Advanced. (N2, N3, Q-1 B, A-9)
+- v1 ships 20 guides: 16 Beginner, 4 Intermediate. (N2, N3, Q-1 B, A-9)
 - Any guide can be opened at any time. The order is a recommendation, not a lock (A-16).
 
 ### 6.3 Step flow
@@ -195,7 +195,7 @@ Saved data holds one record per guide (status, current step, done steps, last-up
 - **S-2** Each step has its own clear image and each guide has a cover image. (N2, N6)
 - **S-3** The visual language is consistent (palette, stroke weight, corners). (N5)
 - **S-4** A fixed fold-notation key (valley, mountain, arrows, paper sides) is used, with styles that do not depend on color alone (A-28).
-- **S-5** Each image shows the paper state after the step and marks the fold or part acted on.
+- **S-5** Each image shows the paper state before the step and marks the fold or part acted on.
 - **S-6** SVGs use `viewBox`, no fixed pixel size and no embedded raster images. (N6)
 - **S-7** Each SVG is at most 20 KB, with no external references. (N1, N6, Q-6 A)
 - **S-8** SVGs hold no text. Colors use CSS variables or `currentColor`. (N4)
@@ -229,11 +229,11 @@ Format: `AC-n`, a checkable statement, covered stories, requirement IDs, verific
 
 ### 9.1 Content and progression
 
-- **AC-1.** Given the app opens, when the catalog renders, then it lists exactly 4 bundled guides (2 Beginner, 1 Intermediate, 1 Advanced), each with title, cover image and difficulty level. Covers: US-1, US-3. Reqs: G1, Q-1 B, 6.2, A-9, A-15, A-17, S-2, TC-5. Verify: test.
+- **AC-1.** Given the app opens, when the catalog renders, then it lists all 20 bundled guides (16 Beginner, 4 Intermediate), each with title, cover image and difficulty level. Covers: US-1, US-3. Reqs: G1, Q-1 B, 6.2, A-9, A-15, A-17, S-2, TC-5. Verify: test.
 - **AC-2.** Given a guide in the catalog, when selected, then an overview shows the finished-model image, difficulty, step count and a Start button (Resume if progress exists). Covers: US-1, US-9. Reqs: 6.3, UX-7. Verify: test.
 - **AC-3.** Given the catalog, then guides are ordered Beginner to Advanced and show their level. Covers: US-3. Reqs: G2, A-15. Verify: test.
 - **AC-4.** Given any guide, it opens regardless of other guides' status (no locks). Covers: US-1, US-3. Reqs: A-16. Verify: test.
-- **AC-5.** Given each of the 4 guides, every step has a sequential number starting at 1 with no gaps, a non-empty instruction in he and en, and exactly one SVG diagram (1 step = 1 SVG file, none shared or missing). Step order is fixed in the data; a manual review by the owner confirms steps run from basic to harder folds. Covers: US-2, US-3. Reqs: 6.1, 6.2, UX-5, S-2, TC-5, L-7. Verify: test (schema and file-existence check) plus manual order review.
+- **AC-5.** Given each bundled guide, every step has a sequential number starting at 1 with no gaps, a non-empty instruction in he and en, and exactly one SVG diagram (1 step = 1 SVG file, none shared or missing). Step order is fixed in the data; a manual review by the owner confirms steps run from basic to harder folds. Covers: US-2, US-3. Reqs: 6.1, 6.2, UX-5, S-2, TC-5, L-7. Verify: test (schema and file-existence check) plus manual order review.
 - **AC-6.** Given the step view, it shows the image, the instruction and "Step n of N". Covers: US-2. Reqs: UX-5, UX-7. Verify: test.
 - **AC-7.** Difficulty is shown with a text label or icon, not color alone. Covers: US-3, US-8. Reqs: UX-6, AX-4. Verify: test, manual.
 
@@ -296,7 +296,7 @@ Format: `AC-n`, a checkable statement, covered stories, requirement IDs, verific
 - **AC-44.** Every guide has an SVG cover and every step its own SVG, stored in the repo; no raster diagrams, no Figma dependency. Covers: US-2, US-11a. Reqs: S-1, S-2, TC-6, G5, SM4. Verify: asset audit.
 - **AC-45.** Each SVG has a `viewBox`, no fixed width/height, no external references, no `<text>`, uses CSS variables or `currentColor`, and is at most 20 KB (Q-6 A). Covers: US-2, US-11a. Reqs: S-6, S-7, S-8, L-9, A-14, Q-6 A. Verify: lint script.
 - **AC-46.** Each SVG has an accessible title tied to localized alt text; the alt text is non-empty in both he and en for every step and cover image (a missing or empty alt fails the check); and the step text describes the action in words. Covers: US-2, US-11a. Reqs: AX-5, S-9, L-6, L-7. Verify: test.
-- **AC-47.** Sample SVGs share one style and one fold-notation key not reliant on color alone; each shows the paper state after the step and marks the part acted on. Covers: US-2, US-8, US-11a. Reqs: S-3, S-4, S-5, AX-4, A-28. Verify: manual.
+- **AC-47.** Sample SVGs share one style and one fold-notation key not reliant on color alone; each shows the paper state before the step and marks the part acted on. Covers: US-2, US-8, US-11a. Reqs: S-3, S-4, S-5, AX-4, A-28. Verify: manual.
 - **AC-48.** Sign-off gate: the PRD is not approved until the owner has reviewed 2 sample SVGs and recorded approval in section 13. Covers: US-11a. Reqs: S-11, N6, Q-7 A. Verify: manual.
 - **AC-49.** (Not v1.) SVG parts use consistent names so a later 3D or animated version is possible; not needed for v1 function and not a v1 release gate. Covers: US-11b. Reqs: S-10, TC-7, N2. Verify: manual.
 
@@ -306,9 +306,9 @@ Format: `AC-n`, a checkable statement, covered stories, requirement IDs, verific
 - **AC-54.** Given a 320-430 px viewport, then Catalog and Search are inside a collapsible menu (closed by default, opened and closed by a toggle button with `aria-expanded`), the logo and language switch stay visible, and every navbar target is at least 44x44 CSS px. Covers: US-13. Reqs: A-33, A-22. Verify: test, manual on phone.
 - **AC-55.** Given Hebrew (RTL), then the navbar layout is mirrored (logo at the inline start) and directional icons are flipped; in English (LTR) they are not. Covers: US-12, US-13. Reqs: A-33. Verify: test, manual.
 - **AC-56.** Given a query, when the user types, then the guides are filtered as they type by name, level or tags, case-insensitively and by substring, in the active language (the English name also matches); this makes no network request. Covers: US-14. Reqs: A-30, A-31, N1. Verify: test (including network-call check).
-- **AC-57.** Given an empty query, then all 4 guides are shown. Covers: US-14. Reqs: A-32. Verify: test.
+- **AC-57.** Given an empty query, then all guides are shown. Covers: US-14. Reqs: A-32. Verify: test.
 - **AC-58.** Given a query with no matches, then an empty state with a message and a "clear search" action is shown, and activating the action restores all guides. Covers: US-14. Reqs: A-32. Verify: test.
-- **AC-59.** The catalog table has the columns name, level, pieces and time (minutes), with a value in every column for all 4 guides. Covers: US-15. Reqs: A-34. Verify: test.
+- **AC-59.** The catalog table has the columns name, level, pieces and time (minutes), with a value in every column for every guide. Covers: US-15. Reqs: A-34. Verify: test.
 - **AC-60.** Given a column header, when activated, then rows sort by that column, toggling ascending and descending, and the header exposes `aria-sort`; level sorts by the fixed scale (A-15), pieces and time sort numerically; the default order is simple to complex. Covers: US-16. Reqs: A-35, A-15. Verify: test.
 - **AC-61.** Given a row, when activated, then the guide overview opens. Covers: US-15. Reqs: A-35. Verify: test.
 - **AC-62.** Given a 320-430 px viewport, then the table is shown as stacked cards with name, level, pieces and time, with no horizontal scroll, and a sort control is still available. Covers: US-17. Reqs: A-35, Q-12. Verify: test, manual on phone.
@@ -339,7 +339,7 @@ Format: `AC-n`, a checkable statement, covered stories, requirement IDs, verific
 | US-17 | AC-62, 63 |
 | US-18 | AC-64 |
 
-Gaps: P-6 (store disclosure) has no v1 AC because packaging is out of v1; AX-9 (dark mode) is optional. The AC-45 size budget is set (20 KB per SVG, Q-6 A). AC-1 (4 guides, Q-1 B) and AC-25 (Q-2 A) are no longer pending. AC-36's browser version list is still open (Q-8). AC-37 and AC-48 depend on owner judgement and sign-off. AC-49 (US-11b) is not a v1 criterion.
+Gaps: P-6 (store disclosure) has no v1 AC because packaging is out of v1; AX-9 (dark mode) is optional. The AC-45 size budget is set (20 KB per SVG, Q-6 A). AC-1 (number of guides, Q-1) and AC-25 (Q-2 A) are no longer pending. AC-36's browser version list is still open (Q-8). AC-37 and AC-48 depend on owner judgement and sign-off. AC-49 (US-11b) is not a v1 criterion.
 
 ## 10. Risks
 
@@ -350,7 +350,7 @@ Gaps: P-6 (store disclosure) has no v1 AC because packaging is out of v1; AX-9 (
 | R-3 | Router history mode breaks under Capacitor or static hosting. | Choose a routing mode that needs no rewrites (TC-4). |
 | R-4 | Leftover API, auth and activity code adds weight or network calls. | Strip it (Q-5 A, TC-12). Guard with AC-22. |
 | R-5 | Blind RTL mirroring corrupts fold diagrams. | L-10. Decide per image (N4, N6). |
-| R-6 | Content and SVG authoring effort is high for 4 guides. | Cap at 4 guides (Q-1 B). Owner reviews 2 sample SVGs before approval (Q-7). |
+| R-6 | Content and SVG authoring effort is high. | Drawings are generated from a folding simulation. Owner reviews 2 sample SVGs before approval (Q-7). |
 | R-7 | A user reopens the app offline and it does not load. | Accepted in v1 (Q-3 B, TC-11). Deferred to Capacitor. |
 
 ## 11. Assumptions
@@ -365,7 +365,7 @@ Gaps: P-6 (store disclosure) has no v1 AC because packaging is out of v1; AX-9 (
 | A-6 | "In the stalls via capacitor" means app stores via Capacitor. v1 must not block it. Capacitor packaging is after the first release. |
 | A-7 | The default language follows the browser, falling back to English. If the user has no saved choice, the first-use language is chosen by that rule (Q-2). |
 | A-8 | "Progress" means which guides and steps are done plus the current position, stored per device with no sync, export or import in v1. The data is a few KB, so `localStorage` is enough. |
-| A-9 | A catalog screen exists. The list of guides in v1 is 4 guides: 2 Beginner, 1 Intermediate, 1 Advanced (Q-1 B). The models are chosen in Design. |
+| A-9 | A catalog screen exists. The list of guides in v1 is 20 guides: 16 Beginner, 4 Intermediate (Q-1, updated 2026-12-19). The models are chosen in Design. |
 | A-10 | Arabic, which exists in the code, is dropped from the product. |
 | A-11 | The product is a front end that works offline once the page is loaded, with all assets bundled. Reopening offline is deferred to Capacitor (Q-3 B). No service worker or PWA is required. |
 | A-12 | The existing activity-approval features are not part of this product. The repo is reused and that code is stripped (Q-5 A, TC-12, AC-22). |

@@ -1,5 +1,7 @@
 import { ServicesTestBed } from '../providers/ServicesTestBed.ts';
 import { GuidesService } from '../../src/services/Guides.service.ts';
+import en from '../../src/assets/locales/en.json';
+import he from '../../src/assets/locales/he.json';
 import { Language } from '../../src/models/Language.ts';
 import { beforeEach, describe, it, expect } from 'vitest';
 
@@ -15,7 +17,40 @@ describe('Guides service', () => {
             expect(service.getAllGuides().map((guide) => guide.id)).toEqual([
                 'cup',
                 'puppy',
+                'cat-face',
+                'house',
+                'paper-hat',
+                'picture-frame',
+                'fortune-teller',
+                'paper-dart',
+                'paper-banger',
+                'swan',
+                'angelfish',
+                'pinwheel',
+                'double-boat',
+                'pigeon',
+                'pig',
+                'samurai-helmet',
+                'paper-boat',
+                'flapping-bird',
+                'jumping-frog',
+                'crane',
             ]);
+        });
+
+        it('should list the guides from the easiest level to the hardest', () => {
+            const levels = service.getAllGuides().map((guide) => guide.level);
+
+            expect(levels).toEqual([...levels].sort());
+        });
+
+        it('should have a translation for every requirement', () => {
+            service.getAllGuides().forEach((guide) => {
+                guide.requirementKeys.forEach((key) => {
+                    expect(en).toHaveProperty([key]);
+                    expect(he).toHaveProperty([key]);
+                });
+            });
         });
 
         it('should have complete content in every language', () => {
@@ -46,7 +81,7 @@ describe('Guides service', () => {
         });
 
         it('should return null for an unknown or missing id', () => {
-            expect(service.getGuideById('crane')).toBeNull();
+            expect(service.getGuideById('unicorn')).toBeNull();
             expect(service.getGuideById(undefined)).toBeNull();
         });
     });
@@ -80,7 +115,12 @@ describe('Guides service', () => {
         });
 
         it('should return every guide that matches', () => {
-            expect(service.searchGuides('fold').guides).toHaveLength(2);
+            const result = service.searchGuides('boat');
+
+            expect(result.guides.map((guide) => guide.id)).toEqual([
+                'double-boat',
+                'paper-boat',
+            ]);
         });
 
         it('should be empty when nothing matches', () => {

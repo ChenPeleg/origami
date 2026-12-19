@@ -22,7 +22,7 @@ Earlier round:
 - The acceptance-criteria output was lost, so section 9 was reconstructed. This round it was re-run.
 
 This round (all 7 owner answers matched my recommendations, so nothing was overridden):
-- Q-1: 4 guides gives enough easy-to-complex range, but raises illustration workload and review effort.
+- Q-1 (updated 2026-12-19: now 20 guides): 4 guides gives enough easy-to-complex range, but raises illustration workload and review effort.
 - Q-3: offline works only for an already-loaded page. This gives up offline reopening until Capacitor.
 - Q-4: Jump keeps other marks. Predictable, but Jump from Not started or Completed is still undefined.
 - Q-7: the SVG sample review gates approval. Quality is protected, and approval is delayed.
