@@ -1,6 +1,6 @@
 # Plan: port the Birch & Washi mockup into the React app
 
-Status: **implemented.** Progress is tracked in [section 9](#9-order-of-work); what changed while building is in [section 11](#11-implementation-notes). Source of truth for the look and behaviour is [`docs/design/demo.html`](../docs/design/demo.html) (the page GitHub Pages serves today). Source of truth for requirements is [`docs/prd.md`](../docs/prd.md).
+Status: **implemented.** Progress is tracked in [section 9](#9-order-of-work); what changed while building is in [section 11](#11-implementation-notes). Source of truth for the look and behaviour is [`docs/design/demo.html`](../../docs/design/demo.html) (the page GitHub Pages serves today). Source of truth for requirements is [`docs/prd.md`](../../docs/prd.md).
 
 ## 1. Goal and scope
 
