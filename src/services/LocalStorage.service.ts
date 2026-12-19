@@ -6,8 +6,6 @@ import { LocalStorageMock } from '../../test/mocks/localStorage.mock.ts';
 import { appConfig } from '../config/appConfig.ts';
 
 export class LocalStorageService extends AbstractBaseService {
-    static userLsKey = 'userLsKey';
-
     private _localStorage: Storage;
 
     constructor(provider: ServicesResolver) {

@@ -17,18 +17,18 @@ describe('Translation service', () => {
     describe('t (translate)', () => {
         it('should return the English translation for a known key', () => {
             // When
-            const result = service.t('ברכה_שלום', Language.English);
+            const result = service.t('ניווט_קטלוג', Language.English);
 
             // Then
-            expect(result).toBe('Hello');
+            expect(result).toBe('Catalog');
         });
 
         it('should return the Hebrew translation for a known key', () => {
             // When
-            const result = service.t('ברכה_שלום', Language.Hebrew);
+            const result = service.t('ניווט_קטלוג', Language.Hebrew);
 
             // Then
-            expect(result).toBe('שלום');
+            expect(result).toBe('קטלוג');
         });
 
         it('should return the key itself when the translation key does not exist', () => {
@@ -42,10 +42,10 @@ describe('Translation service', () => {
 
     describe('hasTranslation', () => {
         it('should return true for a key that exists in the given language', () => {
-            expect(service.hasTranslation('ברכה_שלום', Language.English)).toBe(
+            expect(service.hasTranslation('ניווט_קטלוג', Language.English)).toBe(
                 true
             );
-            expect(service.hasTranslation('ברכה_שלום', Language.Hebrew)).toBe(
+            expect(service.hasTranslation('ניווט_קטלוג', Language.Hebrew)).toBe(
                 true
             );
         });

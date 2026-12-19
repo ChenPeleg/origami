@@ -1,6 +1,8 @@
-# React Starter Kit
+# Origami
 
-A minimal, opinionated React starter kit with boilerplate and examples. It is designed to provide a solid base for new projects while staying lean — features are added gradually and kept purposeful.
+Step-by-step origami guides in Hebrew and English. A mobile-first, front-end only web app: there is no backend and no login, and progress is saved in the browser.
+
+Product requirements are in [`docs/prd.md`](docs/prd.md) and the visual style is in [`docs/design/README.md`](docs/design/README.md).
 
 ## Tech Stack
 
@@ -10,8 +12,6 @@ A minimal, opinionated React starter kit with boilerplate and examples. It is de
 | Build | Vite 8 |
 | Styling | Tailwind CSS v4 |
 | Routing | React Router v7 |
-| Data fetching | TanStack Query v5 |
-| HTTP client | Axios |
 | Accessible UI | Headless UI v2 |
 | Component docs | Storybook 10 |
 | Unit tests | Vitest + Testing Library |
@@ -20,12 +20,11 @@ A minimal, opinionated React starter kit with boilerplate and examples. It is de
 
 ## Features
 
-- **Multi-environment builds** — separate configs for `development`, `staging`, and `production` via `.env.*` files and Vite modes.
-- **Reusable component library** — `src/common/` contains ready-to-use, styled components (Button, Input, Modal, Toast, Dropdown, Select, Accordion, Popover, FormField, MultiList …). See [`src/common/README.md`](src/common/README.md) for full API docs.
-- **Service layer** — `src/services/` holds thin wrappers for API calls, local storage, logging, translation, and versioning.
-- **Storybook stories** — components are documented with interactive stories; Storybook interaction tests run inside Vitest.
-- **API code generation** — `npm run swagger-codegen` generates typed API clients from an OpenAPI/Swagger spec.
-- **Docker backend** — a `docker-compose` file spins up a local backend for development.
+- **Guides** — every model is a file in `src/content/guides/`; the folding diagrams are drawn from that data.
+- **Basics** — the types of folds and the common bases, in `src/content/basics/`.
+- **Hebrew and English** — with right-to-left and left-to-right layouts.
+- **Shared components** — `src/common/`. See [`src/common/README.md`](src/common/README.md).
+- **Storybook** — components are documented with stories; their interaction tests run inside Vitest.
 
 ## Getting Started
 
@@ -47,36 +46,21 @@ npm run test           # unit tests (Vitest)
 npm run test-storybook # Storybook interaction tests
 npm run storybook      # start Storybook dev server
 npm run typecheck      # TypeScript type-check only
-npm run swagger-codegen # regenerate API types from Swagger spec
 ```
-
-### Local backend
-
-```bash
-docker compose up --build -d
-```
-
-- Django admin: http://localhost:8000/admin/
-- REST API: http://localhost:8000/api/
 
 ## Project Structure
 
 ```
 src/
+├── assets/        # Hebrew and English texts
 ├── common/        # Reusable UI components (see src/common/README.md)
 ├── components/    # Active screens and their feature-local component trees
 ├── config/        # Environment-specific configuration
-├── errors/        # Error boundary and error types
-├── generated/     # Auto-generated API types (do not edit)
+├── content/       # Origami guides and basics
 ├── hooks/         # Custom React hooks
-├── layouts/       # Starter-kit modal notice (active shell is components/layout)
 ├── models/        # Domain model types
-├── pages/         # Unrouted starter-kit example pages
-├── query/         # TanStack Query setup and query hooks
-├── scripts/       # Code-generation scripts
-├── services/      # API, storage, logging, translation services
-├── stores/        # Global state (React context)
-└── stories/       # Storybook stories
+├── services/      # Guides, progress, diagrams, translation, storage
+└── stores/        # Global state (React context)
 ```
 
 ### Feature component trees
@@ -89,6 +73,9 @@ Stories stay beside the components they describe.
 
 ```text
 components/
+├── basics/
+│   ├── Basics.tsx
+│   └── BasicsSection.tsx
 ├── catalog/
 │   └── Catalog.tsx
 ├── guide/
@@ -133,5 +120,5 @@ feature prefix rather than a single parent's prefix. Non-components use a
 `Utils` segment or live in `models/`. Keep folders flat; split a large section
 into a subfolder only when it grows past about six files, retaining full prefixes.
 `AppRoutes.tsx` imports active screens directly from their feature folders.
-The reusable `src/common/` library, services, domain models, and unrouted
-starter-kit examples retain their existing organization.
+The reusable `src/common/` library, services and domain models keep their own
+organization.
