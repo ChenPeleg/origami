@@ -27,6 +27,78 @@ A minimal, opinionated React starter kit with boilerplate and examples. It is de
 - **API code generation** — `npm run swagger-codegen` generates typed API clients from an OpenAPI/Swagger spec.
 - **Docker backend** — a `docker-compose` file spins up a local backend for development.
 
+## Guides, folds and bases
+
+Every guide is a typed `Guide` object (`src/models/Guide.ts`) in `src/content/`:
+
+| Folder | Holds | List | Shown in |
+|---|---|---|---|
+| `src/content/guides/` | Models (crane, swan …) | `GUIDES` | Catalog |
+| `src/content/basics/` | Types of folds (`kind: 'fold'`) and bases (`kind: 'base'`) | `FOLDS`, `BASES` | Basics page |
+
+Search covers all of them.
+
+### A base is written once
+
+Many models start from the same base. The folds of a base live only in the guide of the base, and a model reads them with `stepsOfBase` (`src/content/basics/stepsOfBase.ts`):
+
+```ts
+// src/content/guides/crane.ts
+steps: [
+    ...stepsOfBase(birdBase),
+    // only the crane's own folds from here
+],
+```
+
+`stepsOfBase` takes all the steps except the last one, which only shows the finished base. It also sets `baseId` on them, which is the "Making: Bird Base" label and its link on the step page. A base can start from another base: the bird base starts with `...stepsOfBase(squareBase)`.
+
+| Base | Used by |
+|---|---|
+| Kite | Swan, Inside Reverse Fold, Outside Reverse Fold |
+| Blintz | Fortune Teller |
+| Square | Bird Base, Petal Fold |
+| Windmill | Pinwheel, Double Boat |
+| Bird | Crane, Flapping Bird |
+
+Three models fold their base in a different way, so they keep their own steps, with `baseId` set by hand. A change to the base does not reach them:
+
+- **Angelfish** (waterbomb): made sideways.
+- **Jumping Frog** (waterbomb): made on half of a rectangular sheet.
+- **Picture Frame** (blintz): only creased, then opened again.
+
+### Colors
+
+Drawings hold no colors. A shape only says which side of the paper it is (`front`, `back`, `backShade`, `flap`), and the step page uses the `paperColor` and `flapColor` of the guide that is open. So the same bird base steps are red in the crane and orange in the flapping bird.
+
+### Changing a base
+
+The guide files are generated. The generator folds a virtual sheet and computes each drawing from the folds before it. It is in the `dump` repo, in `origami/scripts/guides`:
+
+- `shared.mjs`: the folds and the wording of each base
+- `models/<id>.mjs`: one file for each guide
+
+To change the folds, the wording or the drawings of a base:
+
+1. Edit the base in `shared.mjs`.
+2. Run `node scripts/guides/build.mjs` in `dump/origami`. It redraws all the guides, so the later steps of each model match the changed base.
+3. Copy the changed `guides/<id>.ts` files to `src/content/guides/` or `src/content/basics/` here, with camelCase names (`bird-base.ts` → `birdBase.ts`), and run `npx prettier --write src/content`.
+4. Run `npm run test`.
+
+A small wording fix can also be made directly in the guide file of the base, and every model gets it. Make the same fix in `shared.mjs`, or the next build will undo it.
+
+### Adding a model that starts from a base
+
+In the generator, start the steps of the model with `...fromBase('<base id>', <base steps>)`, build, copy the file here, and add it to `GUIDES` in `src/content/guides/index.ts`.
+
+### Tests
+
+`test/content/sharedBases.test.ts` checks every guide that uses a base:
+
+- **The steps are shared:** they are the steps of the base itself, so a pasted copy fails.
+- **The drawings connect:** the finished base and the first own step of the model show the same paper. This fails for a model that was not redrawn after its base changed.
+
+The test has two lists of exceptions: `OWN_WAY` (the three models above) and `TURNED_OVER` (Fortune Teller, whose first own step turns the paper over, so only the outer size is compared).
+
 ## Getting Started
 
 **Requirements:** Node ≥ 24.0.0
@@ -66,6 +138,7 @@ src/
 ├── common/        # Reusable UI components (see src/common/README.md)
 ├── components/    # Active screens and their feature-local component trees
 ├── config/        # Environment-specific configuration
+├── content/       # The guides: models, folds and bases (see Guides, folds and bases)
 ├── errors/        # Error boundary and error types
 ├── generated/     # Auto-generated API types (do not edit)
 ├── hooks/         # Custom React hooks
@@ -89,6 +162,9 @@ Stories stay beside the components they describe.
 
 ```text
 components/
+├── basics/
+│   ├── Basics.tsx
+│   └── BasicsSection.tsx
 ├── catalog/
 │   └── Catalog.tsx
 ├── guide/

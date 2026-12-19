@@ -1,5 +1,7 @@
 // Generated fold geometry: each drawing is computed from the folds before it.
 import type { Guide } from '../../models/Guide';
+import { blintzBase } from '../basics/blintzBase';
+import { stepsOfBase } from '../basics/stepsOfBase';
 
 export const fortuneTeller: Guide = {
     id: 'fortune-teller',
@@ -79,126 +81,7 @@ export const fortuneTeller: Guide = {
         ],
     },
     steps: [
-        {
-            instruction: {
-                en: 'Place the paper colored side down. Fold it corner to corner both ways, and open it each time.',
-                he: 'הניחו את הנייר כשהצד הצבעוני למטה. קפלו אותו מפינה לפינה בשני הכיוונים, ופתחו בכל פעם.',
-            },
-            tip: {
-                en: 'this marks the center',
-                he: 'כך מסמנים את המרכז',
-            },
-            baseId: 'blintz-base',
-            diagram: {
-                scale: 167,
-                origin: [200, 150],
-                shapes: [
-                    {
-                        kind: 'poly',
-                        points: [
-                            [-0.707, -0.707],
-                            [0.707, -0.707],
-                            [0.707, 0.707],
-                            [-0.707, 0.707],
-                        ],
-                        face: 'back',
-                    },
-                    {
-                        kind: 'valley',
-                        from: [-0.742, -0.742],
-                        to: [0.742, 0.742],
-                    },
-                    {
-                        kind: 'arrow',
-                        from: [-0.622, 0.622],
-                        to: [0.622, -0.622],
-                        bend: 0.3,
-                    },
-                    {
-                        kind: 'valley',
-                        from: [-0.742, 0.742],
-                        to: [0.742, -0.742],
-                    },
-                    {
-                        kind: 'arrow',
-                        from: [0.622, 0.622],
-                        to: [-0.622, -0.622],
-                        bend: -0.3,
-                    },
-                ],
-            },
-        },
-        {
-            instruction: {
-                en: 'Fold all four corners to the center.',
-                he: 'קפלו את ארבע הפינות אל המרכז.',
-            },
-            tip: {
-                en: 'corners just touch',
-                he: 'הפינות רק נוגעות',
-            },
-            baseId: 'blintz-base',
-            diagram: {
-                scale: 167,
-                origin: [200, 150],
-                shapes: [
-                    {
-                        kind: 'poly',
-                        points: [
-                            [-0.707, -0.707],
-                            [0.707, -0.707],
-                            [0.707, 0.707],
-                            [-0.707, 0.707],
-                        ],
-                        face: 'back',
-                    },
-                    {
-                        kind: 'valley',
-                        from: [0.742, -0.035],
-                        to: [-0.035, 0.742],
-                    },
-                    {
-                        kind: 'arrow',
-                        from: [0.665, 0.665],
-                        to: [0.042, 0.042],
-                        bend: 0.3,
-                    },
-                    {
-                        kind: 'valley',
-                        from: [-0.742, -0.035],
-                        to: [0.035, 0.742],
-                    },
-                    {
-                        kind: 'arrow',
-                        from: [-0.665, 0.665],
-                        to: [-0.042, 0.042],
-                        bend: 0.3,
-                    },
-                    {
-                        kind: 'valley',
-                        from: [-0.742, 0.035],
-                        to: [0.035, -0.742],
-                    },
-                    {
-                        kind: 'arrow',
-                        from: [-0.665, -0.665],
-                        to: [-0.042, -0.042],
-                        bend: 0.3,
-                    },
-                    {
-                        kind: 'valley',
-                        from: [0.742, 0.035],
-                        to: [-0.035, -0.742],
-                    },
-                    {
-                        kind: 'arrow',
-                        from: [0.665, -0.665],
-                        to: [0.042, -0.042],
-                        bend: 0.3,
-                    },
-                ],
-            },
-        },
+        ...stepsOfBase(blintzBase),
         {
             instruction: {
                 en: 'Turn the paper over. Fold all four corners to the center again.',

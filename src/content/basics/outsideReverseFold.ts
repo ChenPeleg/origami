@@ -1,5 +1,7 @@
 // Generated fold geometry: each drawing is computed from the folds before it.
 import type { Guide } from '../../models/Guide';
+import { kiteBase } from './kiteBase';
+import { stepsOfBase } from './stepsOfBase';
 
 export const outsideReverseFold: Guide = {
     id: 'outside-reverse-fold',
@@ -59,89 +61,7 @@ export const outsideReverseFold: Guide = {
         ],
     },
     steps: [
-        {
-            instruction: {
-                en: 'Place the paper with one corner pointing at you, colored side down. Fold it in half side to side, then open it again.',
-                he: 'הניחו את הנייר כשפינה אחת פונה אליכם והצד הצבעוני למטה. קפלו אותו לחצי מצד לצד ופתחו שוב.',
-            },
-            tip: {
-                en: 'just a guide line',
-                he: 'רק קו עזר',
-            },
-            baseId: 'kite-base',
-            diagram: {
-                scale: 118,
-                origin: [200, 150],
-                shapes: [
-                    {
-                        kind: 'poly',
-                        points: [
-                            [0, 1],
-                            [1, 0],
-                            [0, -1],
-                            [-1, 0],
-                        ],
-                        face: 'back',
-                    },
-                    { kind: 'valley', from: [0, -1.05], to: [0, 1.05] },
-                    {
-                        kind: 'arrow',
-                        from: [-0.88, 0],
-                        to: [0.88, 0],
-                        bend: -0.3,
-                    },
-                ],
-            },
-        },
-        {
-            instruction: {
-                en: 'Fold both lower edges to the middle line.',
-                he: 'קפלו את שתי הצלעות התחתונות אל קו האמצע.',
-            },
-            tip: {
-                en: 'like a kite',
-                he: 'כמו עפיפון',
-            },
-            baseId: 'kite-base',
-            diagram: {
-                scale: 118,
-                origin: [200, 147],
-                shapes: [
-                    {
-                        kind: 'poly',
-                        points: [
-                            [0, 1],
-                            [1, 0],
-                            [0, -1],
-                            [-1, 0],
-                        ],
-                        face: 'back',
-                    },
-                    {
-                        kind: 'valley',
-                        from: [0.019, -1.046],
-                        to: [-0.605, 0.46],
-                    },
-                    {
-                        kind: 'arrow',
-                        from: [-0.915, -0.035],
-                        to: [-0.035, 0.329],
-                        bend: 0.3,
-                    },
-                    {
-                        kind: 'valley',
-                        from: [-0.019, -1.046],
-                        to: [0.605, 0.46],
-                    },
-                    {
-                        kind: 'arrow',
-                        from: [0.915, -0.035],
-                        to: [0.035, 0.329],
-                        bend: -0.3,
-                    },
-                ],
-            },
-        },
+        ...stepsOfBase(kiteBase),
         {
             instruction: {
                 en: 'Fold the kite in half, with the left side going behind.',
