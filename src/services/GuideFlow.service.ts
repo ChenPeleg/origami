@@ -88,7 +88,7 @@ export class GuideFlowService extends AbstractBaseService {
     }
 
     /**
-     * The link of a step that asks for a base. It leads back to the same step.
+     * The link of a step that is part of a base. It leads back to the same step.
      */
     getBasePath(
         guide: Guide,

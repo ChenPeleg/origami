@@ -95,27 +95,131 @@ export const petalFold: Guide = {
     steps: [
         {
             instruction: {
-                en: 'Make the square base.',
-                he: 'הכינו בסיס ריבוע.',
+                en: 'Place the paper with one corner pointing at you, colored side down. Fold it edge to edge both ways, and open it each time.',
+                he: 'הניחו את הנייר כשפינה אחת פונה אליכם והצד הצבעוני למטה. קפלו אותו צלע אל צלע בשני הכיוונים, ופתחו בכל פעם.',
             },
             tip: {
-                en: 'open corners point at you',
-                he: 'הפינות הפתוחות אליכם',
+                en: 'an X of creases',
+                he: 'קווים בצורת איקס',
             },
             baseId: 'square-base',
             diagram: {
-                scale: 248,
-                origin: [200, 26],
+                scale: 124,
+                origin: [200, 150],
                 shapes: [
                     {
                         kind: 'poly',
                         points: [
+                            [0, 1],
+                            [1, 0],
                             [0, -1],
-                            [0.5, -0.5],
-                            [0, 0],
-                            [-0.5, -0.5],
+                            [-1, 0],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'valley',
+                        from: [-0.535, -0.535],
+                        to: [0.535, 0.535],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [-0.42, 0.42],
+                        to: [0.42, -0.42],
+                        bend: 0.25,
+                    },
+                    {
+                        kind: 'valley',
+                        from: [-0.535, 0.535],
+                        to: [0.535, -0.535],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.42, 0.42],
+                        to: [-0.42, -0.42],
+                        bend: -0.25,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Turn the paper over. Fold the top corner down to the bottom corner, then open it again.',
+                he: 'הפכו את הנייר. קפלו את הפינה העליונה אל הפינה התחתונה ופתחו שוב.',
+            },
+            tip: {
+                en: 'colored side up now',
+                he: 'עכשיו הצד הצבעוני למעלה',
+            },
+            baseId: 'square-base',
+            diagram: {
+                scale: 124,
+                origin: [200, 150],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 1],
+                            [-1, 0],
+                            [0, -1],
+                            [1, 0],
                         ],
                         face: 'front',
+                    },
+                    { kind: 'valley', from: [-1.05, 0], to: [1.05, 0] },
+                    {
+                        kind: 'arrow',
+                        from: [0, 0.88],
+                        to: [0, -0.88],
+                        bend: 0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Turn it back over. Bring the left, right and top corners down to the bottom corner, and flatten the paper into a small square.',
+                he: 'הפכו בחזרה. הביאו את הפינות השמאלית, הימנית והעליונה אל הפינה התחתונה, והשטיחו את הנייר לריבוע קטן.',
+            },
+            tip: {
+                en: 'follow the creases',
+                he: 'ללכת לפי הקווים',
+            },
+            baseId: 'square-base',
+            diagram: {
+                scale: 124,
+                origin: [200, 150],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 1],
+                            [1, 0],
+                            [0, -1],
+                            [-1, 0],
+                        ],
+                        face: 'back',
+                    },
+                    { kind: 'valley', from: [-0.5, -0.5], to: [0.5, 0.5] },
+                    { kind: 'valley', from: [-0.5, 0.5], to: [0.5, -0.5] },
+                    { kind: 'mountain', from: [-1, 0], to: [1, 0] },
+                    {
+                        kind: 'arrow',
+                        from: [0.9, -0.12],
+                        to: [0.14, -0.86],
+                        bend: 0.25,
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [-0.9, -0.12],
+                        to: [-0.14, -0.86],
+                        bend: -0.25,
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0, 0.85],
+                        to: [0, -0.7],
+                        bend: -0.2,
                     },
                 ],
             },

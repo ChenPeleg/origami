@@ -31,7 +31,7 @@ export interface GuideStep {
     instruction: LocalizedText;
     tip: LocalizedText;
     diagram: FoldDiagram;
-    /** The base this step asks for; the step links to its guide */
+    /** The base this step is a part of; the step links to its guide */
     baseId?: string;
 }
 

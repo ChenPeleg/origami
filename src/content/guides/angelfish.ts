@@ -59,26 +59,133 @@ export const angelfish: Guide = {
     steps: [
         {
             instruction: {
-                en: 'Make the waterbomb base. Turn it so the closed point faces left.',
-                he: 'הכינו בסיס פצצת מים. סובבו אותו כך שהקצה הסגור יפנה שמאלה.',
+                en: 'Place the paper colored side down. Fold it corner to corner both ways, and open it each time.',
+                he: 'הניחו את הנייר כשהצד הצבעוני למטה. קפלו אותו מפינה לפינה בשני הכיוונים, ופתחו בכל פעם.',
             },
             tip: {
-                en: 'two loose corners on the right',
-                he: 'הפינות החופשיות מימין',
+                en: 'an X of creases',
+                he: 'קווים בצורת איקס',
             },
             baseId: 'waterbomb-base',
             diagram: {
-                scale: 175,
-                origin: [138, 150],
+                scale: 167,
+                origin: [200, 150],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.707, -0.707],
+                            [0.707, -0.707],
+                            [0.707, 0.707],
+                            [-0.707, 0.707],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'valley',
+                        from: [-0.742, -0.742],
+                        to: [0.742, 0.742],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [-0.622, 0.622],
+                        to: [0.622, -0.622],
+                        bend: 0.3,
+                    },
+                    {
+                        kind: 'valley',
+                        from: [-0.742, 0.742],
+                        to: [0.742, -0.742],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.622, 0.622],
+                        to: [-0.622, -0.622],
+                        bend: -0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Turn the paper over. Fold it in half sideways, then open it again.',
+                he: 'הפכו את הנייר. קפלו אותו לחצי מצד לצד ופתחו שוב.',
+            },
+            tip: {
+                en: 'colored side up now',
+                he: 'עכשיו הצד הצבעוני למעלה',
+            },
+            baseId: 'waterbomb-base',
+            diagram: {
+                scale: 163,
+                origin: [200, 150],
                 shapes: [
                     {
                         kind: 'poly',
                         points: [
                             [0.707, -0.707],
-                            [0, 0],
+                            [-0.707, -0.707],
+                            [-0.707, 0.707],
                             [0.707, 0.707],
                         ],
                         face: 'front',
+                    },
+                    { kind: 'valley', from: [0, -0.757], to: [0, 0.757] },
+                    {
+                        kind: 'arrow',
+                        from: [-0.58, -0.1],
+                        to: [0.58, -0.1],
+                        bend: -0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Turn it back over. Push the top and bottom edges in at the middle, and flatten the paper into a triangle.',
+                he: 'הפכו בחזרה. דחפו פנימה את אמצע הקצה העליון ואת אמצע הקצה התחתון, והשטיחו את הנייר למשולש.',
+            },
+            tip: {
+                en: 'it wants to fold itself',
+                he: 'הוא כמעט מתקפל לבד',
+            },
+            baseId: 'waterbomb-base',
+            diagram: {
+                scale: 146,
+                origin: [200, 150],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.707, -0.707],
+                            [0.707, -0.707],
+                            [0.707, 0.707],
+                            [-0.707, 0.707],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'valley',
+                        from: [-0.707, -0.707],
+                        to: [0.707, 0.707],
+                    },
+                    {
+                        kind: 'valley',
+                        from: [-0.707, 0.707],
+                        to: [0.707, -0.707],
+                    },
+                    { kind: 'mountain', from: [0, -0.707], to: [0, 0.707] },
+                    {
+                        kind: 'arrow',
+                        from: [0.08, 0.847],
+                        to: [0.08, 0.3],
+                        bend: 0,
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.08, -0.847],
+                        to: [0.08, -0.3],
+                        bend: 0,
                     },
                 ],
             },
@@ -93,8 +200,8 @@ export const angelfish: Guide = {
                 he: 'חצי מהזנב',
             },
             diagram: {
-                scale: 175,
-                origin: [123, 150],
+                scale: 146,
+                origin: [136, 150],
                 shapes: [
                     {
                         kind: 'poly',
@@ -129,8 +236,8 @@ export const angelfish: Guide = {
                 he: 'והחצי השני',
             },
             diagram: {
-                scale: 175,
-                origin: [122, 150],
+                scale: 146,
+                origin: [135, 150],
                 shapes: [
                     {
                         kind: 'poly',

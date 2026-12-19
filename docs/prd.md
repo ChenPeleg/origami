@@ -95,7 +95,7 @@ New in this round (NEW, source: owner request 2026-11-08):
 - **US-15 (NEW, v1).** As a learner, I want to see all origami models in one table with name, level, number of pieces and time, so that I can compare and pick one. (owner request 2026-11-08, A-34)
 - **US-16 (NEW, v1).** As a learner, I want to sort the table by any column, so that I can find, for example, the shortest or easiest model. (owner request 2026-11-08, A-35)
 - **US-17 (NEW, v1).** As a learner on a phone, I want the catalog table to remain usable on a small screen. (owner request 2026-11-08, A-35)
-- **US-19 (NEW, v1).** As a learner, I want a Basics section with the types of folds and the bases, and a link to the base wherever a model starts from one, so that I learn each base once. (owner request 2026-12-19)
+- **US-19 (NEW, v1).** As a learner, I want a Basics section with the types of folds and the bases, and every fold of the base shown inside each model that starts from one, so that I never have to leave the model. (owner request 2026-12-19)
 - **US-18 (NEW, v1).** As the product owner, I want the mockups to show the folding work screen (step image, instruction, "Step n of N", Back/Next), so that I can approve the core experience. (owner request 2026-11-08, A-37)
 
 ## 6. Workflows and status
@@ -315,7 +315,7 @@ Format: `AC-n`, a checkable statement, covered stories, requirement IDs, verific
 - **AC-62.** Given a 320-430 px viewport, then the table is shown as stacked cards with name, level, pieces and time, with no horizontal scroll, and a sort control is still available. Covers: US-17. Reqs: A-35, Q-12. Verify: test, manual on phone.
 - **AC-63.** Given keyboard only, then the navbar, menu toggle, search field, clear action, sortable headers and rows are reachable, operable (Enter/Space) and show visible focus. Covers: US-12, US-14, US-16, US-17. Reqs: AX-2, A-35. Verify: test, manual.
 - **AC-65.** Given the navbar, when Basics is opened, then it lists the types of folds and the bases in two titled sections; the catalog does not list them, and search finds them. Covers: US-19. Verify: test.
-- **AC-66.** Given a step that asks for a base, then it names the base and links to its guide, which leads back to the same step, also when a base starts from another base. Covers: US-19. Verify: test.
+- **AC-66.** Given a model that starts from a base, then every fold of the base is a step of the model; those steps name the base and link to its guide, which leads back to the same step, also when a base starts from another base. Covers: US-19. Verify: test.
 - **AC-64.** The mockup set contains the folding work screen (step image, instruction, "Step n of N", Back/Next), plus the navbar, search and catalog table, in Hebrew RTL and English, on mobile and desktop. Covers: US-18. Reqs: A-37. Verify: manual (owner review).
 
 ### 9.8 Traceability

@@ -61,43 +61,142 @@ export const outsideReverseFold: Guide = {
     steps: [
         {
             instruction: {
-                en: 'Make the kite base. Fold it in half with the left side going behind, and turn it so the long point is on the right.',
-                he: 'הכינו בסיס עפיפון. קפלו אותו לחצי כשהצד השמאלי הולך לאחור, וסובבו אותו כך שהקצה הארוך יהיה מימין.',
+                en: 'Place the paper with one corner pointing at you, colored side down. Fold it in half side to side, then open it again.',
+                he: 'הניחו את הנייר כשפינה אחת פונה אליכם והצד הצבעוני למטה. קפלו אותו לחצי מצד לצד ופתחו שוב.',
             },
             tip: {
-                en: 'a long point to practice on',
-                he: 'קצה ארוך להתאמן עליו',
+                en: 'just a guide line',
+                he: 'רק קו עזר',
             },
             baseId: 'kite-base',
             diagram: {
-                scale: 174,
-                origin: [200, 201],
+                scale: 118,
+                origin: [200, 150],
                 shapes: [
                     {
                         kind: 'poly',
                         points: [
-                            [-1, 0],
-                            [-0.414, 0.586],
+                            [0, 1],
                             [1, 0],
+                            [0, -1],
+                            [-1, 0],
                         ],
                         face: 'back',
                     },
+                    { kind: 'valley', from: [0, -1.05], to: [0, 1.05] },
                     {
-                        kind: 'poly',
-                        points: [
-                            [-0.414, 0.586],
-                            [-0.414, 0],
-                            [1, 0],
-                        ],
-                        face: 'front',
+                        kind: 'arrow',
+                        from: [-0.88, 0],
+                        to: [0.88, 0],
+                        bend: -0.3,
                     },
                 ],
             },
         },
         {
             instruction: {
-                en: 'Fold the point up, press hard, and open it again.',
-                he: 'קפלו את הקצה כלפי מעלה, הדקו היטב ופתחו שוב.',
+                en: 'Fold both lower edges to the middle line.',
+                he: 'קפלו את שתי הצלעות התחתונות אל קו האמצע.',
+            },
+            tip: {
+                en: 'like a kite',
+                he: 'כמו עפיפון',
+            },
+            baseId: 'kite-base',
+            diagram: {
+                scale: 118,
+                origin: [200, 147],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 1],
+                            [1, 0],
+                            [0, -1],
+                            [-1, 0],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'valley',
+                        from: [0.019, -1.046],
+                        to: [-0.605, 0.46],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [-0.915, -0.035],
+                        to: [-0.035, 0.329],
+                        bend: 0.3,
+                    },
+                    {
+                        kind: 'valley',
+                        from: [-0.019, -1.046],
+                        to: [0.605, 0.46],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.915, -0.035],
+                        to: [0.035, 0.329],
+                        bend: -0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Fold the kite in half, with the left side going behind.',
+                he: 'קפלו את העפיפון לחצי, כשהצד השמאלי הולך לאחור.',
+            },
+            tip: {
+                en: 'a long point to practice on',
+                he: 'קצה ארוך להתאמן עליו',
+            },
+            diagram: {
+                scale: 118,
+                origin: [200, 150],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 1],
+                            [0.586, 0.414],
+                            [0, -1],
+                            [-0.586, 0.414],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, -1],
+                            [0, 0.414],
+                            [-0.586, 0.414],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.586, 0.414],
+                            [0, 0.414],
+                            [0, -1],
+                        ],
+                        face: 'front',
+                    },
+                    { kind: 'mountain', from: [0, -1.05], to: [0, 1.05] },
+                    {
+                        kind: 'arrowBehind',
+                        from: [-0.515, 0.365],
+                        to: [0.515, 0.365],
+                        bend: 0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Turn the paper so the long point is on the right. Fold the point up, press hard, and open it again.',
+                he: 'סובבו את הנייר כך שהקצה הארוך יהיה מימין. קפלו את הקצה כלפי מעלה, הדקו היטב ופתחו שוב.',
             },
             tip: {
                 en: 'this crease will guide you',

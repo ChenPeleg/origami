@@ -1,5 +1,7 @@
 import { screen, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
+import { birdBase } from '../src/content/basics/birdBase.ts';
+import { crane } from '../src/content/guides/crane.ts';
 import { renderApp } from './providers/renderApp.tsx';
 
 const savedProgress = () =>
@@ -320,18 +322,29 @@ describe('App', () => {
             const follow = (name: string | RegExp) =>
                 user.click(screen.getByRole('link', { name }));
 
-            await follow('How to fold it: Bird Base');
+            await follow('Making: Bird Base');
             expect(getLocation()).toMatch(/^\/guide\/bird-base\/step\/1\?/);
-            await follow('How to fold it: Square Base');
+            await follow('Making: Square Base');
             await follow(/Next/);
             await follow('Step 4');
             await follow(/Finish/);
             expect(getLocation()).toMatch(/^\/guide\/square-base\/done\?/);
             await follow('Back to Bird Base');
-            await follow('Step 4');
+            await follow('Step 6');
             await follow(/Finish/);
             await follow('Back to Crane');
             expect(getLocation()).toBe('/guide/crane/step/1');
+        });
+
+        it('shows every fold of the base inside the model', () => {
+            const bird = birdBase.steps.slice(0, -1);
+
+            expect(
+                crane.steps
+                    .filter((step) => step.baseId === 'bird-base')
+                    .map((step) => step.instruction)
+            ).toEqual(bird.map((step) => step.instruction));
+            expect(crane.steps.length).toBeGreaterThan(bird.length);
         });
 
         it('leads back to the basics when a base was opened from there', () => {

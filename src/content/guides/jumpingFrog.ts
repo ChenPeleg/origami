@@ -150,37 +150,125 @@ export const jumpingFrog: Guide = {
     steps: [
         {
             instruction: {
-                en: 'Use a square cut in half. Place it upright, colored side down. Make the waterbomb base in the top half only, and leave the bottom half flat.',
-                he: 'השתמשו בריבוע חתוך לחצי. הניחו אותו לאורך, הצד הצבעוני למטה. הכינו בסיס פצצת מים רק בחצי העליון, והשאירו את החצי התחתון שטוח.',
+                en: 'Use a square cut in half. Place it upright, colored side down. Fold each top corner to the opposite edge, and open it each time.',
+                he: 'השתמשו בריבוע חתוך לחצי. הניחו אותו לאורך, הצד הצבעוני למטה. קפלו כל פינה עליונה אל הצלע שממול, ופתחו בכל פעם.',
             },
             tip: {
-                en: 'the top half is a small square',
-                he: 'החצי העליון הוא ריבוע קטן',
+                en: 'an X at the top',
+                he: 'איקס בחלק העליון',
             },
             baseId: 'waterbomb-base',
             diagram: {
-                scale: 183,
-                origin: [200, 109],
+                scale: 135,
+                origin: [200, 152],
                 shapes: [
                     {
                         kind: 'poly',
                         points: [
-                            [0, 0.45],
-                            [0.45, 0],
-                            [0.45, -0.9],
                             [-0.45, -0.9],
-                            [-0.45, 0],
+                            [0.45, -0.9],
+                            [0.45, 0.9],
+                            [-0.45, 0.9],
                         ],
                         face: 'back',
                     },
                     {
+                        kind: 'valley',
+                        from: [-0.485, -0.035],
+                        to: [0.485, 0.935],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [-0.396, 0.846],
+                        to: [0.396, 0.054],
+                        bend: 0.3,
+                    },
+                    {
+                        kind: 'valley',
+                        from: [0.485, -0.035],
+                        to: [-0.485, 0.935],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.396, 0.846],
+                        to: [-0.396, 0.054],
+                        bend: -0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Turn the paper over. Fold the top edge down through the middle of the X, then open it again.',
+                he: 'הפכו את הנייר. קפלו את הקצה העליון כלפי מטה דרך אמצע האיקס, ופתחו שוב.',
+            },
+            tip: {
+                en: 'colored side up now',
+                he: 'עכשיו הצד הצבעוני למעלה',
+            },
+            baseId: 'waterbomb-base',
+            diagram: {
+                scale: 135,
+                origin: [200, 150],
+                shapes: [
+                    {
                         kind: 'poly',
                         points: [
-                            [0, 0.45],
-                            [0.45, 0],
-                            [-0.45, 0],
+                            [0.45, -0.9],
+                            [-0.45, -0.9],
+                            [-0.45, 0.9],
+                            [0.45, 0.9],
                         ],
                         face: 'front',
+                    },
+                    { kind: 'valley', from: [-0.5, 0.45], to: [0.5, 0.45] },
+                    {
+                        kind: 'arrow',
+                        from: [0, 0.86],
+                        to: [0, 0.04],
+                        bend: 0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Turn it back over. Push both sides in at the middle of the X, and flatten the top into a triangle.',
+                he: 'הפכו בחזרה. דחפו פנימה את שני הצדדים באמצע האיקס, והשטיחו את החלק העליון למשולש.',
+            },
+            tip: {
+                en: 'follow the creases',
+                he: 'ללכת לפי הקווים',
+            },
+            baseId: 'waterbomb-base',
+            diagram: {
+                scale: 135,
+                origin: [200, 150],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.45, -0.9],
+                            [0.45, -0.9],
+                            [0.45, 0.9],
+                            [-0.45, 0.9],
+                        ],
+                        face: 'back',
+                    },
+                    { kind: 'valley', from: [-0.45, 0], to: [0.45, 0.9] },
+                    { kind: 'valley', from: [0.45, 0], to: [-0.45, 0.9] },
+                    { kind: 'mountain', from: [-0.45, 0.45], to: [0.45, 0.45] },
+                    {
+                        kind: 'arrow',
+                        from: [-0.61, 0.51],
+                        to: [-0.14, 0.51],
+                        bend: 0,
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.61, 0.51],
+                        to: [0.14, 0.51],
+                        bend: 0,
                     },
                 ],
             },
@@ -195,8 +283,8 @@ export const jumpingFrog: Guide = {
                 he: 'רק הדשים העליונים',
             },
             diagram: {
-                scale: 183,
-                origin: [200, 109],
+                scale: 135,
+                origin: [200, 120],
                 shapes: [
                     {
                         kind: 'poly',
@@ -253,8 +341,8 @@ export const jumpingFrog: Guide = {
                 he: 'גוף צר',
             },
             diagram: {
-                scale: 177,
-                origin: [200, 106],
+                scale: 135,
+                origin: [200, 116],
                 shapes: [
                     {
                         kind: 'poly',
@@ -348,8 +436,8 @@ export const jumpingFrog: Guide = {
                 he: 'זה נראה כמו סירה',
             },
             diagram: {
-                scale: 177,
-                origin: [200, 110],
+                scale: 135,
+                origin: [200, 120],
                 shapes: [
                     {
                         kind: 'poly',
@@ -466,8 +554,8 @@ export const jumpingFrog: Guide = {
                 he: 'כפות הרגליים החוצה',
             },
             diagram: {
-                scale: 177,
-                origin: [200, 125],
+                scale: 209,
+                origin: [200, 121],
                 shapes: [
                     {
                         kind: 'poly',
@@ -593,8 +681,8 @@ export const jumpingFrog: Guide = {
                 he: 'זה הקפיץ',
             },
             diagram: {
-                scale: 177,
-                origin: [198, 122],
+                scale: 204,
+                origin: [198, 118],
                 shapes: [
                     {
                         kind: 'poly',
