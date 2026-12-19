@@ -139,8 +139,8 @@ export const birdBase: Guide = {
         },
         {
             instruction: {
-                en: 'Lift the bottom corner of the front layer all the way up. The sides come in along your creases. Press flat, and do the same behind.',
-                he: 'הרימו את הפינה התחתונה של השכבה הקדמית עד למעלה. הצדדים נכנסים פנימה לאורך הקווים. השטיחו וחזרו על כך מאחור.',
+                en: 'Lift the bottom corner of the front layer all the way up. The sides come in along your creases.',
+                he: 'הרימו את הפינה התחתונה של השכבה הקדמית עד למעלה. הצדדים נכנסים פנימה לאורך הקווים.',
             },
             tip: {
                 en: 'a petal fold',
@@ -172,6 +172,115 @@ export const birdBase: Guide = {
                         from: [0, -0.88],
                         to: [0, 0.3],
                         bend: 0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Halfway, it looks like this. Bring both sides in until they meet in the middle, and press flat. Do the same behind.',
+                he: 'באמצע הקיפול זה נראה כך. הביאו את שני הצדדים פנימה עד שייפגשו באמצע, והשטיחו. חזרו על כך מאחור.',
+            },
+            tip: {
+                en: 'open like a boat',
+                he: 'פתוח כמו סירה',
+            },
+            diagram: {
+                scale: 189,
+                origin: [200, 84],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.5, -0.5],
+                            [0, -1],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [-0.5, -0.5],
+                            [0, -1],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.293, -0.293],
+                            [0, -1],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [-0.293, -0.293],
+                            [0, -1],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.293, -0.293],
+                            [0.18, -0.367],
+                            [0, -1],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.293, -0.293],
+                            [-0.18, -0.367],
+                            [0, -1],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.293, -0.293],
+                            [-0.293, -0.293],
+                            [0, 0.307],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.293, -0.293],
+                            [0.18, -0.367],
+                            [0, 0.307],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.293, -0.293],
+                            [-0.18, -0.367],
+                            [0, 0.307],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.3, -0.13],
+                        to: [0.03, -0.2],
+                        bend: -0.25,
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [-0.3, -0.13],
+                        to: [-0.03, -0.2],
+                        bend: 0.25,
                     },
                 ],
             },
