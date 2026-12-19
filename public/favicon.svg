@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <title>Origami swan</title>
+    <rect width="64" height="64" rx="13" fill="#1f7a7a" />
+    <!-- tail, wing and belly -->
+    <path d="M59 17 52 45 38 45Z" fill="#cfc3a8" />
+    <path d="M25 33 59 17 38 45Z" fill="#fffdf8" />
+    <path d="M16 46 25 33 38 45 52 45 45 55 25 55Z" fill="#e9dfc8" />
+    <!-- neck, head and beak -->
+    <path d="M16 46 18 12 28 8 25 33Z" fill="#fffdf8" />
+    <path d="M28 8 18 12 11 17 15 22 25 18Z" fill="#e9dfc8" />
+    <path d="M11 17 4 26 15 22Z" fill="#e8b94a" />
+</svg>
