@@ -1,6 +1,7 @@
 import { Navigate, Route, Routes } from 'react-router';
 import Layout from './components/layout/Layout';
 import Catalog from './components/catalog/Catalog';
+import Basics from './components/basics/Basics';
 import Search from './components/search/Search';
 import GuideOverview from './components/guide/GuideOverview';
 import GuideStep from './components/guide/GuideStep';
@@ -14,6 +15,7 @@ export function AppRoutes() {
         <Routes>
             <Route element={<Layout />}>
                 <Route path="/" element={<Catalog />} />
+                <Route path="/basics" element={<Basics />} />
                 <Route path="/search" element={<Search />} />
                 <Route path="/guide/:guideId" element={<GuideOverview />} />
                 <Route

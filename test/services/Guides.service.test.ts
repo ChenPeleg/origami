@@ -2,6 +2,7 @@ import { ServicesTestBed } from '../providers/ServicesTestBed.ts';
 import { GuidesService } from '../../src/services/Guides.service.ts';
 import en from '../../src/assets/locales/en.json';
 import he from '../../src/assets/locales/he.json';
+import type { Guide } from '../../src/models/Guide.ts';
 import { Language } from '../../src/models/Language.ts';
 import { beforeEach, describe, it, expect } from 'vitest';
 
@@ -11,6 +12,12 @@ describe('Guides service', () => {
     beforeEach(() => {
         service = new ServicesTestBed([]).getServiceToTest(GuidesService);
     });
+
+    const everything = () => [
+        ...service.getAllGuides(),
+        ...service.getFolds(),
+        ...service.getBases(),
+    ];
 
     describe('getAllGuides', () => {
         it('should return the bundled guides in catalog order', () => {
@@ -45,7 +52,7 @@ describe('Guides service', () => {
         });
 
         it('should have a translation for every requirement', () => {
-            service.getAllGuides().forEach((guide) => {
+            everything().forEach((guide) => {
                 guide.requirementKeys.forEach((key) => {
                     expect(en).toHaveProperty([key]);
                     expect(he).toHaveProperty([key]);
@@ -55,7 +62,7 @@ describe('Guides service', () => {
 
         it('should have complete content in every language', () => {
             const languages = [Language.English, Language.Hebrew];
-            service.getAllGuides().forEach((guide) => {
+            everything().forEach((guide) => {
                 const texts = [
                     guide.name,
                     guide.description,
@@ -75,9 +82,38 @@ describe('Guides service', () => {
         });
     });
 
+    describe('basics', () => {
+        it('should mark the folds and the bases, and no model', () => {
+            const kinds = (guides: Guide[]) =>
+                new Set(guides.map((guide) => guide.kind));
+
+            expect(kinds(service.getFolds())).toEqual(new Set(['fold']));
+            expect(kinds(service.getBases())).toEqual(new Set(['base']));
+            expect(kinds(service.getAllGuides())).toEqual(new Set([undefined]));
+        });
+
+        it('should have unique ids', () => {
+            const ids = everything().map((guide) => guide.id);
+
+            expect(new Set(ids).size).toBe(ids.length);
+        });
+
+        it('should use every base, and link steps only to bases', () => {
+            const baseIds = service.getBases().map((base) => base.id);
+            const linked = everything()
+                .flatMap((guide) => guide.steps)
+                .flatMap((step) => step.baseId ?? []);
+
+            expect(new Set(linked)).toEqual(new Set(baseIds));
+        });
+    });
+
     describe('getGuideById', () => {
         it('should return the guide with the matching id', () => {
             expect(service.getGuideById('puppy')?.name.en).toBe('Puppy Face');
+            expect(service.getGuideById('bird-base')?.name.en).toBe(
+                'Bird Base'
+            );
         });
 
         it('should return null for an unknown or missing id', () => {

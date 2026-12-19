@@ -17,10 +17,45 @@ describe('GuideFlow service', () => {
     describe('paths', () => {
         it('should build every route path', () => {
             expect(service.paths.catalog()).toBe('/');
+            expect(service.paths.basics()).toBe('/basics');
             expect(service.paths.search()).toBe('/search');
             expect(service.paths.guide('cup')).toBe('/guide/cup');
             expect(service.paths.step('cup', 3)).toBe('/guide/cup/step/3');
             expect(service.paths.done('cup')).toBe('/guide/cup/done');
+        });
+    });
+
+    describe('return target', () => {
+        const parse = (path: string) =>
+            service.getReturnTarget(
+                new URLSearchParams(path.slice(path.indexOf('?') + 1))
+            );
+
+        it('should survive a round trip, also when nested', () => {
+            const crane = '/guide/crane/step/1';
+            const bird = service.withReturn('/guide/bird-base/step/1', crane);
+            const square = service.withReturn('/guide/square-base/done', bird);
+
+            expect(parse(square)).toEqual({ guideId: 'bird-base', path: bird });
+            expect(parse(bird)).toEqual({ guideId: 'crane', path: crane });
+        });
+
+        it('should ignore a missing or foreign target', () => {
+            expect(parse('?')).toBeNull();
+            expect(parse('?from=https://example.com')).toBeNull();
+            expect(parse('?from=//example.com/guide/cup/step/1')).toBeNull();
+        });
+
+        it('should keep the return path on every link of a step', () => {
+            const view = service.getStepView(cup, 5, '/guide/crane/step/1');
+
+            [view.prevPath, view.nextPath, view.jumpItems[0].path].forEach(
+                (path) => expect(path).toContain('?from=%2Fguide%2Fcrane')
+            );
+        });
+
+        it('should have no base path on a step without a base', () => {
+            expect(service.getBasePath(cup, 1)).toBeNull();
         });
     });
 

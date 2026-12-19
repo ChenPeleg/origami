@@ -14,6 +14,7 @@ export interface GuideGridCardProps {
     resumeStep: number | null;
     tapes?: PaperScrapTape[];
     className?: string;
+    headingLevel?: 'h2' | 'h3';
 }
 
 /**
@@ -26,6 +27,7 @@ export function GuideGridCard({
     resumeStep,
     tapes,
     className,
+    headingLevel: Heading = 'h2',
 }: GuideGridCardProps) {
     const { t, tl } = useTranslate();
 
@@ -39,9 +41,9 @@ export function GuideGridCard({
                 .join(' ')}
         >
             <GuideCover guide={guide} />
-            <h2 className="font-display group-hover:text-coral mt-4 mb-1.5 text-[30px] leading-[1.1] font-normal">
+            <Heading className="font-display group-hover:text-coral mt-4 mb-1.5 text-[30px] leading-[1.1] font-normal">
                 {tl(guide.name)}
-            </h2>
+            </Heading>
             <p className="text-muted mb-3">{tl(guide.description)}</p>
             <GuideMeta guide={guide} />
             {resumeStep !== null && (

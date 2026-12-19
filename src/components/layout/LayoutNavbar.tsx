@@ -22,7 +22,7 @@ const MenuIcon = () => (
 
 /**
  * LayoutNavbar Component
- * Displayed on every screen: logo (home), Catalog, Search and the language switch.
+ * Displayed on every screen: logo (home), Catalog, Basics, Search and the language switch.
  * Below the desktop breakpoint the links sit in a menu that a button opens and closes.
  */
 const LayoutNavbar = () => {
@@ -48,6 +48,7 @@ const LayoutNavbar = () => {
 
     const links = [
         { to: flowService.paths.catalog(), label: t('ניווט_קטלוג') },
+        { to: flowService.paths.basics(), label: t('ניווט_יסודות') },
         { to: flowService.paths.search(), label: t('ניווט_חיפוש') },
     ];
 

@@ -21,3 +21,11 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {};
+
+export const WithBase: Story = {
+    args: {
+        instruction: 'Make the bird base.',
+        tip: 'the two loose legs point down',
+        base: { name: 'Bird Base', to: '/guide/bird-base/step/1' },
+    },
+};

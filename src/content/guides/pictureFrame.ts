@@ -93,13 +93,14 @@ export const pictureFrame: Guide = {
     steps: [
         {
             instruction: {
-                en: 'Place the paper with one corner pointing at you, colored side down. Fold all four corners to the center, then open them again.',
-                he: 'הניחו את הנייר כשפינה אחת פונה אליכם והצד הצבעוני למטה. קפלו את ארבע הפינות אל המרכז ופתחו שוב.',
+                en: 'Make the blintz base, then open the paper again. Place it with one corner pointing at you, colored side down.',
+                he: 'הכינו בסיס בלינץ, ואז פתחו שוב את הנייר. הניחו אותו כשפינה אחת פונה אליכם והצד הצבעוני למטה.',
             },
             tip: {
-                en: 'just guide lines',
-                he: 'רק קווי עזר',
+                en: 'you only need the creases',
+                he: 'צריך רק את הקווים',
             },
+            baseId: 'blintz-base',
             diagram: {
                 scale: 124,
                 origin: [200, 150],
@@ -114,24 +115,10 @@ export const pictureFrame: Guide = {
                         ],
                         face: 'back',
                     },
-                    { kind: 'valley', from: [0.5, 0.55], to: [0.5, -0.55] },
-                    { kind: 'arrow', from: [0.94, 0], to: [0.1, 0], bend: 0.3 },
-                    { kind: 'valley', from: [-0.55, 0.5], to: [0.55, 0.5] },
-                    { kind: 'arrow', from: [0, 0.94], to: [0, 0.1], bend: 0.3 },
-                    { kind: 'valley', from: [-0.5, -0.55], to: [-0.5, 0.55] },
-                    {
-                        kind: 'arrow',
-                        from: [-0.94, 0],
-                        to: [-0.1, 0],
-                        bend: 0.3,
-                    },
-                    { kind: 'valley', from: [0.55, -0.5], to: [-0.55, -0.5] },
-                    {
-                        kind: 'arrow',
-                        from: [0, -0.94],
-                        to: [0, -0.1],
-                        bend: 0.3,
-                    },
+                    { kind: 'valley', from: [0.5, 1], to: [0.5, -1] },
+                    { kind: 'valley', from: [-1, 0.5], to: [1, 0.5] },
+                    { kind: 'valley', from: [-0.5, -1], to: [-0.5, 1] },
+                    { kind: 'valley', from: [1, -0.5], to: [-1, -0.5] },
                 ],
             },
         },

@@ -8,6 +8,8 @@ export interface GuideGridProps {
     guides: Guide[];
     /** Saved step per guide id; a guide without an entry was not started */
     resumeSteps: Record<string, number>;
+    /** Heading level of the card titles; use h3 under a section title */
+    headingLevel?: 'h2' | 'h3';
 }
 
 // Decoration only: the tilt is on from the desktop breakpoint, and only
@@ -31,7 +33,11 @@ function getTapes(guide: Guide, index: number): PaperScrapTape[] {
  * GuideGrid is the responsive list of guide cards,
  * used by the catalog and by the search results.
  */
-export function GuideGrid({ guides, resumeSteps }: GuideGridProps) {
+export function GuideGrid({
+    guides,
+    resumeSteps,
+    headingLevel,
+}: GuideGridProps) {
     const flowService = useService(GuideFlowService);
 
     return (
@@ -43,6 +49,7 @@ export function GuideGrid({ guides, resumeSteps }: GuideGridProps) {
                         to={flowService.paths.guide(guide.id)}
                         resumeStep={resumeSteps[guide.id] ?? null}
                         tapes={getTapes(guide, index)}
+                        headingLevel={headingLevel}
                         className={index % 2 === 0 ? TILT_ODD : TILT_EVEN}
                     />
                 </li>

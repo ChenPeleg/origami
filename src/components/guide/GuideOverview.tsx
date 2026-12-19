@@ -35,8 +35,14 @@ const GuideOverview = () => {
 
     return (
         <>
-            <LayoutBackLink to={flowService.paths.catalog()}>
-                {t('ניווט_כל_המדריכים')}
+            <LayoutBackLink
+                to={
+                    guide.kind
+                        ? flowService.paths.basics()
+                        : flowService.paths.catalog()
+                }
+            >
+                {t(guide.kind ? 'ניווט_יסודות' : 'ניווט_כל_המדריכים')}
             </LayoutBackLink>
             <div className="grid gap-[30px] md:grid-cols-2 md:items-start md:gap-14">
                 <AppPaperScrap

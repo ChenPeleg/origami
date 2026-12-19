@@ -4,7 +4,9 @@ import type { Guide } from '../../models/Guide';
 import { useService } from '../../services/provider/useService';
 import { GuideFlowService } from '../../services/GuideFlow.service';
 import { GuideProgressService } from '../../services/GuideProgress.service';
+import { GuidesService } from '../../services/Guides.service';
 import { useTranslate } from '../../hooks/useTranslate';
+import { useReturnTarget } from '../../hooks/useReturnTarget';
 import { useStepKeyboardNav } from '../../hooks/useStepKeyboardNav';
 import { LayoutBackLink } from '../layout/LayoutBackLink';
 import { GuideFoldDiagram } from './GuideFoldDiagram';
@@ -21,12 +23,17 @@ export function GuideStepContent({
     guide: Guide;
     stepNumber: number;
 }): ReactElement {
-    const [flowService, progressService] = useService([
+    const [flowService, progressService, guidesService] = useService([
         GuideFlowService,
         GuideProgressService,
+        GuidesService,
     ]);
     const { t, tl } = useTranslate();
-    const stepView = flowService.getStepView(guide, stepNumber);
+    const returnTarget = useReturnTarget();
+    const returnPath = returnTarget?.path ?? null;
+    const stepView = flowService.getStepView(guide, stepNumber, returnPath);
+    const base = guidesService.getGuideById(stepView.step.baseId);
+    const basePath = flowService.getBasePath(guide, stepNumber, returnPath);
     const instruction = tl(stepView.step.instruction);
 
     // Opening a step saves it as the place to continue from
@@ -38,8 +45,10 @@ export function GuideStepContent({
 
     return (
         <>
-            <LayoutBackLink to={flowService.paths.guide(guide.id)}>
-                {tl(guide.name)}
+            <LayoutBackLink
+                to={returnPath ?? flowService.paths.guide(guide.id)}
+            >
+                {tl((returnTarget?.guide ?? guide).name)}
             </LayoutBackLink>
             <div className="md:mx-auto md:max-w-[980px]">
                 <AppPaperScrap
@@ -62,6 +71,11 @@ export function GuideStepContent({
                             <GuideStepContentInstruction
                                 instruction={instruction}
                                 tip={tl(stepView.step.tip)}
+                                base={
+                                    base && basePath
+                                        ? { name: tl(base.name), to: basePath }
+                                        : undefined
+                                }
                             />
                             <GuideStepContentNavButtons stepView={stepView} />
                             <GuideStepContentFoldLegend />

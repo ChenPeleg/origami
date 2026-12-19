@@ -31,10 +31,17 @@ export interface GuideStep {
     instruction: LocalizedText;
     tip: LocalizedText;
     diagram: FoldDiagram;
+    /** The base this step asks for; the step links to its guide */
+    baseId?: string;
 }
+
+/** The basics: a type of fold, or a base that many models start from */
+export type BasicKind = 'fold' | 'base';
 
 export interface Guide {
     id: string;
+    /** Set only for the basics; a guide without it is a model */
+    kind?: BasicKind;
     name: LocalizedText;
     description: LocalizedText;
     /** Alt text of the finished-model image */

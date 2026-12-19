@@ -102,5 +102,16 @@
     "עמוד_סיום_כותרת": "Well done!",
     "עמוד_סיום_תת_כותרת": "You folded the {name}.",
     "עמוד_סיום_פתק": "made by hand ♥",
+    "ניווט_יסודות": "Basics",
+    "עמוד_יסודות_כותרת": "Basics",
+    "עמוד_יסודות_תת_כותרת": "The folds and the starting shapes behind every model.",
+    "יסודות_קיפולים_כותרת": "Types of folds",
+    "יסודות_קיפולים_תיאור": "The moves that every model is made of.",
+    "יסודות_בסיסים_כותרת": "Bases",
+    "יסודות_בסיסים_תיאור": "Starting shapes that many models share. Learn one, and you are halfway to several models.",
+    "כפתור_איך_מקפלים": "How to fold it: {name}",
+    "כפתור_חזרה_אל": "Back to {name}",
+    "כפתור_כל_היסודות": "All the basics",
+    "עמוד_סיום_תת_כותרת_יסודות": "Now you know the {name}.",
     "כותרת_תחתונה": "Style demo: Workbench 3C, Birch & Washi. All content is sample data."
 }

@@ -297,6 +297,52 @@ describe('App', () => {
         });
     });
 
+    describe('basics', () => {
+        it('lists the types of folds and the bases', async () => {
+            const { user, getLocation } = renderApp('/');
+            await user.click(screen.getByRole('link', { name: 'Basics' }));
+
+            expect(getLocation()).toBe('/basics');
+            const folds = screen.getByRole('region', {
+                name: 'Types of folds',
+            });
+            const bases = screen.getByRole('region', { name: 'Bases' });
+            expect(
+                within(folds).getByRole('heading', { name: 'Valley Fold' })
+            ).toBeInTheDocument();
+            expect(
+                within(bases).getByRole('heading', { name: 'Square Base' })
+            ).toBeInTheDocument();
+        });
+
+        it('goes from a model to its base, to the base of that base, and all the way back', async () => {
+            const { user, getLocation } = renderApp('/guide/crane/step/1');
+            const follow = (name: string | RegExp) =>
+                user.click(screen.getByRole('link', { name }));
+
+            await follow('How to fold it: Bird Base');
+            expect(getLocation()).toMatch(/^\/guide\/bird-base\/step\/1\?/);
+            await follow('How to fold it: Square Base');
+            await follow(/Next/);
+            await follow('Step 4');
+            await follow(/Finish/);
+            expect(getLocation()).toMatch(/^\/guide\/square-base\/done\?/);
+            await follow('Back to Bird Base');
+            await follow('Step 4');
+            await follow(/Finish/);
+            await follow('Back to Crane');
+            expect(getLocation()).toBe('/guide/crane/step/1');
+        });
+
+        it('leads back to the basics when a base was opened from there', () => {
+            renderApp('/guide/kite-base/done');
+
+            expect(
+                screen.getByRole('link', { name: 'All the basics' })
+            ).toHaveAttribute('href', '/basics');
+        });
+    });
+
     describe('search', () => {
         it('shows a hint before typing', () => {
             renderApp('/search');
