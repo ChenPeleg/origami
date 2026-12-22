@@ -51,6 +51,7 @@ describe('Guides service', () => {
                 'samurai-helmet',
                 'kimono-doll',
                 'square-box',
+                'waterbomb',
                 'lotus-flower',
                 'paper-boat',
                 'flapping-bird',

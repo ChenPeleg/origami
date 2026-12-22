@@ -29,6 +29,7 @@ import { squareBox } from './squareBox';
 import { swan } from './swan';
 import { tropicalFish } from './tropicalFish';
 import { whale } from './whale';
+import { waterbomb } from './waterbomb';
 import { tulip } from './tulip';
 import { cicada } from './cicada';
 import { heart } from './heart';
@@ -66,6 +67,7 @@ export const GUIDES: Guide[] = [
     samuraiHelmet,
     kimonoDoll,
     squareBox,
+    waterbomb,
     lotusFlower,
     paperBoat,
     flappingBird,

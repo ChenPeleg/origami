@@ -87,7 +87,7 @@ steps: [
 | Square | Bird Base, Petal Fold |
 | Windmill | Pinwheel, Double Boat, Sailboat |
 | Bird | Crane, Flapping Bird, Snail |
-| Waterbomb | Tropical Fish |
+| Waterbomb | Tropical Fish, Waterbomb Balloon |
 
 Three models fold their base in a different way, so they keep their own steps, with `baseId` set by hand. A change to the base does not reach them:
 
