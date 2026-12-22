@@ -78,6 +78,25 @@ describe('FoldDiagram service', () => {
         ]);
     });
 
+    it('should draw the "turn over" sign in the same size at every scale', () => {
+        [100, 200].forEach((scale) => {
+            const { marks } = service.buildRenderModel({
+                scale,
+                origin: [200, 150],
+                shapes: [{ kind: 'turnOver', at: [0, 0] }],
+            });
+
+            expect(marks).toEqual([
+                {
+                    kind: 'arrow',
+                    shaftPath:
+                        'M166.0 158.0 C180.0 138.0 210.0 136.0 210.0 154.0 C210.0 166.0 190.0 166.0 190.0 154.0 C190.0 136.0 220.0 138.0 234.0 158.0',
+                    headPath: 'M220.6 153.3 L234.0 158.0 L232.4 144.0',
+                },
+            ]);
+        });
+    });
+
     it('should size eyes and nose by the scale of the diagram (puppy cover)', () => {
         const model = service.buildRenderModel(puppy.cover);
 

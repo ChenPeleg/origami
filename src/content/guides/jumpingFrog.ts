@@ -243,8 +243,8 @@ export const jumpingFrog: Guide = {
         },
         {
             instruction: {
-                en: 'Turn it back over. Push both sides in at the middle of the X, and flatten the top into a triangle.',
-                he: 'הפכו בחזרה. דחפו פנימה את שני הצדדים באמצע האיקס, והשטיחו את החלק העליון למשולש.',
+                en: 'Turn it back over. Push both sides in at the middle of the X, and start bringing the top edge down.',
+                he: 'הפכו בחזרה. דחפו פנימה את שני הצדדים באמצע האיקס, והתחילו להוריד את הקצה העליון.',
             },
             tip: {
                 en: 'follow the creases',
@@ -279,6 +279,92 @@ export const jumpingFrog: Guide = {
                         from: [0.61, 0.51],
                         to: [0.14, 0.51],
                         bend: 0,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Halfway, it looks like this. The sides go in between the top and the bottom. Press flat into a triangle.',
+                he: 'באמצע הקיפול זה נראה כך. הצדדים נכנסים בין החלק העליון לתחתון. השטיחו למשולש.',
+            },
+            tip: {
+                en: 'like an open mouth',
+                he: 'כמו פה פתוח',
+            },
+            baseId: 'waterbomb-base',
+            diagram: {
+                scale: 135,
+                origin: [200, 120],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [-0.45, 0],
+                            [-0.45, -0.9],
+                            [0.45, -0.9],
+                            [0.45, 0],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0.45, 0],
+                            [0.117, 0.117],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [-0.45, 0],
+                            [-0.117, 0.117],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0.117, 0.117],
+                            [0.45, 0.372],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [-0.117, 0.117],
+                            [-0.45, 0.372],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0.45, 0.372],
+                            [-0.45, 0.372],
+                        ],
+                        face: 'flap',
+                    },
+                    { kind: 'arrow', from: [0, 0.43], to: [0, 0.1], bend: 0 },
+                    {
+                        kind: 'arrow',
+                        from: [0.61, 0.2],
+                        to: [0.22, 0.15],
+                        bend: 0.15,
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [-0.61, 0.2],
+                        to: [-0.22, 0.15],
+                        bend: -0.15,
                     },
                 ],
             },
@@ -438,12 +524,12 @@ export const jumpingFrog: Guide = {
         },
         {
             instruction: {
-                en: 'Fold the bottom edge up a little. Then pull the two loose corners hidden inside it out to the sides, and press flat.',
-                he: 'קפלו מעט את הקצה התחתון כלפי מעלה. אחר כך משכו החוצה לצדדים את שתי הפינות החופשיות שבתוכו, והשטיחו.',
+                en: 'Fold the bottom edge up a little.',
+                he: 'קפלו מעט את הקצה התחתון כלפי מעלה.',
             },
             tip: {
-                en: 'it looks like a boat',
-                he: 'זה נראה כמו סירה',
+                en: 'all the layers',
+                he: 'את כל השכבות',
             },
             diagram: {
                 scale: 135,
@@ -539,16 +625,121 @@ export const jumpingFrog: Guide = {
                         to: [0, -0.47],
                         bend: 0.3,
                     },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Two loose corners are hidden inside this fold. Pull them out to the sides, and press flat.',
+                he: 'בתוך הקיפול הזה מוסתרות שתי פינות חופשיות. משכו אותן החוצה לצדדים והשטיחו.',
+            },
+            tip: {
+                en: 'it looks like a boat',
+                he: 'זה נראה כמו סירה',
+            },
+            diagram: {
+                scale: 220,
+                origin: [200, 125],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0.225, 0.225],
+                            [0.225, -0.675],
+                            [-0.225, -0.675],
+                            [-0.225, 0.225],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0, 0],
+                            [0.225, 0],
+                            [0.225, 0.225],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0, 0],
+                            [-0.225, 0],
+                            [-0.225, 0.225],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.225, 0.225],
+                            [0, 0],
+                            [0, -0.675],
+                            [0.225, -0.675],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, -0.675],
+                            [0, 0],
+                            [-0.225, 0.225],
+                            [-0.225, -0.675],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0.277, 0.173],
+                            [0, 0],
+                            [-0.277, 0.173],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.197, 0.404],
+                            [0.277, 0.173],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [-0.197, 0.404],
+                            [-0.277, 0.173],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.225, -0.675],
+                            [0.225, -0.45],
+                            [-0.225, -0.45],
+                            [-0.225, -0.675],
+                        ],
+                        face: 'front',
+                    },
                     {
                         kind: 'arrow',
-                        from: [0.06, -0.405],
-                        to: [0.473, -0.405],
+                        from: [0.05, -0.517],
+                        to: [0.473, -0.517],
                         bend: -0.2,
                     },
                     {
                         kind: 'arrow',
-                        from: [-0.06, -0.405],
-                        to: [-0.473, -0.405],
+                        from: [-0.05, -0.517],
+                        to: [-0.473, -0.517],
                         bend: 0.2,
                     },
                 ],
@@ -683,12 +874,12 @@ export const jumpingFrog: Guide = {
         },
         {
             instruction: {
-                en: 'Fold the lower part up across the body. Then fold it back down a little higher, to make a zigzag.',
-                he: 'קפלו את החלק התחתון כלפי מעלה לרוחב הגוף. אחר כך קפלו אותו בחזרה כלפי מטה, מעט גבוה יותר, כדי ליצור זיגזג.',
+                en: 'Fold the lower part up across the body.',
+                he: 'קפלו את החלק התחתון כלפי מעלה לרוחב הגוף.',
             },
             tip: {
-                en: 'this is the spring',
-                he: 'זה הקפיץ',
+                en: 'legs and all',
+                he: 'יחד עם הרגליים',
             },
             diagram: {
                 scale: 204,
@@ -804,19 +995,14 @@ export const jumpingFrog: Guide = {
                         face: 'flap',
                     },
                     {
-                        kind: 'mountain',
-                        from: [-0.27, -0.315],
-                        to: [0.27, -0.315],
-                    },
-                    {
                         kind: 'valley',
-                        from: [-0.27, -0.225],
-                        to: [0.27, -0.225],
+                        from: [-0.275, -0.225],
+                        to: [0.275, -0.225],
                     },
                     {
                         kind: 'arrow',
-                        from: [0.338, -0.337],
-                        to: [0.338, 0.023],
+                        from: [0.338, -0.427],
+                        to: [0.338, 0],
                         bend: 0.35,
                     },
                 ],
@@ -824,8 +1010,310 @@ export const jumpingFrog: Guide = {
         },
         {
             instruction: {
-                en: 'Turn the frog over and draw the eyes. Press the back edge, slide your finger off, and it jumps!',
-                he: 'הפכו את הצפרדע וציירו עיניים. לחצו על הקצה האחורי, החליקו את האצבע, והיא תקפוץ!',
+                en: 'Fold the same part back down, a little above the first fold, to make a zigzag.',
+                he: 'קפלו את אותו חלק בחזרה כלפי מטה, מעט מעל הקיפול הראשון, כדי ליצור זיגזג.',
+            },
+            tip: {
+                en: 'this is the spring',
+                he: 'זה הקפיץ',
+            },
+            diagram: {
+                scale: 204,
+                origin: [198, 157],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0.225, 0.225],
+                            [0.225, -0.225],
+                            [-0.225, -0.225],
+                            [-0.225, 0.225],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0, 0],
+                            [0.225, 0],
+                            [0.225, 0.225],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0, 0],
+                            [-0.225, 0],
+                            [-0.225, 0.225],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0.277, 0.173],
+                            [0, 0],
+                            [-0.277, 0.173],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.197, 0.404],
+                            [0.277, 0.173],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [-0.197, 0.404],
+                            [-0.277, 0.173],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.09, 0],
+                            [-0.27, 0.312],
+                            [-0.318, 0.132],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.318, 0.132],
+                            [0.27, 0.312],
+                            [0.09, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.225, 0.225],
+                            [0.225, 0.225],
+                            [0.318, 0.132],
+                            [0.09, 0],
+                            [-0.09, 0],
+                            [-0.318, 0.132],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.225, 0.225],
+                            [-0.318, 0.132],
+                            [-0.09, 0],
+                            [0, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.225, 0.225],
+                            [0.318, 0.132],
+                            [0.09, 0],
+                            [0, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.225, -0.225],
+                            [0.225, 0.225],
+                            [-0.225, 0.225],
+                            [-0.225, -0.225],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'valley',
+                        from: [-0.275, -0.135],
+                        to: [0.275, -0.135],
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.338, 0.113],
+                        to: [0.338, -0.382],
+                        bend: -0.35,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Turn the paper over, from side to side.',
+                he: 'הפכו את הנייר, מצד לצד.',
+            },
+            tip: {
+                en: 'this is the front',
+                he: 'זה הצד הקדמי',
+            },
+            diagram: {
+                scale: 204,
+                origin: [200, 154],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0.225, 0.225],
+                            [0.225, -0.225],
+                            [-0.225, -0.225],
+                            [-0.225, 0.225],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0, 0],
+                            [0.225, 0],
+                            [0.225, 0.225],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0, 0],
+                            [-0.225, 0],
+                            [-0.225, 0.225],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.225, 0.225],
+                            [0, 0],
+                            [0, -0.225],
+                            [0.225, -0.225],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, -0.225],
+                            [0, 0],
+                            [-0.225, 0.225],
+                            [-0.225, -0.225],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.45],
+                            [0.277, 0.173],
+                            [0, 0],
+                            [-0.277, 0.173],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.197, 0.404],
+                            [0.277, 0.173],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [-0.197, 0.404],
+                            [-0.277, 0.173],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.225, -0.135],
+                            [0.225, -0.495],
+                            [-0.225, -0.495],
+                            [-0.225, -0.135],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, -0.135],
+                            [0, -0.27],
+                            [0.225, -0.495],
+                            [0.225, -0.135],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, -0.27],
+                            [0, -0.135],
+                            [-0.225, -0.135],
+                            [-0.225, -0.495],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.225, -0.495],
+                            [0.225, -0.495],
+                            [0.318, -0.402],
+                            [0.09, -0.27],
+                            [-0.09, -0.27],
+                            [-0.318, -0.402],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.318, -0.402],
+                            [0.27, -0.582],
+                            [0.09, -0.27],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.318, -0.402],
+                            [-0.27, -0.582],
+                            [-0.09, -0.27],
+                        ],
+                        face: 'front',
+                    },
+                    { kind: 'turnOver', at: [0, 0.62] },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Draw the eyes. Press the back edge, slide your finger off, and it jumps!',
+                he: 'ציירו עיניים. לחצו על הקצה האחורי, החליקו את האצבע, והיא תקפוץ!',
             },
             tip: {
                 en: 'ribbit!',

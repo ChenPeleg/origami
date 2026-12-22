@@ -152,8 +152,8 @@ export const angelfish: Guide = {
         },
         {
             instruction: {
-                en: 'Turn it back over. Push the top and bottom edges in at the middle, and flatten the paper into a triangle.',
-                he: 'הפכו בחזרה. דחפו פנימה את אמצע הקצה העליון ואת אמצע הקצה התחתון, והשטיחו את הנייר למשולש.',
+                en: 'Turn it back over. Push the top and bottom edges in at the middle, and start bringing the left edge over.',
+                he: 'הפכו בחזרה. דחפו פנימה את אמצע הקצה העליון ואת אמצע הקצה התחתון, והתחילו להביא את הקצה השמאלי ימינה.',
             },
             tip: {
                 en: 'it wants to fold itself',
@@ -202,6 +202,90 @@ export const angelfish: Guide = {
         },
         {
             instruction: {
+                en: 'Halfway, it looks like this. The top and bottom go in between the two sides. Press flat into a triangle.',
+                he: 'באמצע הקיפול זה נראה כך. החלק העליון והתחתון נכנסים בין שני הצדדים. השטיחו למשולש.',
+            },
+            tip: {
+                en: 'like an open mouth',
+                he: 'כמו פה פתוח',
+            },
+            baseId: 'waterbomb-base',
+            diagram: {
+                scale: 145,
+                origin: [149, 150],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.707, -0.707],
+                            [0.707, 0.707],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.707, 0.707],
+                            [0.523, 0.184],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.707, -0.707],
+                            [0.523, -0.184],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.523, 0.184],
+                            [0.123, 0.707],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.523, -0.184],
+                            [0.123, -0.707],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.123, 0.707],
+                            [0.123, -0.707],
+                        ],
+                        face: 'flap',
+                    },
+                    { kind: 'arrow', from: [0.03, 0], to: [0.55, 0], bend: 0 },
+                    {
+                        kind: 'arrow',
+                        from: [0.42, 0.85],
+                        to: [0.47, 0.3],
+                        bend: 0.15,
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.42, -0.85],
+                        to: [0.47, -0.3],
+                        bend: -0.15,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
                 en: 'Fold the top flap down past the middle, the front layer only.',
                 he: 'קפלו את הדש העליון כלפי מטה, מעבר לאמצע. רק את השכבה הקדמית.',
             },
@@ -210,7 +294,7 @@ export const angelfish: Guide = {
                 he: 'חצי מהזנב',
             },
             diagram: {
-                scale: 146,
+                scale: 145,
                 origin: [136, 150],
                 shapes: [
                     {
@@ -246,7 +330,7 @@ export const angelfish: Guide = {
                 he: 'והחצי השני',
             },
             diagram: {
-                scale: 146,
+                scale: 145,
                 origin: [135, 150],
                 shapes: [
                     {
@@ -301,8 +385,70 @@ export const angelfish: Guide = {
         },
         {
             instruction: {
-                en: 'Turn the fish over and draw an eye.',
-                he: 'הפכו את הדג וציירו עין.',
+                en: 'Turn the paper over, from side to side.',
+                he: 'הפכו את הנייר, מצד לצד.',
+            },
+            tip: {
+                en: 'this is the front',
+                he: 'זה הצד הקדמי',
+            },
+            diagram: {
+                scale: 145,
+                origin: [131, 160],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.707, -0.707],
+                            [0.707, 0.707],
+                            [0, 0],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.707, 0.707],
+                            [0.707, 0],
+                            [0, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.707, 0],
+                            [0.707, -0.707],
+                            [0, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.707, 0.163],
+                            [0.946, -0.326],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.946, 0.326],
+                            [0.707, -0.163],
+                            [0, 0],
+                        ],
+                        face: 'flap',
+                    },
+                    { kind: 'turnOver', at: [0.1, 0.85] },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Draw an eye.',
+                he: 'ציירו עין.',
             },
             tip: {
                 en: 'swim!',

@@ -1,13 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { BASES, FOLDS } from '../../src/content/basics/index.ts';
 import { GUIDES } from '../../src/content/guides/index.ts';
-import type { Guide, GuideStep, Point } from '../../src/models/Guide.ts';
+import type { Guide, GuideStep } from '../../src/models/Guide.ts';
 
 /** They fold the base in their own way, so they keep their own steps */
 const OWN_WAY = ['angelfish', 'jumping-frog', 'picture-frame'];
-
-/** Their first own step turns the finished base over */
-const TURNED_OVER = ['fortune-teller'];
 
 const baseOf = (guide: Guide) =>
     BASES.find((base) => base.id === guide.steps[0].baseId);
@@ -22,13 +19,6 @@ const sharing = usingBase.filter(({ id }) => !OWN_WAY.includes(id));
 const paperOf = (step: GuideStep) =>
     step.diagram.shapes.filter((shape) => shape.kind === 'poly');
 
-const outerSize = (step: GuideStep, flipX: boolean) => {
-    const points: Point[] = paperOf(step).flatMap((shape) => shape.points);
-    const xs = points.map(([x]) => (flipX ? -x : x));
-    const ys = points.map(([, y]) => y);
-    return [xs, ys].map((list) => [Math.min(...list), Math.max(...list)]);
-};
-
 const ownSteps = (guide: Guide, base: Guide) =>
     guide.steps.slice(base.steps.length - 1);
 
@@ -40,9 +30,7 @@ describe('shared bases', () => {
     it('should list only guides that use a base as exceptions', () => {
         const ids = usingBase.map(({ id }) => id);
 
-        expect(ids).toEqual(
-            expect.arrayContaining([...OWN_WAY, ...TURNED_OVER])
-        );
+        expect(ids).toEqual(expect.arrayContaining(OWN_WAY));
     });
 
     it.each(sharing)(
@@ -65,17 +53,11 @@ describe('shared bases', () => {
 
     it.each(sharing)(
         '$id should go on from the finished base',
-        ({ id, guide, base }) => {
+        ({ guide, base }) => {
             const finished = base.steps[base.steps.length - 1];
             const [next] = ownSteps(guide, base);
 
-            if (TURNED_OVER.includes(id)) {
-                expect(outerSize(next, false)).toEqual(
-                    outerSize(finished, true)
-                );
-            } else {
-                expect(paperOf(next)).toEqual(paperOf(finished));
-            }
+            expect(paperOf(next)).toEqual(paperOf(finished));
         }
     );
 });

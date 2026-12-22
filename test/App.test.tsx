@@ -1,6 +1,7 @@
 import { screen, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { birdBase } from '../src/content/basics/birdBase.ts';
+import { squareBase } from '../src/content/basics/squareBase.ts';
 import { crane } from '../src/content/guides/crane.ts';
 import { renderApp } from './providers/renderApp.tsx';
 
@@ -326,11 +327,11 @@ describe('App', () => {
             expect(getLocation()).toMatch(/^\/guide\/bird-base\/step\/1\?/);
             await follow('Making: Square Base');
             await follow(/Next/);
-            await follow('Step 4');
+            await follow(`Step ${squareBase.steps.length}`);
             await follow(/Finish/);
             expect(getLocation()).toMatch(/^\/guide\/square-base\/done\?/);
             await follow('Back to Bird Base');
-            await follow('Step 6');
+            await follow(`Step ${birdBase.steps.length}`);
             await follow(/Finish/);
             await follow('Back to Crane');
             expect(getLocation()).toBe('/guide/crane/step/1');

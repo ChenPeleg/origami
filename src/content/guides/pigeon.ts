@@ -272,12 +272,12 @@ export const pigeon: Guide = {
         },
         {
             instruction: {
-                en: 'Fold the front wing up. Fold the back wing up behind in the same way.',
-                he: 'קפלו את הכנף הקדמית כלפי מעלה. קפלו את הכנף האחורית כלפי מעלה, לאחור, באותו אופן.',
+                en: 'Fold the front wing up.',
+                he: 'קפלו את הכנף הקדמית כלפי מעלה.',
             },
             tip: {
-                en: 'both wings the same',
-                he: 'שתי כנפיים זהות',
+                en: 'top layers only',
+                he: 'רק השכבות העליונות',
             },
             diagram: {
                 scale: 118,
@@ -316,6 +316,129 @@ export const pigeon: Guide = {
                         kind: 'arrow',
                         from: [-0.052, -0.867],
                         to: [-0.052, 0.587],
+                        bend: 0.3,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Fold the back wing up behind in the same way.',
+                he: 'קפלו באותו אופן את הכנף האחורית כלפי מעלה, לאחור.',
+            },
+            tip: {
+                en: 'both wings the same',
+                he: 'שתי כנפיים זהות',
+            },
+            diagram: {
+                scale: 118,
+                origin: [219, 133],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.33, 0],
+                            [-0.33, -0.67],
+                            [0, -1],
+                            [0, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.34, 0],
+                            [-0.33, -0.67],
+                            [-0.33, 0],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.33, -0.67],
+                            [-0.165, -0.505],
+                            [-0.165, 0],
+                            [-0.33, 0],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.165, -0.505],
+                            [-0.67, 0],
+                            [-0.165, 0],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.67, 0],
+                            [-0.53, -0.14],
+                            [-0.165, -0.14],
+                            [-0.165, 0],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.2, -0.14],
+                            [0.34, 0],
+                            [-0.33, 0],
+                            [-0.33, -0.14],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.72],
+                            [-0.33, 0.39],
+                            [-0.33, -0.14],
+                            [0, -0.14],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.33, 0.39],
+                            [0.2, -0.14],
+                            [-0.33, -0.14],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.165, -0.14],
+                            [-0.165, 0.225],
+                            [-0.33, 0.39],
+                            [-0.33, -0.14],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.53, -0.14],
+                            [-0.165, 0.225],
+                            [-0.165, -0.14],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'mountain',
+                        from: [-0.58, -0.14],
+                        to: [0.25, -0.14],
+                    },
+                    {
+                        kind: 'arrowBehind',
+                        from: [-0.03, -0.908],
+                        to: [-0.03, 0.628],
                         bend: 0.3,
                     },
                 ],

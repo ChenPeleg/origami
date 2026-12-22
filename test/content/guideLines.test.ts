@@ -7,7 +7,7 @@ const USES_EARLIER_FOLD =
     /to the middle line|nearest line|middle of the X, then|corners to the center/i;
 
 /** The middle line here is the open slit between two flaps, so it already shows */
-const LINE_IS_AN_EDGE = ['crane step 6'];
+const LINE_IS_AN_EDGE = ['crane step 15', 'crane step 17'];
 
 const steps = [...GUIDES, ...FOLDS, ...BASES].flatMap((guide) =>
     guide.steps.map((step, index) => ({

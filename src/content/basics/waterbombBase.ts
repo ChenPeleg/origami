@@ -132,8 +132,8 @@ export const waterbombBase: Guide = {
         },
         {
             instruction: {
-                en: 'Turn it back over. Push the left and right edges in at the middle, and bring the top edge down. Flatten the paper into a triangle.',
-                he: 'הפכו בחזרה. דחפו פנימה את אמצע הקצה השמאלי ואת אמצע הקצה הימני, והורידו את הקצה העליון. השטיחו את הנייר למשולש.',
+                en: 'Turn it back over. Push the left and right edges in at the middle, and start bringing the top edge down.',
+                he: 'הפכו בחזרה. דחפו פנימה את אמצע הקצה השמאלי ואת אמצע הקצה הימני, והתחילו להוריד את הקצה העליון.',
             },
             tip: {
                 en: 'it wants to fold itself',
@@ -175,6 +175,94 @@ export const waterbombBase: Guide = {
                         from: [0.847, 0.08],
                         to: [0.3, 0.08],
                         bend: 0,
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Halfway, it looks like this. The sides go in between the top and the bottom. Press flat into a triangle.',
+                he: 'באמצע הקיפול זה נראה כך. הצדדים נכנסים בין החלק העליון לתחתון. השטיחו למשולש.',
+            },
+            tip: {
+                en: 'like an open mouth',
+                he: 'כמו פה פתוח',
+            },
+            diagram: {
+                scale: 167,
+                origin: [200, 91],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [-0.707, -0.707],
+                            [0.707, -0.707],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.707, -0.707],
+                            [0.184, -0.523],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [-0.707, -0.707],
+                            [-0.184, -0.523],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.184, -0.523],
+                            [0.707, -0.123],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [-0.184, -0.523],
+                            [-0.707, -0.123],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0.707, -0.123],
+                            [-0.707, -0.123],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0, -0.03],
+                        to: [0, -0.55],
+                        bend: 0,
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [0.85, -0.42],
+                        to: [0.3, -0.47],
+                        bend: 0.15,
+                    },
+                    {
+                        kind: 'arrow',
+                        from: [-0.85, -0.42],
+                        to: [-0.3, -0.47],
+                        bend: -0.15,
                     },
                 ],
             },

@@ -84,15 +84,78 @@ export const fortuneTeller: Guide = {
         ...stepsOfBase(blintzBase),
         {
             instruction: {
-                en: 'Turn the paper over. Fold all four corners to the center again.',
-                he: 'הפכו את הנייר. קפלו שוב את ארבע הפינות אל המרכז.',
+                en: 'Turn the paper over, from side to side.',
+                he: 'הפכו את הנייר, מצד לצד.',
+            },
+            tip: {
+                en: 'the plain side is up',
+                he: 'הצד החלק למעלה',
+            },
+            diagram: {
+                scale: 157,
+                origin: [200, 163],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, -0.707],
+                            [0.707, 0],
+                            [0, 0.707],
+                            [-0.707, 0],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.707, 0],
+                            [0, 0],
+                            [0, 0.707],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.707],
+                            [0, 0],
+                            [-0.707, 0],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0, -0.707],
+                            [-0.707, 0],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, -0.707],
+                            [0, 0],
+                            [0.707, 0],
+                        ],
+                        face: 'flap',
+                    },
+                    { kind: 'turnOver', at: [0, 0.867] },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Fold all four corners to the center again.',
+                he: 'קפלו שוב את ארבע הפינות אל המרכז.',
             },
             tip: {
                 en: 'smaller each time',
                 he: 'בכל פעם קטן יותר',
             },
             diagram: {
-                scale: 167,
+                scale: 157,
                 origin: [200, 150],
                 shapes: [
                     {
@@ -312,8 +375,143 @@ export const fortuneTeller: Guide = {
         },
         {
             instruction: {
-                en: 'Turn it over. Slide two thumbs and two fingers into the four pockets, and push them together to a point.',
-                he: 'הפכו. החליקו שני אגודלים ושתי אצבעות לתוך ארבעת הכיסים, וקרבו אותם זה לזה עד שייווצר חוד.',
+                en: 'Turn the paper over, from side to side.',
+                he: 'הפכו את הנייר, מצד לצד.',
+            },
+            tip: {
+                en: 'four pockets',
+                he: 'ארבעה כיסים',
+            },
+            diagram: {
+                scale: 260,
+                origin: [200, 171],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, -0.354],
+                            [-0.354, 0.354],
+                            [0.354, 0.354],
+                            [0.354, -0.354],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0.354],
+                            [0, 0],
+                            [0.354, -0.354],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, 0],
+                            [0, 0],
+                            [0.354, 0.354],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.354, -0.354],
+                            [0, 0],
+                            [0.354, 0],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0.354],
+                            [0, 0],
+                            [0.354, 0.354],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0.354],
+                            [0, 0],
+                            [-0.354, 0.354],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0, 0.354],
+                            [0.354, 0.354],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, -0.354],
+                            [0, 0],
+                            [-0.354, 0.354],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [-0.354, 0],
+                            [-0.354, 0.354],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.354, 0],
+                            [0, 0],
+                            [-0.354, -0.354],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [-0.354, -0.354],
+                            [0.354, -0.354],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, -0.354],
+                            [0, 0],
+                            [0.354, -0.354],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0, 0],
+                            [0, -0.354],
+                            [-0.354, -0.354],
+                        ],
+                        face: 'flap',
+                    },
+                    { kind: 'turnOver', at: [0, 0.514] },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Slide two thumbs and two fingers into the four pockets, and push them together to a point.',
+                he: 'החליקו שני אגודלים ושתי אצבעות לתוך ארבעת הכיסים, וקרבו אותם זה לזה עד שייווצר חוד.',
             },
             tip: {
                 en: 'open and close!',

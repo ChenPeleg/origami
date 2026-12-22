@@ -124,12 +124,12 @@ export const swan: Guide = {
         },
         {
             instruction: {
-                en: 'Turn the paper so the long point is on the right. Push the point up between the two layers to make the neck.',
-                he: 'סובבו את הנייר כך שהקצה הארוך יהיה מימין. דחפו את הקצה כלפי מעלה, בין שתי השכבות, כדי ליצור צוואר.',
+                en: 'Turn the paper so the long point is on the right. Fold the point up, press hard, and open it again.',
+                he: 'סובבו את הנייר כך שהקצה הארוך יהיה מימין. קפלו את הקצה כלפי מעלה, הדקו היטב ופתחו שוב.',
             },
             tip: {
-                en: 'an inside reverse fold',
-                he: 'קיפול הפוך פנימי',
+                en: 'this crease will be the neck',
+                he: 'הקו הזה יהיה הצוואר',
             },
             diagram: {
                 scale: 174,
@@ -169,12 +169,104 @@ export const swan: Guide = {
         },
         {
             instruction: {
-                en: 'Push the tip down in the same way to make the head.',
-                he: 'דחפו את הקצה כלפי מטה באותו אופן כדי ליצור ראש.',
+                en: 'Open the two layers a little, and push the point up between them along that crease. Halfway, it looks like this. Push it all the way up, and press flat.',
+                he: 'פתחו מעט את שתי השכבות, ודחפו את הקצה כלפי מעלה ביניהן, לאורך אותו קו. באמצע הקיפול זה נראה כך. דחפו עד למעלה והשטיחו.',
             },
             tip: {
-                en: 'just a small one',
-                he: 'ממש קטן',
+                en: 'an inside reverse fold',
+                he: 'קיפול הפוך פנימי',
+            },
+            diagram: {
+                scale: 174,
+                origin: [231, 201],
+                shapes: [
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.077, -0.012],
+                            [-0.4, 0.061],
+                            [-0.516, 0.121],
+                            [0.336, -0.034],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.966, 0.148],
+                            [0.077, -0.012],
+                            [0.336, -0.034],
+                            [-0.516, 0.121],
+                        ],
+                        face: 'front',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.077, -0.012],
+                            [0.608, 0.511],
+                            [0.336, -0.034],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.608, 0.511],
+                            [0.077, -0.012],
+                            [0.336, -0.034],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.077, -0.012],
+                            [0.608, 0.511],
+                            [0.435, 0.178],
+                        ],
+                        face: 'backShade',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [0.435, 0.178],
+                            [0.608, 0.511],
+                            [0.077, -0.012],
+                        ],
+                        face: 'flap',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.966, 0.148],
+                            [-0.284, 0.619],
+                            [0.435, 0.178],
+                            [0.077, -0.012],
+                        ],
+                        face: 'back',
+                    },
+                    {
+                        kind: 'poly',
+                        points: [
+                            [-0.284, 0.619],
+                            [-0.4, 0.061],
+                            [0.077, -0.012],
+                            [0.435, 0.178],
+                        ],
+                        face: 'front',
+                    },
+                ],
+            },
+        },
+        {
+            instruction: {
+                en: 'Make the head in the same way: fold the tip over, open it again, and push it down between the layers.',
+                he: 'צרו את הראש באותו אופן: קפלו את הקצה, פתחו שוב, ודחפו אותו כלפי מטה בין השכבות.',
+            },
+            tip: {
+                en: 'same fold as the neck',
+                he: 'אותו קיפול כמו הצוואר',
             },
             diagram: {
                 scale: 174,
