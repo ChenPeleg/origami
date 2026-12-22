@@ -82,11 +82,12 @@ steps: [
 
 | Base | Used by |
 |---|---|
-| Kite | Swan, Inside Reverse Fold, Outside Reverse Fold |
+| Kite | Swan, Whale, Inside Reverse Fold, Outside Reverse Fold |
 | Blintz | Fortune Teller, Lotus Flower, Kimono Doll, Square Box |
 | Square | Bird Base, Petal Fold |
 | Windmill | Pinwheel, Double Boat, Sailboat |
 | Bird | Crane, Flapping Bird, Snail |
+| Waterbomb | Tropical Fish |
 
 Three models fold their base in a different way, so they keep their own steps, with `baseId` set by hand. A change to the base does not reach them:
 

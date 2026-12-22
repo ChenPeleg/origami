@@ -27,12 +27,25 @@ import { samuraiHelmet } from './samuraiHelmet';
 import { snail } from './snail';
 import { squareBox } from './squareBox';
 import { swan } from './swan';
+import { tropicalFish } from './tropicalFish';
+import { whale } from './whale';
+import { tulip } from './tulip';
+import { cicada } from './cicada';
+import { heart } from './heart';
+import { cornerBookmark } from './cornerBookmark';
+import { envelope } from './envelope';
 
 /** The bundled guides, in catalog order: easiest first. */
 export const GUIDES: Guide[] = [
     paperCup,
     puppyFace,
     catFace,
+    tulip,
+    heart,
+    envelope,
+    cornerBookmark,
+    whale,
+    cicada,
     ringGlider,
     house,
     piano,
@@ -44,6 +57,7 @@ export const GUIDES: Guide[] = [
     paperBanger,
     swan,
     angelfish,
+    tropicalFish,
     pinwheel,
     doubleBoat,
     sailboat,
