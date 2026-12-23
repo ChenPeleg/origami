@@ -35,18 +35,29 @@ import { cicada } from './cicada';
 import { heart } from './heart';
 import { cornerBookmark } from './cornerBookmark';
 import { envelope } from './envelope';
+import { dog } from './dog';
+import { ladybug } from './ladybug';
+import { mushroom } from './mushroom';
+import { iceCream } from './iceCream';
+import { car } from './car';
+import { penguin } from './penguin';
 
 /** The bundled guides, in catalog order: easiest first. */
 export const GUIDES: Guide[] = [
     paperCup,
     puppyFace,
     catFace,
+    dog,
+    ladybug,
+    mushroom,
     tulip,
     heart,
     envelope,
     cornerBookmark,
     whale,
+    iceCream,
     cicada,
+    car,
     ringGlider,
     house,
     piano,
@@ -57,6 +68,7 @@ export const GUIDES: Guide[] = [
     jetPlane,
     paperBanger,
     swan,
+    penguin,
     angelfish,
     tropicalFish,
     pinwheel,

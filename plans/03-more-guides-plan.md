@@ -11,9 +11,16 @@ Branch `claude/third-batch-guides`, all tests pass:
 
 Not made, because they are already here: cup (`cup`) and dog face (`puppy`).
 
+## Kid-level guides (2026-12-22)
+
+The owner chose the easy models of the two photo books (`origami-aliexpress`, `origami-classroom`) next, also the ones whose designer is unknown, because they are the first levels for kids.
+
+- Done, branch `claude/kid-level-guides`: dog, ladybug, mushroom, ice cream, car, penguin.
+- Left for later (steps not clear enough in the photos): t-shirt, firefly, factory building, rocket, fox, fighter 2, coat, sea turtle, seal. Also the standing pig (pig 2), the canoe, and the classroom pigeon, rooster, hen, monkey, water bird and black swan (fish-base birds, Intermediate).
+
 ## Waiting for the owner
 
-- [ ] Push `claude/third-batch-guides`. It also carries the 5 commits that were on `main` but not pushed yet.
+- [x] Push `claude/third-batch-guides` (merged in PR #25).
 - [ ] Check the scores and the guides, and change the scale if needed.
 
 ## Next models
