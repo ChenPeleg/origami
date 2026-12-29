@@ -59,6 +59,8 @@ describe('Guides service', () => {
                 'flapping-bird',
                 'snail',
                 'jumping-frog',
+                'star-box',
+                'pagoda',
                 'crane',
                 'lily',
                 'classic-frog',

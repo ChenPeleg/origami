@@ -18,11 +18,10 @@ Not made, because they are already here: cup (`cup`) and dog face (`puppy`).
 
 ## Next models
 
-All traditional. Each one needs something the builder cannot do yet.
+All traditional. What each one waits for:
 
-- [ ] **Inflatable rabbit, strawberry**: the folds are flat and easy, but the last picture is a round shape that has to be computed in 3D. The waterbomb balloon could use a cube; these cannot.
-- [ ] **Japanese box** (The Origami Bible): a bowl from a 2:3 rectangle, not a square. Needs its own 3D drawing.
-- [ ] **Star box, star pot, table, morning glory, flat-bottomed boat, small basket**: all 3D. Each needs a one-off drawing made with `bentPart`, like the square box.
+- [ ] **Table, morning glory, flat-bottomed boat, small basket, strawberry**: they are in a book of phone photos (`origami-aliexpress`). Work on them where those photos are; a cloud session cannot see them.
+- [ ] **Inflatable rabbit, Japanese box**: the finished paper is bent, not flat parts with creases. The builder has no drawing for that yet.
 
 ## Checked and left out
 
@@ -36,6 +35,7 @@ Branch `claude/pr-more-guides`, based on `main`, all tests pass:
 
 - Canoe and hen (the two photo-book models that were left in the list above).
 - A new base, the frog base, and two traditional models from it: the lily and the classic frog.
+- Star box (the same model as the star pot) and pagoda tower, both traditional.
 
 Finished in `dump` but not here yet: the fish base. No guide uses it, and a test wants every base to be used.
 

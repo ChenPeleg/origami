@@ -14,6 +14,7 @@ import { jumpingFrog } from './jumpingFrog';
 import { kimonoDoll } from './kimonoDoll';
 import { lily } from './lily';
 import { lotusFlower } from './lotusFlower';
+import { pagoda } from './pagoda';
 import { paperBanger } from './paperBanger';
 import { paperBoat } from './paperBoat';
 import { paperCup } from './paperCup';
@@ -30,6 +31,7 @@ import { sailboat } from './sailboat';
 import { samuraiHelmet } from './samuraiHelmet';
 import { snail } from './snail';
 import { squareBox } from './squareBox';
+import { starBox } from './starBox';
 import { swan } from './swan';
 import { tropicalFish } from './tropicalFish';
 import { whale } from './whale';
@@ -79,6 +81,8 @@ export const GUIDES: Guide[] = [
     flappingBird,
     snail,
     jumpingFrog,
+    starBox,
+    pagoda,
     crane,
     lily,
     classicFrog,
