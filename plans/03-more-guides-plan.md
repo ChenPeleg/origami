@@ -11,18 +11,7 @@ Branch `claude/third-batch-guides`, all tests pass:
 
 Not made, because they are already here: cup (`cup`) and dog face (`puppy`).
 
-## Frog base (2026-12-29)
-
-Branch `claude/pr-more-guides`, based on `main`, all tests pass:
-
-- Canoe and hen (the two photo-book models that were left in the list above).
-- A new base, the frog base, and two traditional models from it: the lily and the classic frog.
-
-Finished in `dump` but not here yet: the fish base. No guide uses it, and a test wants every base to be used.
-
 ## Waiting for the owner
-
-- [ ] Review `claude/kid-level-guides` (PR #26) and `claude/pr-more-guides`. Merging updates the live site.
 
 - [ ] Push `claude/third-batch-guides`. It also carries the 5 commits that were on `main` but not pushed yet.
 - [ ] Check the scores and the guides, and change the scale if needed.
@@ -40,3 +29,14 @@ All traditional. Each one needs something the builder cannot do yet.
 - Butterfly from the waterbomb base: the folds tried did not give a butterfly. Find a clear source for the sequence before trying again.
 - Horn hat, pirate's hat, fighter, gliding toy: the same as the samurai helmet, paper hat and boat, jet plane and ring glider, which are already here.
 - Fan (The Origami Bible): a napkin fold. The finished fan has many pleats spread around one point, and there is no drawing for that yet.
+
+## Frog base (2026-12-29)
+
+Branch `claude/pr-more-guides`, based on `main`, all tests pass:
+
+- Canoe and hen (the two photo-book models that were left in the list above).
+- A new base, the frog base, and two traditional models from it: the lily and the classic frog.
+
+Finished in `dump` but not here yet: the fish base. No guide uses it, and a test wants every base to be used.
+
+PR #26 (`claude/kid-level-guides`) and PR #28 (`claude/pr-more-guides`) wait for the owner's review. Merging updates the live site.
