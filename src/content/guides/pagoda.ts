@@ -126,18 +126,9 @@ export const pagoda: Guide = {
                     {
                         kind: 'poly',
                         points: [
-                            [0, 0],
-                            [-0.707, -0.707],
-                            [0, -0.707],
-                        ],
-                        face: 'front',
-                    },
-                    {
-                        kind: 'poly',
-                        points: [
-                            [0, 0],
                             [0.707, -0.707],
-                            [0, -0.707],
+                            [-0.707, -0.707],
+                            [0, 0],
                         ],
                         face: 'front',
                     },
