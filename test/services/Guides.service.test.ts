@@ -50,6 +50,8 @@ describe('Guides service', () => {
                 'pig',
                 'samurai-helmet',
                 'kimono-doll',
+                'canoe',
+                'hen',
                 'square-box',
                 'waterbomb',
                 'lotus-flower',
@@ -58,6 +60,8 @@ describe('Guides service', () => {
                 'snail',
                 'jumping-frog',
                 'crane',
+                'lily',
+                'classic-frog',
             ]);
         });
 
@@ -172,6 +176,7 @@ describe('Guides service', () => {
             expect(result.guides.map((guide) => guide.id)).toEqual([
                 'double-boat',
                 'sailboat',
+                'canoe',
                 'paper-boat',
             ]);
         });

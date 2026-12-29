@@ -1,6 +1,7 @@
 import type { Guide } from '../../models/Guide';
 import { birdBase } from './birdBase';
 import { blintzBase } from './blintzBase';
+import { frogBase } from './frogBase';
 import { insideReverseFold } from './insideReverseFold';
 import { kiteBase } from './kiteBase';
 import { mountainFold } from './mountainFold';
@@ -32,4 +33,5 @@ export const BASES: Guide[] = [
     squareBase,
     windmillBase,
     birdBase,
+    frogBase,
 ];

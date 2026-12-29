@@ -1,14 +1,18 @@
 import type { Guide } from '../../models/Guide';
 import { angelfish } from './angelfish';
 import { catFace } from './catFace';
+import { canoe } from './canoe';
+import { classicFrog } from './classicFrog';
 import { crane } from './crane';
 import { doubleBoat } from './doubleBoat';
 import { flappingBird } from './flappingBird';
 import { fortuneTeller } from './fortuneTeller';
+import { hen } from './hen';
 import { house } from './house';
 import { jetPlane } from './jetPlane';
 import { jumpingFrog } from './jumpingFrog';
 import { kimonoDoll } from './kimonoDoll';
+import { lily } from './lily';
 import { lotusFlower } from './lotusFlower';
 import { paperBanger } from './paperBanger';
 import { paperBoat } from './paperBoat';
@@ -66,6 +70,8 @@ export const GUIDES: Guide[] = [
     pig,
     samuraiHelmet,
     kimonoDoll,
+    canoe,
+    hen,
     squareBox,
     waterbomb,
     lotusFlower,
@@ -74,4 +80,6 @@ export const GUIDES: Guide[] = [
     snail,
     jumpingFrog,
     crane,
+    lily,
+    classicFrog,
 ];

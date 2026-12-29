@@ -11,7 +11,18 @@ Branch `claude/third-batch-guides`, all tests pass:
 
 Not made, because they are already here: cup (`cup`) and dog face (`puppy`).
 
+## Frog base (2026-12-29)
+
+Branch `claude/pr-more-guides`, based on `main`, all tests pass:
+
+- Canoe and hen (the two photo-book models that were left in the list above).
+- A new base, the frog base, and two traditional models from it: the lily and the classic frog.
+
+Finished in `dump` but not here yet: the fish base. No guide uses it, and a test wants every base to be used.
+
 ## Waiting for the owner
+
+- [ ] Review `claude/kid-level-guides` (PR #26) and `claude/pr-more-guides`. Merging updates the live site.
 
 - [ ] Push `claude/third-batch-guides`. It also carries the 5 commits that were on `main` but not pushed yet.
 - [ ] Check the scores and the guides, and change the scale if needed.
@@ -20,7 +31,6 @@ Not made, because they are already here: cup (`cup`) and dog face (`puppy`).
 
 All traditional. Each one needs something the builder cannot do yet.
 
-- [ ] **Lily**: needs a frog base (a square base with four squash folds), then four petal folds. Each of these needs a flat state with its layers in order (`collapse` in `paper.mjs`), written in `shared.mjs`. The frog base would also give the classic frog.
 - [ ] **Inflatable rabbit, strawberry**: the folds are flat and easy, but the last picture is a round shape that has to be computed in 3D. The waterbomb balloon could use a cube; these cannot.
 - [ ] **Japanese box** (The Origami Bible): a bowl from a 2:3 rectangle, not a square. Needs its own 3D drawing.
 - [ ] **Star box, star pot, table, morning glory, flat-bottomed boat, small basket**: all 3D. Each needs a one-off drawing made with `bentPart`, like the square box.

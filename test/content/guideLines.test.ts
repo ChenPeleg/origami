@@ -6,8 +6,22 @@ import { GUIDES } from '../../src/content/guides/index.ts';
 const USES_EARLIER_FOLD =
     /to the middle line|nearest line|middle of the X, then|corners to the center/i;
 
-/** The middle line here is the open slit between two flaps, so it already shows */
-const LINE_IS_AN_EDGE = ['crane step 15', 'crane step 17'];
+/** The frog base: the middle line is the folded edge of the squashed flap, and it is drawn as an edge */
+const FROG_BASE_STEPS = [18, 22, 25, 28];
+/** After the frog base the flaps are smooth, and the middle line is the open slit between them */
+const NARROW_FROG_BASE_STEPS = [31, 33, 35, 37];
+
+/** The middle line here already shows, mostly as the open slit between two flaps */
+const LINE_IS_AN_EDGE = [
+    'crane step 15',
+    'crane step 17',
+    ...['frog-base', 'lily', 'classic-frog'].flatMap((id) =>
+        FROG_BASE_STEPS.map((step) => `${id} step ${step}`)
+    ),
+    ...['lily', 'classic-frog'].flatMap((id) =>
+        NARROW_FROG_BASE_STEPS.map((step) => `${id} step ${step}`)
+    ),
+];
 
 const steps = [...GUIDES, ...FOLDS, ...BASES].flatMap((guide) =>
     guide.steps.map((step, index) => ({
