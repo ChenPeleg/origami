@@ -18,15 +18,25 @@ Not made, because they are already here: cup (`cup`) and dog face (`puppy`).
 
 ## Next models
 
-All traditional. Each one needs something the builder cannot do yet.
+All traditional. What each one waits for:
 
-- [ ] **Lily**: needs a frog base (a square base with four squash folds), then four petal folds. Each of these needs a flat state with its layers in order (`collapse` in `paper.mjs`), written in `shared.mjs`. The frog base would also give the classic frog.
-- [ ] **Inflatable rabbit, strawberry**: the folds are flat and easy, but the last picture is a round shape that has to be computed in 3D. The waterbomb balloon could use a cube; these cannot.
-- [ ] **Japanese box** (The Origami Bible): a bowl from a 2:3 rectangle, not a square. Needs its own 3D drawing.
-- [ ] **Star box, star pot, table, morning glory, flat-bottomed boat, small basket**: all 3D. Each needs a one-off drawing made with `bentPart`, like the square box.
+- [ ] **Table, morning glory, flat-bottomed boat, small basket, strawberry**: they are in a book of phone photos (`origami-aliexpress`). Work on them where those photos are; a cloud session cannot see them.
+- [ ] **Inflatable rabbit, Japanese box**: the finished paper is bent, not flat parts with creases. The builder has no drawing for that yet.
 
 ## Checked and left out
 
 - Butterfly from the waterbomb base: the folds tried did not give a butterfly. Find a clear source for the sequence before trying again.
 - Horn hat, pirate's hat, fighter, gliding toy: the same as the samurai helmet, paper hat and boat, jet plane and ring glider, which are already here.
 - Fan (The Origami Bible): a napkin fold. The finished fan has many pleats spread around one point, and there is no drawing for that yet.
+
+## Frog base (2026-12-29)
+
+Branch `claude/pr-more-guides`, based on `main`, all tests pass:
+
+- Canoe and hen (the two photo-book models that were left in the list above).
+- A new base, the frog base, and two traditional models from it: the lily and the classic frog.
+- Star box (the same model as the star pot) and pagoda tower, both traditional.
+
+Finished in `dump` but not here yet: the fish base. No guide uses it, and a test wants every base to be used.
+
+PR #26 (`claude/kid-level-guides`) and PR #28 (`claude/pr-more-guides`) wait for the owner's review. Merging updates the live site.
