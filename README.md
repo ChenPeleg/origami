@@ -82,7 +82,7 @@ steps: [
 
 | Base | Used by |
 |---|---|
-| Kite | Swan, Whale, Inside Reverse Fold, Outside Reverse Fold |
+| Kite | Swan, Whale, Ice Cream, Penguin, Inside Reverse Fold, Outside Reverse Fold |
 | Blintz | Fortune Teller, Lotus Flower, Kimono Doll, Square Box |
 | Square | Bird Base, Petal Fold |
 | Windmill | Pinwheel, Double Boat, Sailboat |
